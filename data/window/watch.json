@@ -3090,6 +3090,28 @@
    "checkDate": "2026-12-31",
    "happened": "",
    "eventId": "E-261129-12"
+  },
+  {
+   "id": "W-261129-02",
+   "dateAdded": "2026-11-29",
+   "place": "India",
+   "domain": "Foreign relations",
+   "what": "Whether Sheikh Hasina attempts to cross from India into Bangladesh on Dec 16, and how India (MEA, BSF) responds",
+   "expected": "Hasina's spokesperson (Nov 24): return on Victory Day, Dec 16; Dhaka says it will arrest her",
+   "checkDate": "2026-12-16",
+   "happened": "",
+   "eventId": "E-261129-22"
+  },
+  {
+   "id": "W-261129-03",
+   "dateAdded": "2026-11-29",
+   "place": "India",
+   "domain": "Economy, business & markets",
+   "what": "Outcome of the Nov 30 Tata Sons board meeting (is the casting vote used?) and whether the Tata Trusts appeal the Bombay HC order",
+   "expected": "Board meeting Nov 30; Bombay HC next hearing Jan 18, 2027 (PTI)",
+   "checkDate": "2026-12-01",
+   "happened": "",
+   "eventId": "E-261129-21"
   }
  ]
 }
