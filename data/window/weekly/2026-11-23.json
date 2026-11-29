@@ -72,5 +72,43 @@
    "explain": "GDDKiA opened the missing connectors at Mistrzejowice, closing Kraków's expressway ring road.",
    "from": "news"
   }
+ ],
+ "lessonQuiz": [
+  {
+   "q": "Under Poland's Constitution, which of these is universally binding law?",
+   "options": [
+    "A cabinet resolution",
+    "A prime minister's order",
+    "A ministerial regulation issued under a statutory authorisation",
+    "A ministry's press guidance"
+   ],
+   "answer": 2,
+   "explain": "Article 87 lists the Constitution, statutes, ratified treaties and regulations (plus local law in its area); resolutions and orders bind only inside government.",
+   "from": "lesson"
+  },
+  {
+   "q": "Why did Poland need its own act to make the EU's Digital Services Act work, even though it is a regulation?",
+   "options": [
+    "EU regulations only apply after each Sejm votes to accept them",
+    "Regulations apply directly, but states still have to name enforcers and set procedures and penalties",
+    "The DSA is really a directive",
+    "The Constitutional Tribunal must approve every EU regulation"
+   ],
+   "answer": 1,
+   "explain": "A regulation needs no transposition, but national law still has to designate the authority and procedures that enforce it.",
+   "from": "lesson"
+  },
+  {
+   "q": "Which central bank would be hardest for an ordinary parliamentary majority to restructure, and why?",
+   "options": [
+    "The Fed, because it is named in the US Constitution",
+    "The RBI, because India's government cannot appoint MPC members",
+    "The NBP, because its role is written into Poland's Constitution (Article 227)",
+    "All three equally, since each rests on an ordinary statute"
+   ],
+   "answer": 2,
+   "explain": "The Fed and RBI rest on statutes, and India's government even appoints three MPC members; the NBP's monopoly on monetary policy is constitutional.",
+   "from": "lesson"
+  }
  ]
 }

@@ -2948,6 +2948,103 @@
      "why": "A concise account of the delegates, the plans and the compromises."
     }
    ]
+  },
+  {
+   "id": "REV-261129",
+   "review": true,
+   "unit": "Weekly review",
+   "title": "Week of 2026-11-23",
+   "dateTaught": "2026-11-29",
+   "minutes": 5,
+   "prevQuestion": "Name the two big compromises of the 1787 Convention and explain how each still shapes US politics today.",
+   "prevAnswer": "The Connecticut Compromise gave the House seats by population and the Senate two per state, which is why small states hold outsized power in the Senate and the Electoral College. The Three-fifths Compromise counted enslaved people as three-fifths of a person for apportionment, boosting slave states' power until the 14th Amendment ended it after the Civil War.",
+   "body": "Two weeks ago we asked how a majority turns into law, and last week how power is shared out between the centre, the regions and the agencies. This week went one layer deeper: once a law exists, who turns it into detailed rules, who controls the money, and why the three systems were built that way in the first place.\n\n**The ladder of rules.** Lesson 15 showed Poland's closed list of binding law: the Constitution, acts of the Sejm, ratified treaties, ministerial regulations that need a precise statutory authorisation, and local law such as Kraków's planned Clean Transport Zone resolution. Lesson 17 found the same pattern in India, where ministries write rules under acts and publish them in the Gazette of India, but with one extra tool: an **ordinance** lets the Union Cabinet make law with the force of a statute while Parliament is not sitting, as long as Parliament later approves it. Neither the US president (Lesson 14) nor Poland's government has a peacetime power like that.\n\n**The layer above Warsaw.** Lesson 16 added Brussels. In trade and competition the EU alone decides, which is why reported US tariffs name \"the EU\" and not Poland. Regulations apply directly, directives must be transposed, and even a regulation like the [#Digital Services Act](https://en.wikipedia.org/wiki/Digital_Services_Act) needs a national act to name enforcers, the act President [@Karol Nawrocki](https://en.wikipedia.org/wiki/Karol_Nawrocki) vetoed.\n\n> Poland joined the EU in the [#2004 enlargement of the European Union](https://en.wikipedia.org/wiki/2004_enlargement_of_the_European_Union), on 1 May 2004, alongside nine other states.\n\n**Money.** Lessons 18 and 19 split money into two jobs. Central banks set its price: the Fed's FOMC, Poland's RPP and India's MPC each balance independence against accountability, and Poland's NBP is the hardest to change because its role sits in the Constitution. Legislatures decide how it is spent, and the consequences of delay differ sharply: a US funding gap means a shutdown (the current stopgap runs out on 11 December), Poland simply runs on the government's draft while the Sejm votes the 2027 budget on 4 December, and the EU's 2028–2034 budget stalled this week because it needs unanimity, giving Prime Minister [@Donald Tusk](https://en.wikipedia.org/wiki/Donald_Tusk) real leverage.\n\n> The Fed was created by the [#Federal Reserve Act](https://en.wikipedia.org/wiki/Federal_Reserve_Act), signed by [@Woodrow Wilson](https://en.wikipedia.org/wiki/Woodrow_Wilson) in December 1913.\n\n**Why it all looks this way.** Lesson 20 opened Unit 3 by going back to 1787. The US framers were repairing the failed Articles of Confederation, so they split power across branches and between nation and states, and bought union with the [#Connecticut Compromise](https://en.wikipedia.org/wiki/Connecticut_Compromise). They also tied House seats to a census every ten years. That clause is the cleanest way into today's top Indian story: the revised delimitation bills that reach Parliament on Monday would add seats for every state but keep each state's share frozen, the opposite of the American choice. They need a two-thirds majority, which is why the DMK's switch to backing them, and the rest of the INDIA bloc's decision to vote no, matter so much.\n\nPut together, the week's lessons give one test for any news story about a new rule: which rung of the ladder made it, who can undo it, and who pays for it.",
+   "comparison": [
+    {
+     "aspect": "Detailed rules under a law",
+     "US": "Agency regulations in the Federal Register",
+     "Poland": "Ministerial regulations (rozporządzenia) in Dziennik Ustaw",
+     "India": "Rules and notifications in the Gazette of India"
+    },
+    {
+     "aspect": "Executive law-making without the legislature",
+     "US": "None: executive orders cannot create new law",
+     "Poland": "Only under martial law",
+     "India": "Ordinances (Article 123), lapsing unless Parliament approves"
+    },
+    {
+     "aspect": "Outside layer of law",
+     "US": "–",
+     "Poland": "EU regulations and directives",
+     "India": "–"
+    },
+    {
+     "aspect": "Who sets interest rates",
+     "US": "FOMC of the Federal Reserve",
+     "Poland": "RPP (Monetary Policy Council) of the NBP",
+     "India": "MPC of the Reserve Bank of India"
+    },
+    {
+     "aspect": "If the budget is late",
+     "US": "Continuing resolution or shutdown",
+     "Poland": "Government works from its draft; no shutdown",
+     "India": "Vote on account keeps money flowing"
+    },
+    {
+     "aspect": "How seats follow population",
+     "US": "House reapportioned after every census",
+     "Poland": "Sejm seats per constituency recalculated by population",
+     "India": "State shares of Lok Sabha seats frozen since 1976"
+    }
+   ],
+   "check": [
+    {
+     "q": "A Polish minister issues a regulation that sets fines the authorising act never mentions. What is the most likely result?",
+     "options": [
+      "It binds citizens because ministers may regulate any matter in their portfolio",
+      "It lacks a legal basis, so courts can refuse to apply it and the Constitutional Tribunal can strike it down",
+      "It becomes valid once published in Dziennik Ustaw",
+      "It must be confirmed by the European Commission"
+     ],
+     "answer": 1,
+     "explain": "A regulation may only go as far as its statutory authorisation (Article 92). Going beyond it removes its legal basis, as with many 2020 lockdown fines."
+    },
+    {
+     "q": "Which of these can make law with the force of a statute while the legislature is not sitting, outside any emergency?",
+     "options": [
+      "A US executive order",
+      "A Polish prime minister's order",
+      "An Indian ordinance under Article 123",
+      "An EU directive"
+     ],
+     "answer": 2,
+     "explain": "Only India's ordinance has statutory force in peacetime; it must be laid before Parliament and lapses six weeks after it reassembles unless replaced by an act."
+    },
+    {
+     "q": "Why can the US federal government shut down, while Poland's cannot?",
+     "options": [
+      "Poland's Sejm must pass the budget unanimously",
+      "In Poland, if the budget act is not in force on 1 January the government runs on its draft budget",
+      "The NBP funds the Polish government directly when the budget is late",
+      "The EU pays Poland's bills during a delay"
+     ],
+     "answer": 1,
+     "explain": "US agencies need appropriations to spend; Poland's Constitution lets the government operate on its draft until the budget act is adopted."
+    },
+    {
+     "q": "How does India's delimitation plan differ from the rule written into the US Constitution in 1787?",
+     "options": [
+      "India would redistribute seats after every census; the US never does",
+      "The US reallocates House seats among states after each census; India's plan keeps each state's share frozen",
+      "Both freeze seat shares permanently",
+      "The US sets seats by state area, India by population"
+     ],
+     "answer": 1,
+     "explain": "The US census clause moves House seats with population every ten years. India froze state shares in 1976, and the new bills would add seats while keeping those shares."
+    }
+   ],
+   "recallQ": "Follow one rule from Brussels to a Kraków resident: which instruments could carry an EU goal into binding Polish law, and which body could block the final step?",
+   "recallA": "An EU directive sets the goal, which Poland transposes through an act of the Sejm; the act can authorise a minister to issue a detailed regulation, and a city council can add local law where a statute allows. Each rung needs the one above it, and the President can veto the act, as Nawrocki did with the law enforcing the Digital Services Act."
   }
  ]
 }
