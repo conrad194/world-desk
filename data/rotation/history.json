@@ -2211,6 +2211,107 @@
    "prevAnswer": "Congo sued Uganda for invading, occupying Ituri and plundering its resources. In 2005 the court found Uganda had violated Congo's sovereignty and was responsible for abuses and looting; in 2022 it set reparations at $325 million, paid over five years.",
    "recallQ": "What did the joint resolution of 1 December 1989 declare, and why did it end up in Armenia's constitution?",
    "recallA": "Soviet Armenia's parliament and Nagorno-Karabakh's Armenian council jointly proclaimed Karabakh's reunification with Armenia. Armenia's 1990 Declaration of Independence cited it in its preamble, and the 1995 constitution grounded itself in that declaration, which is why Azerbaijan treats the constitution as carrying a territorial claim."
+  },
+  {
+   "id": "2026-11-29",
+   "date": "2026-11-29",
+   "segment": "EU politics + cross-cutting",
+   "title": "How the EU got to its 22nd sanctions package against Russia",
+   "thread": "US–Russia diesel deal and sanctions",
+   "eventIds": [
+    "E-261129-08"
+   ],
+   "minutes": 4,
+   "hook": "[[p:Ursula von der Leyen]] has tabled the EU's 22nd sanctions package against Russia, aimed at banks, energy services and shadow-fleet tankers. The number itself tells a story: a regime born after Crimea in 2014, built for unanimity and grown one patch at a time.",
+   "body": "Before 2014 the European Union had never sanctioned a major power on its doorstep. Its sanctions toolbox, built under the [[p:Common Foreign and Security Policy]] {{note: The CFSP was created by the 1992 Maastricht Treaty as the EU's intergovernmental foreign-policy pillar, run by unanimity.}}, had mostly targeted small states and regimes. That design still shapes every package today: each one is a Council decision that all member states must approve, so every new round is a negotiation among 27 capitals.\n\nThe first round came in March 2014, after the [[e:Annexation of Crimea by the Russian Federation|annexation of Crimea]]. It was cautious: asset freezes and travel bans on a list of individuals. Many governments, Germany and Italy among them, depended on Russian gas and trade and wanted to keep channels open. What changed the mood was the downing of [[e:Malaysia Airlines Flight 17]] {{note: A Boeing 777 shot down over eastern Ukraine on 17 July 2014, killing all 298 people aboard, most of them Dutch.}} over Russian-backed separatist territory. Within two weeks the EU adopted its first sectoral measures, limiting Russian state banks' access to European capital markets and restricting arms, dual-use goods and oil-drilling technology. Moscow answered with a ban on most Western food imports.\n\nIn March 2015 EU leaders tied the economic sanctions to full implementation of the [[e:Minsk agreements]] {{note: Ceasefire deals for eastern Ukraine signed in Minsk in September 2014 and February 2015, brokered by France and Germany.}}. Since Minsk was never fully carried out, the measures were rolled over every six months for seven years. Each rollover again needed unanimity, which gave any one government a recurring chance to threaten a veto in exchange for concessions.\n\nThe [[e:Russian invasion of Ukraine|full-scale invasion]] in February 2022 turned this slow regime into a production line. Within days the EU banned transactions with Russia's central bank and cut several Russian banks off [[p:Society for Worldwide Interbank Financial Telecommunication|SWIFT]]. Packages followed one after another, because unanimity made it easier to agree a series of narrower steps than a single sweeping one. The sixth package, in June 2022, banned most seaborne Russian oil, with an exemption for pipeline crude that landlocked Hungary and Slovakia insisted on. In December the EU and the G7 added a price cap on Russian oil sold to third countries.\n\nEach step set up the next. Russia rerouted its oil through an ageing [[p:Russian shadow fleet|\"shadow fleet\"]] of tankers with opaque owners and insurers. The EU's answer, from 2024, was to start listing individual ships by name. Third countries that resold banned Western goods led to listings of firms in China, Turkey and the Gulf. Gas, long untouchable, finally came in with the 19th package of October 2025, which set a ban on Russian LNG imports from 2027.\n\nSo the 22nd package is less a fresh escalation than the latest patch on a system designed in 2014 for a smaller crisis. It still runs on unanimity, and the objections from Ireland, France and Italy show that the bargaining begins all over again with every round.",
+   "timeline": [
+    {
+     "when": "Mar 2014",
+     "text": "After the [[e:Annexation of Crimea by the Russian Federation|annexation of Crimea]], the EU imposes its first asset freezes and travel bans on individuals."
+    },
+    {
+     "when": "Jul 2014",
+     "text": "After the downing of [[e:Malaysia Airlines Flight 17|MH17]], the EU adopts sectoral sanctions on Russian finance, arms, dual-use goods and oil technology."
+    },
+    {
+     "when": "Mar 2015",
+     "text": "EU leaders link the economic sanctions to full implementation of the [[e:Minsk agreements]]; six-month rollovers follow for seven years."
+    },
+    {
+     "when": "Feb 2022",
+     "text": "The [[e:Russian invasion of Ukraine|full-scale invasion]] triggers rapid packages: a central bank transaction ban and SWIFT cut-offs."
+    },
+    {
+     "when": "Jun 2022",
+     "text": "The sixth package bans most seaborne Russian oil, exempting pipeline crude for Hungary and Slovakia."
+    },
+    {
+     "when": "Dec 2022",
+     "text": "The EU and the G7 impose a price cap on Russian seaborne crude."
+    },
+    {
+     "when": "Oct 2025",
+     "text": "The 19th package sets a ban on Russian LNG imports from 2027."
+    },
+    {
+     "when": "Nov 2026",
+     "text": "Von der Leyen presents the 22nd package: about 60 more banks, energy-infrastructure services, 70+ tankers and an entry ban on Russian ex-combatants."
+    }
+   ],
+   "perspectives": [
+    {
+     "side": "EU institutions and Ukraine",
+     "view": "Sanctions are a lawful, measured response to Russia's violations of Ukraine's sovereignty, meant to drain the money and technology behind the war. Each package closes loopholes that Russia found in the last one."
+    },
+    {
+     "side": "Russia",
+     "view": "Moscow calls the measures illegitimate unilateral restrictions with no UN Security Council mandate, part of an economic war by the West. It argues they have hurt Europe's own economy more than Russia's, which has turned to Asian markets."
+    },
+    {
+     "side": "Sceptics inside the EU",
+     "view": "Governments such as Hungary's and Slovakia's have long argued that sanctions raise European energy costs without changing Russia's course, and have used the unanimity rule to win exemptions or delay renewals."
+    }
+   ],
+   "keyTerms": [
+    {
+     "term": "Restrictive measures",
+     "meaning": "The EU's legal term for sanctions: a Council decision under the [[p:Common Foreign and Security Policy]], adopted by unanimity, plus a regulation that makes it binding on businesses."
+    },
+    {
+     "term": "Sectoral sanctions",
+     "meaning": "Measures aimed at whole parts of an economy, such as banking, energy or defence, rather than at named individuals."
+    },
+    {
+     "term": "Shadow fleet",
+     "meaning": "Ageing tankers with obscure ownership and insurance that carry Russian oil outside Western price-cap rules."
+    },
+    {
+     "term": "Rollover",
+     "meaning": "The periodic renewal of EU sanctions; each one needs every member state's agreement, which opens a window for vetoes."
+    }
+   ],
+   "whyItMatters": "Because every package and every renewal needs all 27 governments, the EU's leverage over Russia is only as strong as its least willing member. That is why the 22nd package could be watered down on alumina or the ex-combatant ban, and why the pre-Christmas target matters. Watch whether it is adopted intact alongside the 17–18 Dec budget summit, where the same holdouts are bargaining over the Ukraine loan.",
+   "readMore": [
+    {
+     "title": "International sanctions during the Russo-Ukrainian war (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/International_sanctions_during_the_Russo-Ukrainian_war",
+     "why": "Broad overview of sanctions since 2014 by the EU, US and others, with links to each package."
+    },
+    {
+     "title": "EU restrictive measures in response to the crisis in Ukraine (EEAS)",
+     "url": "https://www.eeas.europa.eu/node/8322_en",
+     "why": "The EU's own account of how the 2014 sanctions were built and linked to Minsk."
+    },
+    {
+     "title": "EU adopts 19th package of sanctions against Russia (European Commission)",
+     "url": "https://finance.ec.europa.eu/news/eu-adopts-19th-package-sanctions-against-russia-2025-10-23_en",
+     "why": "Official summary of the package that brought in the LNG ban and more shadow-fleet listings."
+    }
+   ],
+   "prevQuestion": "What did the joint resolution of 1 December 1989 declare, and why did it end up in Armenia's constitution?",
+   "prevAnswer": "Soviet Armenia's parliament and Nagorno-Karabakh's Armenian council jointly proclaimed Karabakh's reunification with Armenia. Armenia's 1990 Declaration of Independence cited it in its preamble, and the 1995 constitution grounded itself in that declaration, which is why Azerbaijan treats the constitution as carrying a territorial claim.",
+   "recallQ": "Why did the EU's 2022 oil embargo exempt pipeline crude, and which countries pushed for it?",
+   "recallA": "Landlocked Hungary and Slovakia, along with Czechia, relied on Russian crude through the Druzhba pipeline and had no quick alternative supply. The exemption was the price of getting unanimity for the sixth package in June 2022."
   }
  ]
 }
