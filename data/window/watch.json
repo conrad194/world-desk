@@ -3079,6 +3079,17 @@
    "checkDate": "2026-12-04",
    "happened": "",
    "eventId": "E-261128-42"
+  },
+  {
+   "id": "W-261129-01",
+   "dateAdded": "2026-11-29",
+   "place": "Kraków",
+   "domain": "Culture, media & sport",
+   "what": "Mayor's response to the 25 Nov Music Centre resolution, and whether ARMK signs a 10-year lease (and on what fees) with Capella Cracoviensis/Sinfonietta Cracovia",
+   "expected": "Deputy Mayor Hoffman: ARMK runs the building in 2027 as a transition year; opening planned for spring 2027 (LoveKraków)",
+   "checkDate": "2026-12-31",
+   "happened": "",
+   "eventId": "E-261129-12"
   }
  ]
 }
