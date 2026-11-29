@@ -1,0 +1,728 @@
+{
+ "date": "2026-11-29",
+ "segment": "EU politics + cross-cutting",
+ "windowFrom": "2026-11-22",
+ "tier1Summary": "Europe's budget summit collapsed: frugal states and the cohesion camp are far apart on [[p:António Costa]]'s 2028–34 box, and three states are staying out of a €45bn Ukraine loan. Leaders try again on 17–18 Dec. [[p:Ursula von der Leyen]] tabled a 22nd Russia sanctions package, and gas storage is at a 15-year seasonal low.\n\nSpain votes today with the right ahead, Sweden holds its third PM vote on Monday, and Belgium's government gives itself until 1 Jan. Serbia elects a president on 27 Dec.\n\nElsewhere, [[p:Benjamin Netanyahu]] offered [[p:Gadi Eisenkot]] a rotating premiership, Taiwan's DPP gained ground in local elections, Ukraine launched one of its largest drone attacks on Russia, and Iran claims a tanker hit a mine near Hormuz.",
+ "segmentItems": [
+  {
+   "id": "E-261129-05",
+   "segment": "EU politics + cross-cutting",
+   "country": "EU",
+   "text": "The 26 Nov summit failed because frugal states want about €50bn more cut from [[p:António Costa]]'s budget box while 17 cohesion states say he already cut too much. Leaders try again on 17–18 Dec.",
+   "tier": 1,
+   "verification": "Confirmed",
+   "reporter": "Jorge Liboreiro",
+   "outlet": "Euronews",
+   "opinion": "analysis",
+   "thread": "EU budget 2028–34",
+   "links": [
+    {
+     "label": "Euronews",
+     "url": "https://www.euronews.com/2026/11/28/what-now-for-the-eu-budget-after-a-chaotic-inconclusive-summit"
+    },
+    {
+     "label": "Cross-check",
+     "url": "https://euperspectives.eu/2026/11/eu-budget-deadlock-brussels-summit/"
+    }
+   ],
+   "paywalled": false
+  },
+  {
+   "id": "E-261129-06",
+   "segment": "EU politics + cross-cutting",
+   "country": "EU / Ukraine",
+   "text": "24 states back the €45bn Ukraine loan for 2027; Hungary, Czechia and Slovakia opt out. Ritzau reports [[p:Friedrich Merz]] threatened to halt budget talks unless all 27 pay in.",
+   "tier": 1,
+   "verification": "Confirmed",
+   "reporter": "Ritzau (unbylined)",
+   "outlet": "The Copenhagen Post; Euronews",
+   "opinion": "",
+   "thread": "EU budget 2028–34",
+   "links": [
+    {
+     "label": "The Copenhagen Post",
+     "url": "https://cphpost.dk/2026-11-27/global/eu-remains-divided-over-new-e45-billion-loan-to-ukraine/"
+    },
+    {
+     "label": "Cross-check",
+     "url": "https://www.euronews.com/2026/11/28/what-now-for-the-eu-budget-after-a-chaotic-inconclusive-summit"
+    }
+   ],
+   "paywalled": false
+  },
+  {
+   "id": "E-261129-08",
+   "segment": "EU politics + cross-cutting",
+   "country": "EU / Russia",
+   "text": "[[p:Ursula von der Leyen]] tabled the 22nd Russia package: about 60 more banks, energy-infrastructure services, 70+ shadow-fleet tankers and an entry ban on ex-combatants. Adoption is targeted before Christmas.",
+   "tier": 1,
+   "verification": "Confirmed",
+   "reporter": "Jorge Liboreiro",
+   "outlet": "Euronews",
+   "opinion": "",
+   "thread": "US–Russia diesel deal and sanctions",
+   "links": [
+    {
+     "label": "Euronews",
+     "url": "https://www.euronews.com/2026/11/23/eu-goes-after-russias-banks-soldiers-and-athletes-in-new-sanctions-package"
+    },
+    {
+     "label": "Cross-check",
+     "url": "https://english.news.cn/20261124/a4b534f2abde429ab230b5f86d805e3c/c.html"
+    }
+   ],
+   "paywalled": false
+  },
+  {
+   "id": "E-261129-11",
+   "segment": "EU politics + cross-cutting",
+   "country": "EU / Ukraine / Moldova",
+   "text": "Clusters 4 and 5 for Ukraine and Moldova could open around the 15 Dec General Affairs Council, EU sources say; the date is not fixed.",
+   "tier": 2,
+   "verification": "Reported",
+   "reporter": "",
+   "outlet": "The New Union Post; European Pravda",
+   "opinion": "",
+   "thread": "EU enlargement: Ukraine and Moldova",
+   "links": [
+    {
+     "label": "The New Union Post",
+     "url": "https://newunionpost.eu/2026/11/23/ukraine-moldova-opening-clusters-4-5-eu/"
+    },
+    {
+     "label": "Cross-check",
+     "url": "https://www.yahoo.com/news/world/articles/eu-moves-towards-approving-ukraines-075800957.html"
+    }
+   ],
+   "paywalled": false
+  },
+  {
+   "id": "E-261129-13",
+   "segment": "EU politics + cross-cutting",
+   "country": "EU",
+   "text": "Gas storage was 67.2% on 25 Nov, the lowest for the date since 2011, with Qatari LNG under force majeure.",
+   "tier": 2,
+   "verification": "Reported",
+   "reporter": "Dave Barr",
+   "outlet": "Startup Fortune",
+   "opinion": "",
+   "thread": "European energy security",
+   "links": [
+    {
+     "label": "Startup Fortune",
+     "url": "https://startupfortune.com/european-gas-prices-stay-high-as-storage-sinks-to-a-record-low-for-the-date/"
+    },
+    {
+     "label": "Cross-check",
+     "url": "https://www.energyflux.news/burn-now-pay-later/"
+    }
+   ],
+   "paywalled": false
+  },
+  {
+   "id": "E-261129-25",
+   "segment": "EU politics + cross-cutting",
+   "country": "Spain",
+   "text": "Spain votes today; final polls gave the [[p:People's Party (Spain)|PP]] and [[p:Vox (political party)|Vox]] a majority together. Results from 21:00 CET.",
+   "tier": 2,
+   "verification": "Reported",
+   "reporter": "Arnau Blanch, Aleix Moldes",
+   "outlet": "ARA",
+   "opinion": "",
+   "thread": "Spanish snap election 2026",
+   "links": [
+    {
+     "label": "ARA",
+     "url": "https://es.ara.cat/politica/elecciones-generales/dicen-encuestas-elecciones-espanolas-29-n_1_5874092.html"
+    },
+    {
+     "label": "Cross-check",
+     "url": "https://www.aljazeera.com/news/2026/11/27/spains-2026-election-explained-in-maps-and-charts"
+    }
+   ],
+   "paywalled": false
+  },
+  {
+   "id": "E-261129-19",
+   "segment": "EU politics + cross-cutting",
+   "country": "Sweden",
+   "text": "Sweden's [[p:Centre Party (Sweden)|Centre Party]] {{note: Swedish party founded in 1913 as the Farmers' League, renamed the Centre Party in 1957.}} leadership will back [[p:Ulf Kristersson]] in Monday's PM vote, without a deal with the [[p:Sweden Democrats]]; the leadership was split.",
+   "tier": 2,
+   "verification": "Confirmed",
+   "reporter": "SVT Nyheter (Julia Wide)",
+   "outlet": "SVT",
+   "opinion": "",
+   "thread": "Swedish government formation 2026",
+   "links": [
+    {
+     "label": "SVT",
+     "url": "https://www.svt.se/nyheter/inrikes/c-ledningen-sager-ja-till-ulf-kristersson"
+    },
+    {
+     "label": "Cross-check",
+     "url": "https://www.svt.se/nyheter/inrikes/efter-cs-odesmote-det-har-hander-nu"
+    }
+   ],
+   "paywalled": false
+  },
+  {
+   "id": "E-261129-23",
+   "segment": "EU politics + cross-cutting",
+   "country": "Belgium",
+   "text": "Belgium's [[p:Bart De Wever]] says his government ends without a budget by 1 Jan; partners widened the effort to €13bn, but [[p:Vooruit (political party)|Vooruit]] wants a millionaires' tax first.",
+   "tier": 2,
+   "verification": "Confirmed",
+   "reporter": "Belga; Stefan Grommen",
+   "outlet": "L'Avenir (Belga); RTBF; VRT NWS",
+   "opinion": "",
+   "thread": "",
+   "links": [
+    {
+     "label": "L'Avenir (Belga)",
+     "url": "https://www.lavenir.net/actu/monde/2026/11/23/crise-du-budget-federal-le-kern-sest-reuni-a-9h30-nous-voudrions-bien-avoir-un-oui-de-vooruit-DWX7ACFELVGU5GTJDA2V2LPAMA/"
+    },
+    {
+     "label": "Cross-check",
+     "url": "https://www.rtbf.be/article/bart-de-wever-reunit-les-cinq-presidents-des-partis-de-la-majorite-11820529"
+    }
+   ],
+   "paywalled": false
+  },
+  {
+   "id": "E-261129-22",
+   "segment": "EU politics + cross-cutting",
+   "country": "France",
+   "text": "France's joint committee on the social security budget failed over pensions; the bill returns for a new reading as PM [[p:Sébastien Lecornu]] seeks a deal.",
+   "tier": 2,
+   "verification": "Confirmed",
+   "reporter": "Nicolas Monnier; Alexandre Panizzo",
+   "outlet": "NosParlementaires; Previssima",
+   "opinion": "",
+   "thread": "France fiscal and political crisis",
+   "links": [
+    {
+     "label": "NosParlementaires",
+     "url": "https://nosparlementaires.fr/actualites/plfss-2027-calendrier-examen-date-par-date"
+    },
+    {
+     "label": "Cross-check",
+     "url": "https://www.previssima.fr/actualite/budget-de-la-securite-sociale-2027-les-retraites-au-cur-des-desaccords-parlementaires.html"
+    }
+   ],
+   "paywalled": false
+  },
+  {
+   "id": "E-261129-17",
+   "segment": "EU politics + cross-cutting",
+   "country": "Serbia",
+   "text": "Serbia's acting president Aleksandar Čupić of the [[p:Student List]] called the presidential election for 27 Dec; there is still no government.",
+   "tier": 2,
+   "verification": "Confirmed",
+   "reporter": "BBC News na srpskom; Aleksandar Vasovic",
+   "outlet": "Danas (BBC Serbian); Reuters",
+   "opinion": "",
+   "thread": "Serbia protests and election",
+   "links": [
+    {
+     "label": "Danas (BBC Serbian)",
+     "url": "https://www.danas.rs/bbc-news-serbian/raspisani-predsednicki-izbori-u-srbiji-za-27-decembar-manje-od-mesec-dana-za-kampanju/"
+    },
+    {
+     "label": "Cross-check",
+     "url": "https://www.thestar.com.my/news/world/2026/11/27/serbia039s-student-movement-yet-to-name-prime-minister-as-deadlines-loom"
+    }
+   ],
+   "paywalled": false
+  },
+  {
+   "id": "E-261129-30",
+   "segment": "EU politics + cross-cutting",
+   "country": "Georgia",
+   "text": "Tens of thousands rallied peacefully in Tbilisi on the protests' second anniversary; PM [[p:Irakli Kobakhidze]] still refuses to repeal the foreign-influence laws.",
+   "tier": 2,
+   "verification": "Confirmed",
+   "reporter": "Nela Heidner; Ana Dumbadze",
+   "outlet": "Euronews; Georgia Today",
+   "opinion": "",
+   "thread": "Georgia democratic backsliding",
+   "links": [
+    {
+     "label": "Euronews",
+     "url": "https://www.euronews.com/2026/11/29/tens-of-thousands-rally-in-georgia-to-demand-return-to-eu-path"
+    },
+    {
+     "label": "Cross-check",
+     "url": "https://georgiatoday.ge/protest-rally-marking-two-years-of-continuous-demonstrations-concludes-at-freedom-square/"
+    }
+   ],
+   "paywalled": false
+  },
+  {
+   "id": "E-261129-31",
+   "segment": "EU politics + cross-cutting",
+   "country": "UN",
+   "text": "The [[p:United Nations Security Council|Security Council]] holds a tenth straw poll for Secretary-General on 30 Nov; [[p:Rebeca Grynspan]] still faces two permanent-member objections.",
+   "tier": 2,
+   "verification": "Confirmed",
+   "reporter": "",
+   "outlet": "Security Council Report",
+   "opinion": "",
+   "thread": "UN Secretary-General selection 2026",
+   "links": [
+    {
+     "label": "Security Council Report",
+     "url": "https://www.securitycouncilreport.org/whatsinblue/2026/11/tenth-security-council-straw-poll-on-un-secretary-general-candidates.php"
+    },
+    {
+     "label": "Cross-check",
+     "url": "https://www.aljazeera.com/news/2026/11/16/us-and-rivals-spar-over-next-un-boss-as-race-lurches-towards-deadline"
+    }
+   ],
+   "paywalled": false
+  },
+  {
+   "id": "E-261129-33",
+   "segment": "EU politics + cross-cutting",
+   "country": "Ukraine",
+   "text": "The [[p:Zaporizhzhia Nuclear Power Plant]] lost its last outside power line and has about ten days of diesel; [[p:Rafael Grossi]] seeks a local ceasefire for repairs.",
+   "tier": 2,
+   "verification": "Confirmed",
+   "reporter": "WNN staff",
+   "outlet": "World Nuclear News",
+   "opinion": "",
+   "thread": "",
+   "links": [
+    {
+     "label": "World Nuclear News",
+     "url": "https://world-nuclear-news.org/articles/iaea-seeks-fresh-local-ceasefire-for-zaporizhzhia-power-line-repairs"
+    },
+    {
+     "label": "Cross-check",
+     "url": "https://en.lb.ua/news/2026/11/27/51728_iaea_talks_ukraine_russia_ninth.html"
+    }
+   ],
+   "paywalled": false
+  }
+ ],
+ "tier1Check": [
+  {
+   "id": "E-261129-01",
+   "segment": "Middle East",
+   "country": "Israel",
+   "text": "[[p:Benjamin Netanyahu]] offered [[p:Gadi Eisenkot]] the first turn in a rotating premiership; the two began talks on 29 Nov.",
+   "tier": 1,
+   "verification": "Confirmed",
+   "reporter": "Al Jazeera Staff; Ariela Karmel",
+   "outlet": "Al Jazeera English; The Times of Israel",
+   "opinion": "",
+   "thread": "Israeli election 2026",
+   "links": [
+    {
+     "label": "Al Jazeera English",
+     "url": "https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness"
+    },
+    {
+     "label": "Cross-check",
+     "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-netanyahu-begin-meeting-at-idf-hq-amid-efforts-for-potential-unity-government-yashar-meeting-separately-with-byachad/"
+    }
+   ],
+   "paywalled": false
+  },
+  {
+   "id": "E-261129-02",
+   "segment": "East & Southeast Asia",
+   "country": "Taiwan",
+   "text": "Taiwan: the [[p:Kuomintang]] held Taipei and New Taipei, but the [[p:Democratic Progressive Party|DPP]] gained about five posts and a referendum to drop the nuclear-free policy passed. Beijing repeated its reunification line.",
+   "tier": 1,
+   "verification": "Confirmed",
+   "reporter": "Su Meng-chuang, Chang Tsai-chien; Esme Yeh",
+   "outlet": "Taipei Times; Al Jazeera English",
+   "opinion": "",
+   "thread": "Taiwan Strait",
+   "links": [
+    {
+     "label": "Taipei Times",
+     "url": "https://www.taipeitimes.com/News/front/archives/2026/11/29/2003868572"
+    },
+    {
+     "label": "Cross-check",
+     "url": "https://www.aljazeera.com/news/2026/11/29/china-insists-on-reunification-after-taiwan-governing-partys-poll-gains"
+    }
+   ],
+   "paywalled": false
+  },
+  {
+   "id": "E-261129-03",
+   "segment": "Russia–Ukraine & European security",
+   "country": "Russia / Ukraine",
+   "text": "Russia claimed it downed 1,246 Ukrainian drones overnight into 28 Nov, about 460 aimed at the Moscow region; Ukraine says it hit refineries and oil-pumping sites.",
+   "tier": 1,
+   "verification": "Reported",
+   "reporter": "Kateryna Hodunova; Al Jazeera Staff",
+   "outlet": "The Kyiv Independent; Al Jazeera English",
+   "opinion": "",
+   "thread": "Russia–Ukraine front line and long-range strikes",
+   "links": [
+    {
+     "label": "The Kyiv Independent",
+     "url": "https://kyivindependent.com/ukraine-reportedly-launches-massive-attack-on-moscow-oblast-with-460-drones/"
+    },
+    {
+     "label": "Cross-check",
+     "url": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10"
+    }
+   ],
+   "paywalled": false
+  },
+  {
+   "id": "E-261129-04",
+   "segment": "Middle East",
+   "country": "Iran / Strait of Hormuz",
+   "text": "Iran claimed a tanker hit a mine and burned near Hormuz and said the strait stays closed until its demands are met; not independently verified.",
+   "tier": 1,
+   "verification": "Claimed",
+   "reporter": "Reuters; Al Jazeera liveblog team",
+   "outlet": "The Express Tribune (Reuters); Al Jazeera English",
+   "opinion": "",
+   "thread": "US–Iran war and Hormuz",
+   "links": [
+    {
+     "label": "The Express Tribune (Reuters)",
+     "url": "https://tribune.com.pk/story/2642944/iran-says-us-drone-hit-fishing-boat-one-missing"
+    },
+    {
+     "label": "Cross-check",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues"
+    }
+   ],
+   "paywalled": false
+  }
+ ],
+ "readInFull": [
+  {
+   "readingId": "RL-261129-01",
+   "title": "What now for the EU budget after a chaotic, inconclusive summit?",
+   "reporter": "Jorge Liboreiro",
+   "outlet": "Euronews",
+   "url": "https://www.euronews.com/2026/11/28/what-now-for-the-eu-budget-after-a-chaotic-inconclusive-summit",
+   "why": "The clearest map of the camps, vetoes and Ukraine-loan link before the December summit.",
+   "segment": "EU politics + cross-cutting",
+   "language": "English"
+  },
+  {
+   "readingId": "RL-261129-02",
+   "title": "Raspisani predsednički izbori u Srbiji za 27. decembar",
+   "reporter": "BBC News na srpskom",
+   "outlet": "Danas",
+   "url": "https://www.danas.rs/bbc-news-serbian/raspisani-predsednicki-izbori-u-srbiji-za-27-decembar-manje-od-mesec-dana-za-kampanju/",
+   "why": "Rules and timetable of Serbia's snap presidential race, in Serbian.",
+   "segment": "EU politics + cross-cutting",
+   "language": "Serbian"
+  }
+ ],
+ "watchThisWeek": [
+  {
+   "date": "2026-11-29",
+   "text": "Spain general election results.",
+   "segment": "EU politics + cross-cutting",
+   "watchId": "W-261108-05"
+  },
+  {
+   "date": "2026-11-29",
+   "text": "Gagauzia bashkan runoff result.",
+   "segment": "Russia–Ukraine & European security",
+   "watchId": "W-261116-01"
+  },
+  {
+   "date": "2026-11-29",
+   "text": "OPEC+ decision on 2027 output.",
+   "segment": "EU politics + cross-cutting",
+   "watchId": "W-261128-02"
+  },
+  {
+   "date": "2026-11-30",
+   "text": "Duterte's ICC trial opens.",
+   "segment": "East & Southeast Asia",
+   "watchId": "W-261111-03"
+  },
+  {
+   "date": "2026-11-30",
+   "text": "Sweden: third PM vote on Kristersson.",
+   "segment": "EU politics + cross-cutting",
+   "watchId": "W-261126-04"
+  },
+  {
+   "date": "2026-11-30",
+   "text": "Belgium: majority party leaders meet on the budget.",
+   "segment": "EU politics + cross-cutting",
+   "watchId": "W-261129-01"
+  },
+  {
+   "date": "2026-11-30",
+   "text": "UN Secretary-General race: tenth straw poll.",
+   "segment": "EU politics + cross-cutting",
+   "watchId": "W-261129-02"
+  },
+  {
+   "date": "2026-12-06",
+   "text": "Israel: Eisenkot's mandate to form a government ends.",
+   "segment": "Middle East",
+   "watchId": "W-261109-09"
+  },
+  {
+   "date": "2026-12-06",
+   "text": "Zaporizhzhia plant: power-line repair or diesel running low.",
+   "segment": "EU politics + cross-cutting",
+   "watchId": "W-261129-08"
+  }
+ ],
+ "gaps": [
+  {
+   "country": "Poland",
+   "status": "quiet"
+  },
+  {
+   "country": "Netherlands",
+   "status": "quiet"
+  },
+  {
+   "country": "Hungary (domestic)",
+   "status": "quiet"
+  },
+  {
+   "country": "Slovakia (domestic)",
+   "status": "quiet"
+  },
+  {
+   "country": "Italy (domestic)",
+   "status": "quiet"
+  },
+  {
+   "country": "Romania",
+   "status": "quiet"
+  },
+  {
+   "country": "Austria (domestic)",
+   "status": "quiet"
+  },
+  {
+   "country": "Slovenia",
+   "status": "quiet"
+  },
+  {
+   "country": "Montenegro",
+   "status": "quiet"
+  },
+  {
+   "country": "Albania",
+   "status": "quiet"
+  },
+  {
+   "country": "North Macedonia",
+   "status": "quiet"
+  },
+  {
+   "country": "Czechia (domestic)",
+   "status": "no sources found"
+  },
+  {
+   "country": "Ireland",
+   "status": "no sources found"
+  },
+  {
+   "country": "Denmark (domestic)",
+   "status": "no sources found"
+  },
+  {
+   "country": "Finland",
+   "status": "no sources found"
+  },
+  {
+   "country": "Estonia (domestic)",
+   "status": "no sources found"
+  },
+  {
+   "country": "Latvia",
+   "status": "no sources found"
+  },
+  {
+   "country": "Lithuania",
+   "status": "no sources found"
+  },
+  {
+   "country": "United Kingdom (domestic)",
+   "status": "no sources found"
+  },
+  {
+   "country": "UN Security Council (votes)",
+   "status": "quiet"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Euronews — EU",
+   "url": "https://www.euronews.com/2026/11/28/what-now-for-the-eu-budget-after-a-chaotic-inconclusive-summit",
+   "paywalled": false
+  },
+  {
+   "title": "Cross-check — EU",
+   "url": "https://euperspectives.eu/2026/11/eu-budget-deadlock-brussels-summit/",
+   "paywalled": false
+  },
+  {
+   "title": "The Copenhagen Post — EU / Ukraine",
+   "url": "https://cphpost.dk/2026-11-27/global/eu-remains-divided-over-new-e45-billion-loan-to-ukraine/",
+   "paywalled": false
+  },
+  {
+   "title": "Euronews — EU / Russia",
+   "url": "https://www.euronews.com/2026/11/23/eu-goes-after-russias-banks-soldiers-and-athletes-in-new-sanctions-package",
+   "paywalled": false
+  },
+  {
+   "title": "Cross-check — EU / Russia",
+   "url": "https://english.news.cn/20261124/a4b534f2abde429ab230b5f86d805e3c/c.html",
+   "paywalled": false
+  },
+  {
+   "title": "The New Union Post — EU / Ukraine / Moldova",
+   "url": "https://newunionpost.eu/2026/11/23/ukraine-moldova-opening-clusters-4-5-eu/",
+   "paywalled": false
+  },
+  {
+   "title": "Cross-check — EU / Ukraine / Moldova",
+   "url": "https://www.yahoo.com/news/world/articles/eu-moves-towards-approving-ukraines-075800957.html",
+   "paywalled": false
+  },
+  {
+   "title": "Startup Fortune — EU",
+   "url": "https://startupfortune.com/european-gas-prices-stay-high-as-storage-sinks-to-a-record-low-for-the-date/",
+   "paywalled": false
+  },
+  {
+   "title": "Cross-check — EU",
+   "url": "https://www.energyflux.news/burn-now-pay-later/",
+   "paywalled": false
+  },
+  {
+   "title": "ARA — Spain",
+   "url": "https://es.ara.cat/politica/elecciones-generales/dicen-encuestas-elecciones-espanolas-29-n_1_5874092.html",
+   "paywalled": false
+  },
+  {
+   "title": "Cross-check — Spain",
+   "url": "https://www.aljazeera.com/news/2026/11/27/spains-2026-election-explained-in-maps-and-charts",
+   "paywalled": false
+  },
+  {
+   "title": "SVT — Sweden",
+   "url": "https://www.svt.se/nyheter/inrikes/c-ledningen-sager-ja-till-ulf-kristersson",
+   "paywalled": false
+  },
+  {
+   "title": "Cross-check — Sweden",
+   "url": "https://www.svt.se/nyheter/inrikes/efter-cs-odesmote-det-har-hander-nu",
+   "paywalled": false
+  },
+  {
+   "title": "L'Avenir (Belga) — Belgium",
+   "url": "https://www.lavenir.net/actu/monde/2026/11/23/crise-du-budget-federal-le-kern-sest-reuni-a-9h30-nous-voudrions-bien-avoir-un-oui-de-vooruit-DWX7ACFELVGU5GTJDA2V2LPAMA/",
+   "paywalled": false
+  },
+  {
+   "title": "Cross-check — Belgium",
+   "url": "https://www.rtbf.be/article/bart-de-wever-reunit-les-cinq-presidents-des-partis-de-la-majorite-11820529",
+   "paywalled": false
+  },
+  {
+   "title": "NosParlementaires — France",
+   "url": "https://nosparlementaires.fr/actualites/plfss-2027-calendrier-examen-date-par-date",
+   "paywalled": false
+  },
+  {
+   "title": "Cross-check — France",
+   "url": "https://www.previssima.fr/actualite/budget-de-la-securite-sociale-2027-les-retraites-au-cur-des-desaccords-parlementaires.html",
+   "paywalled": false
+  },
+  {
+   "title": "Danas (BBC Serbian) — Serbia",
+   "url": "https://www.danas.rs/bbc-news-serbian/raspisani-predsednicki-izbori-u-srbiji-za-27-decembar-manje-od-mesec-dana-za-kampanju/",
+   "paywalled": false
+  },
+  {
+   "title": "Cross-check — Serbia",
+   "url": "https://www.thestar.com.my/news/world/2026/11/27/serbia039s-student-movement-yet-to-name-prime-minister-as-deadlines-loom",
+   "paywalled": false
+  },
+  {
+   "title": "Euronews — Georgia",
+   "url": "https://www.euronews.com/2026/11/29/tens-of-thousands-rally-in-georgia-to-demand-return-to-eu-path",
+   "paywalled": false
+  },
+  {
+   "title": "Cross-check — Georgia",
+   "url": "https://georgiatoday.ge/protest-rally-marking-two-years-of-continuous-demonstrations-concludes-at-freedom-square/",
+   "paywalled": false
+  },
+  {
+   "title": "Security Council Report — UN",
+   "url": "https://www.securitycouncilreport.org/whatsinblue/2026/11/tenth-security-council-straw-poll-on-un-secretary-general-candidates.php",
+   "paywalled": false
+  },
+  {
+   "title": "Cross-check — UN",
+   "url": "https://www.aljazeera.com/news/2026/11/16/us-and-rivals-spar-over-next-un-boss-as-race-lurches-towards-deadline",
+   "paywalled": false
+  },
+  {
+   "title": "World Nuclear News — Ukraine",
+   "url": "https://world-nuclear-news.org/articles/iaea-seeks-fresh-local-ceasefire-for-zaporizhzhia-power-line-repairs",
+   "paywalled": false
+  },
+  {
+   "title": "Cross-check — Ukraine",
+   "url": "https://en.lb.ua/news/2026/11/27/51728_iaea_talks_ukraine_russia_ninth.html",
+   "paywalled": false
+  },
+  {
+   "title": "Al Jazeera English — Israel",
+   "url": "https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness",
+   "paywalled": false
+  },
+  {
+   "title": "Cross-check — Israel",
+   "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-netanyahu-begin-meeting-at-idf-hq-amid-efforts-for-potential-unity-government-yashar-meeting-separately-with-byachad/",
+   "paywalled": false
+  },
+  {
+   "title": "Taipei Times — Taiwan",
+   "url": "https://www.taipeitimes.com/News/front/archives/2026/11/29/2003868572",
+   "paywalled": false
+  },
+  {
+   "title": "Cross-check — Taiwan",
+   "url": "https://www.aljazeera.com/news/2026/11/29/china-insists-on-reunification-after-taiwan-governing-partys-poll-gains",
+   "paywalled": false
+  },
+  {
+   "title": "The Kyiv Independent — Russia / Ukraine",
+   "url": "https://kyivindependent.com/ukraine-reportedly-launches-massive-attack-on-moscow-oblast-with-460-drones/",
+   "paywalled": false
+  },
+  {
+   "title": "Cross-check — Russia / Ukraine",
+   "url": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10",
+   "paywalled": false
+  },
+  {
+   "title": "The Express Tribune (Reuters) — Iran / Strait of Hormuz",
+   "url": "https://tribune.com.pk/story/2642944/iran-says-us-drone-hit-fishing-boat-one-missing",
+   "paywalled": false
+  },
+  {
+   "title": "Cross-check — Iran / Strait of Hormuz",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues",
+   "paywalled": false
+  }
+ ]
+}
