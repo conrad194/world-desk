@@ -647,8 +647,8 @@
    "what": "Taiwan local elections, 28 Nov, amid PLA pressure and Lai's warnings of Chinese interference.",
    "expected": "Taiwan Central Election Commission",
    "checkDate": "2026-11-29",
-   "happened": "",
-   "eventId": ""
+   "happened": "The KMT held Taipei, where [[p:Chiang Wan-an]] beat [[p:Puma Shen]], and New Taipei; the DPP flipped Taichung and several counties, for a reported 11–10–1 tally, and a referendum to drop the nuclear-free policy passed ([Taipei Times](https://www.taipeitimes.com/News/front/archives/2026/11/29/2003868572)).",
+   "eventId": "E-261129-02"
   },
   {
    "id": "W-261111-03",
@@ -937,7 +937,7 @@
    "what": "Algeria local (APC/APW) elections, 28 Nov.",
    "expected": "Scheduled by Algerian authorities (APS).",
    "checkDate": "2026-11-29",
-   "happened": "",
+   "happened": "Voting went ahead on 28 Nov; the electoral authority ANIE gave provisional turnout of 34.52% for communal and 32.96% for provincial assemblies, with party results still to come ([APS](https://www.aps.dz/en/algeria/national-news/mx0x86xm-preliminary-turnout-reaches-34-52-for-communal-assemblies-32-96-for-provincial-assemblies)).",
    "eventId": ""
   },
   {
@@ -1067,7 +1067,7 @@
    "what": "Kazakhstan: snap maslikhat (local council) elections for 3,447 seats.",
    "expected": "Kazakhstan's Central Election Commission (Times of Central Asia).",
    "checkDate": "2026-11-29",
-   "happened": "",
+   "happened": "Voting took place on 29 Nov, with preliminary turnout of 45.46% by 14:00; results are due by 5 Dec ([Kursiv](https://kz.kursiv.media/2026-11-29/lngr-maslikhat-elections-turnout-1400/)).",
    "eventId": ""
   },
   {
@@ -1077,7 +1077,7 @@
    "what": "Georgia: opposition's nationwide rally in Tbilisi.",
    "expected": "Organisers of the Saturday marches (JAMnews).",
    "checkDate": "2026-11-28",
-   "happened": "",
+   "happened": "Tens of thousands marched to Freedom Square on 28 Nov, demanding new elections and the release of detained protesters; no incidents or arrests were reported ([Euronews](https://www.euronews.com/2026/11/29/tens-of-thousands-rally-in-georgia-to-demand-return-to-eu-path)).",
    "eventId": "E-261121-44"
   },
   {
@@ -1117,7 +1117,7 @@
    "what": "Commission formally tables the 22nd Russia sanctions package; Denmark proposes an EU-wide tourist visa ban on Russians.",
    "expected": "Estonian FM Tsahkna (end of November); EU officials via Kyiv Independent (23 Nov).",
    "checkDate": "2026-11-30",
-   "happened": "",
+   "happened": "[[p:Ursula von der Leyen]] presented the 22nd package on 23 Nov, targeting about 60 more banks, 70+ tankers and Russian ex-combatants; Denmark's note on an EU-wide visa ban circulated separately, with no decision reported ([Euronews](https://www.euronews.com/2026/11/23/eu-goes-after-russias-banks-soldiers-and-athletes-in-new-sanctions-package)).",
    "eventId": "E-261122-07"
   },
   {
@@ -1167,7 +1167,7 @@
    "what": "Iran's convoy of 14+ tankers off Kharg Island tries to run the US naval blockade.",
    "expected": "Iranian officials via Euronews.",
    "checkDate": "2026-11-29",
-   "happened": "",
+   "happened": "The convoy did not sail: from 22–23 Nov Iranian state media and the Foreign Ministry walked back the claims, though US forces disabled the bulker Pacific Archer on 26 Nov ([Iran International](https://www.iranintl.com/en/202611254651)).",
    "eventId": "E-261122-02"
   },
   {
