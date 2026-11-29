@@ -3035,6 +3035,18 @@
    "lean": "centrist, regional",
    "status": "Watch",
    "dateAdded": "2026-11-28"
+  },
+  {
+   "id": "wisevoter",
+   "name": "Wisevoter",
+   "type": "Outlet",
+   "place": "US",
+   "focus": "Congress and federal politics explainers",
+   "language": "English",
+   "url": "https://wisevoter.com/",
+   "lean": "Unclear; treat as secondary",
+   "status": "Watch",
+   "dateAdded": "2026-11-29"
   }
  ]
 }
