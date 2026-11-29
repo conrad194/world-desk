@@ -1,0 +1,76 @@
+{
+ "weekStart": "2026-11-23",
+ "keyEvents": {
+  "US": [
+   "E-261124-01",
+   "E-261126-01",
+   "E-261126-02",
+   "E-261126-08",
+   "E-261123-01"
+  ],
+  "Poland": [
+   "E-261124-12",
+   "E-261128-13",
+   "E-261127-13",
+   "E-261126-15",
+   "E-261128-17"
+  ],
+  "Kraków": [
+   "E-261126-27",
+   "E-261127-22",
+   "E-261127-26",
+   "E-261129-12"
+  ],
+  "India": [
+   "E-261128-36",
+   "E-261129-18",
+   "E-261129-19",
+   "E-261124-30",
+   "E-261126-32"
+  ],
+  "Relations": [
+   "E-261126-41",
+   "E-261126-43",
+   "E-261127-50",
+   "E-261129-26"
+  ]
+ },
+ "quiz": [
+  {
+   "q": "How many votes did President Nawrocki's veto of the PIT/CIT reform leave the coalition needing to override it in the Sejm?",
+   "options": [
+    "A simple majority",
+    "An absolute majority",
+    "A three-fifths majority",
+    "A two-thirds majority"
+   ],
+   "answer": 2,
+   "explain": "A presidential veto in Poland can only be overridden by a 3/5 Sejm majority, which the governing coalition lacks, so 2027 tax rules stay as they are.",
+   "from": "news"
+  },
+  {
+   "q": "Which party's late switch to supporting India's revised delimitation bills most improved the government's odds of a two-thirds majority?",
+   "options": [
+    "Samajwadi Party",
+    "DMK",
+    "Trinamool Congress",
+    "CPI(M)"
+   ],
+   "answer": 1,
+   "explain": "The DMK (22 MPs) said on Nov 28 it would back the bills because Tamil Nadu's seat share would be protected; the rest of the INDIA bloc agreed to oppose.",
+   "from": "news"
+  },
+  {
+   "q": "What did Kraków's ring road gain on 26 November?",
+   "options": [
+    "A new tram line",
+    "The missing connectors at the S7/S52 Mistrzejowice interchange",
+    "A congestion charge",
+    "A metro tunnel"
+   ],
+   "answer": 1,
+   "explain": "GDDKiA opened the missing connectors at Mistrzejowice, closing Kraków's expressway ring road.",
+   "from": "news"
+  }
+ ]
+}
