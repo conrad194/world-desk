@@ -1,0 +1,110 @@
+{
+ "weekStart": "2026-11-23",
+ "keyEvents": {
+  "Russia–Ukraine & European security": [
+   "E-261124-01",
+   "E-261123-04",
+   "E-261127-04",
+   "E-261123-09",
+   "E-261129-03"
+  ],
+  "Middle East": [
+   "E-261125-01",
+   "E-261126-02",
+   "E-261128-02",
+   "E-261127-02",
+   "E-261129-01"
+  ],
+  "East & Southeast Asia": [
+   "E-261129-02",
+   "E-261125-26",
+   "E-261127-07",
+   "E-261125-14",
+   "E-261125-04"
+  ],
+  "The Americas": [
+   "E-261126-05",
+   "E-261127-10",
+   "E-261126-09",
+   "E-261128-06"
+  ],
+  "Africa": [
+   "E-261124-03",
+   "E-261127-12",
+   "E-261127-14",
+   "E-261127-13",
+   "E-261127-34"
+  ],
+  "South & Central Asia": [
+   "E-261128-34",
+   "E-261128-25",
+   "E-261128-09",
+   "E-261128-44",
+   "E-261128-21"
+  ],
+  "EU politics + cross-cutting": [
+   "E-261127-01",
+   "E-261129-06",
+   "E-261129-08",
+   "E-261123-01",
+   "E-261124-02"
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Why did the 26 Nov EU budget summit end without a deal?",
+   "options": [
+    "Hungary vetoed all Ukraine-related spending",
+    "Frugal states wanted deeper cuts while cohesion countries said Costa had already cut too much",
+    "The European Parliament refused to attend",
+    "The Commission withdrew its proposal"
+   ],
+   "answer": 1,
+   "explain": "[[p:António Costa]]'s box sat between two camps: frugal states such as Germany and the Netherlands wanted about €50bn more cut, while 17 'friends of cohesion' opposed further cuts. None of the proposed new own resources had unanimous support either."
+  },
+  {
+   "q": "What does the opt-out by Hungary, Czechia and Slovakia mean for the €45bn Ukraine loan for 2027?",
+   "options": [
+    "The loan is cancelled",
+    "The other 24 can go ahead, but Germany is pressing for all 27 to take part, tying the loan to the budget talks",
+    "Ukraine must repay the loan immediately",
+    "Only non-EU countries can now lend"
+   ],
+   "answer": 1,
+   "explain": "Costa said 24 states back the loan. Ritzau reports [[p:Friedrich Merz]] threatened to halt budget talks unless all 27 contribute, which links the loan to cohesion money for the opt-out states."
+  },
+  {
+   "q": "Which development made the US–Iran confrontation around Hormuz riskier for third countries this week?",
+   "options": [
+    "Iran reopened the strait to all shipping",
+    "Two Italian technicians were killed by a drone in Kuwait that Italy says was Iranian-made",
+    "The US lifted its naval blockade",
+    "Saudi Arabia joined the blockade"
+   ],
+   "answer": 1,
+   "explain": "Italy's foreign minister [[p:Antonio Tajani]] said Kuwaiti investigators found the drone was made in Iran, while noting that Iran's allies also field Iranian drones. Iran also kept up mine claims and the US kept disabling ships near the strait."
+  },
+  {
+   "q": "Why do Taiwan's 28 Nov local election results matter beyond city halls?",
+   "options": [
+    "They decide who becomes president",
+    "The DPP gained ground ahead of 2028 and voters backed dropping the nuclear-free policy, while Beijing restated its reunification line",
+    "They ended Taiwan's referendum system",
+    "The KMT won every major city"
+   ],
+   "answer": 1,
+   "explain": "The [[p:Kuomintang]] held Taipei and New Taipei, but the [[p:Democratic Progressive Party|DPP]] picked up about five posts, and a referendum to drop the nuclear-free homeland policy passed. Beijing's [[p:Taiwan Affairs Office]] said the results cannot change the course of cross-Strait relations."
+  },
+  {
+   "q": "Why does the USTR's Section 301 'overcapacity' case worry the EU in particular?",
+   "options": [
+    "It bans all EU imports",
+    "A proposed 15% tariff on top of normal duties could break the 2025 deal, which Parliament made void if US rates exceed 15%",
+    "It only applies to Chinese goods routed through the EU",
+    "It replaces the WTO"
+   ],
+   "answer": 1,
+   "explain": "The USTR proposed a 15% [[e:Section 301 of the Trade Act of 1974|Section 301]] tariff on EU goods, with up to 20% as an alternative. The Commission rejects the overcapacity charge, and Parliament's safeguard on the 2025 deal could trigger retaliation."
+  }
+ ]
+}
