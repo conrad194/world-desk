@@ -1,0 +1,849 @@
+{
+ "date": "2026-11-29",
+ "top5": [
+  {
+   "text": "The DMK switched to backing India's revised delimitation bills; the INDIA bloc says it will vote no. The bills reach Parliament on Monday and the two-thirds vote looks tight.",
+   "place": "India",
+   "links": [
+    {
+     "label": "The Wire",
+     "url": "https://m.thewire.in/article/politics/as-dmk-supports-delimitation-bill-critics-call-it-abandoning-the-anti-bjp-position"
+    }
+   ]
+  },
+  {
+   "text": "Nawrocki still hasn't decided on the abortion bills or the judges' act. Protesters marched to his palace, and PiS rallies at the Tribunal today at 15:00.",
+   "place": "Poland",
+   "links": [
+    {
+     "label": "RMF24",
+     "url": "https://www.rmf24.pl/regiony/warszawa/news-marsz-kobiet-w-warszawie-nie-mamy-prawa-do-decydowania-o-sob,nIdn,1028120"
+    }
+   ]
+  },
+  {
+   "text": "The White House decision on a permanent US base in Poland may slip to around the new year, RMF24 reports.",
+   "place": "US–Poland",
+   "links": [
+    {
+     "label": "RMF24",
+     "url": "https://www.rmf24.pl/fakty/polska/news-wielkopolska-czy-dolny-slask-sprawdzamy-gdzie-moze-powstac-s,nIdn,1028073"
+    }
+   ]
+  },
+  {
+   "text": "Regulators closed Indiana's United Fidelity Bank ($5.9bn), the biggest US bank failure since 2024.",
+   "place": "US",
+   "links": [
+    {
+     "label": "AP (via ABC News)",
+     "url": "https://abcnews.com/Business/wireStory/united-fidelity-bank-seized-biggest-us-bank-failure-138501489"
+    }
+   ]
+  },
+  {
+   "text": "Kraków: severe frost to about -12°C tonight. The council asked the mayor to hand the new Music Centre to a cultural institution.",
+   "place": "Kraków",
+   "links": [
+    {
+     "label": "LoveKraków",
+     "url": "https://lovekrakow.pl/10-letnia-umowa-i-milionowe-oplaty-spor-o-zarzadzanie-centrum-muzyki"
+    }
+   ]
+  }
+ ],
+ "places": {
+  "US": [
+   {
+    "id": "E-261129-01",
+    "domain": "Economy, business & markets",
+    "text": "Regulators closed Indiana's United Fidelity Bank ($5.9bn in assets), the biggest US bank failure since 2024. First Citizens takes over its deposits, and the FDIC fund bears an estimated $1.83bn cost.",
+    "tier": 2,
+    "verification": "Confirmed",
+    "thread": "US economy and markets",
+    "links": [
+     {
+      "label": "AP (via ABC News)",
+      "url": "https://abcnews.com/Business/wireStory/united-fidelity-bank-seized-biggest-us-bank-failure-138501489"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261129-02",
+    "domain": "Defense, security & crime",
+    "text": "US aircraft disabled the Chinese-owned bulk carrier Pacific Archer after it left Bandar Abbas, CENTCOM said, in the latest enforcement of the US blockade of Iranian ports. The crew was unhurt.",
+    "tier": 2,
+    "verification": "Confirmed",
+    "thread": "US–Iran war and negotiations",
+    "links": [
+     {
+      "label": "Jerusalem Post",
+      "url": "https://www.jpost.com/middle-east/iran-news/article-916339"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261129-04",
+    "domain": "Infrastructure, transport & housing",
+    "text": "The TSA expects more than 3 million flyers on Sunday, near its all-time record, as a new storm brings rain and high winds from the Plains to the Northeast through Monday.",
+    "tier": 2,
+    "verification": "Reported",
+    "thread": "",
+    "links": [
+     {
+      "label": "JBizNews; Fox Weather",
+      "url": "https://jbiznews.com/tsa-expects-more-than-3-million-flyers-sunday-close-to-its-all-time-record-as-a-storm-heads-for-the-east-coast/"
+     }
+    ],
+    "paywalled": false
+   }
+  ],
+  "Poland": [
+   {
+    "id": "E-261129-07",
+    "domain": "Politics & government",
+    "text": "Protesters marched to the Presidential Palace urging Nawrocki to sign two abortion bills; his spokesman says a decision comes 'in the coming days', with Monday widely cited as the deadline.",
+    "tier": 2,
+    "verification": "Confirmed",
+    "thread": "Poland abortion law",
+    "links": [
+     {
+      "label": "RMF24",
+      "url": "https://www.rmf24.pl/regiony/warszawa/news-marsz-kobiet-w-warszawie-nie-mamy-prawa-do-decydowania-o-sob,nIdn,1028120"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261129-08",
+    "domain": "Economy, business & markets",
+    "text": "The government says the Sejm may still try to override the PIT/CIT veto, but concedes the changes will not apply in 2027 without it; Marshal Czarzasty will set the timing.",
+    "tier": 2,
+    "verification": "Confirmed",
+    "thread": "Poland 2027 tax reform",
+    "links": [
+     {
+      "label": "Forsal.pl",
+      "url": "https://forsal.pl/kraj/aktualnosci/artykuly/11408409,szlapka-o-wecie-prezydenta-straty-dla-polakow.html"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261129-09",
+    "domain": "Politics & government",
+    "text": "Tusk plans to push PSL and Lewica onto a joint list for the 2027 election, Rzeczpospolita reports from anonymous sources; PSL is reluctant and partners say talks resume in February.",
+    "tier": 2,
+    "verification": "Reported",
+    "thread": "Polish coalition stability and Polska 2050",
+    "links": [
+     {
+      "label": "Rzeczpospolita",
+      "url": "https://www.rp.pl/polityka/art45550611-donald-tusk-ma-plan-na-utrzymanie-sie-przy-wladzy-w-2027-r-koalicjanci-moga-nie-miec-wyjscia"
+     }
+    ],
+    "paywalled": true
+   }
+  ],
+  "Kraków": [
+   {
+    "id": "E-261129-12",
+    "domain": "Culture, media & sport",
+    "text": "Kraków councillors adopted a non-binding resolution (25 Nov) urging the mayor to hand the new Music Centre to a city cultural institution, amid a row over ARMK's proposed 10-year lease and fees.",
+    "tier": 2,
+    "verification": "Reported",
+    "thread": "Kraków Music Centre management",
+    "links": [
+     {
+      "label": "LoveKraków",
+      "url": "https://lovekrakow.pl/10-letnia-umowa-i-milionowe-oplaty-spor-o-zarzadzanie-centrum-muzyki"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261129-13",
+    "domain": "Environment, energy & disasters",
+    "text": "IMGW warns of severe frost (down to -17°C) in southern Małopolska until Monday 08:00; Kraków expects about -12°C on Sunday night.",
+    "tier": 2,
+    "verification": "Confirmed",
+    "thread": "",
+    "links": [
+     {
+      "label": "Polsat News / RMF24 (citing IMGW)",
+      "url": "https://www.polsatnews.pl/wiadomosc/2026-11-28/siarczysty-mroz-i-zamiecie-sniezne-imgw-ostrzega-cztery-wojewodztwa/"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261129-14",
+    "domain": "Environment, energy & disasters",
+    "text": "The climate minister says Tatra National Park will withdraw car-park access if horse carts go back to the full Morskie Oko route; she meets the carters in early December.",
+    "tier": 2,
+    "verification": "Reported",
+    "thread": "",
+    "links": [
+     {
+      "label": "Super Biznes (PAP)",
+      "url": "https://superbiz.se.pl/wiadomosci/awantura-o-konie-nad-morskim-okiem-hennig-kloska-mowi-nie-aa-AZdp-Mq5M-Tzmy.html"
+     }
+    ],
+    "paywalled": false
+   }
+  ],
+  "India": [
+   {
+    "id": "E-261129-18",
+    "domain": "Politics & government",
+    "text": "The DMK, and conditionally the YSRCP, will back the revised delimitation bills, saying Tamil Nadu's seat share is protected. That brings the government close to the two-thirds majority it needs.",
+    "tier": 1,
+    "verification": "Confirmed",
+    "thread": "Delimitation and women's reservation amendment",
+    "links": [
+     {
+      "label": "The Wire",
+      "url": "https://m.thewire.in/article/politics/as-dmk-supports-delimitation-bill-critics-call-it-abandoning-the-anti-bjp-position"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261129-19",
+    "domain": "Politics & government",
+    "text": "The INDIA bloc agreed to vote against the delimitation amendment, and the SP whipped its MPs against it. Congress leaders flew to Chennai and Mumbai to try to win back Stalin and Pawar.",
+    "tier": 1,
+    "verification": "Confirmed",
+    "thread": "Delimitation and women's reservation amendment",
+    "links": [
+     {
+      "label": "ETV Bharat / The Hitavada (PTI)",
+      "url": "https://www.etvbharat.com/hi/bharat/delimitation-bill-2026-india-bloc-strategy-meeting-nda-gets-dmk-ncp-sp-support-hin26112802504"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261129-20",
+    "domain": "Law, courts & regulation",
+    "text": "The disputed Karthigai lamp was lit peacefully atop Thiruparankundram hill on Nov 28 under Supreme Court-appointed receivers and CRPF guard. The contempt case against Tamil Nadu officials returns Dec 15.",
+    "tier": 2,
+    "verification": "Confirmed",
+    "thread": "Thiruparankundram deepam dispute",
+    "links": [
+     {
+      "label": "ANI via Asianet Newsable",
+      "url": "https://newsable.asianetnews.com/india/sacred-karthigai-deepam-lit-at-madurai-hill-amid-strict-security-articleshow-w72g0he"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261129-21",
+    "domain": "Economy, business & markets",
+    "text": "Tata Sons filed caveats in the Bombay HC and Supreme Court ahead of its contested Nov 30 board meeting, as the Tata Trusts weigh an appeal.",
+    "tier": 2,
+    "verification": "Reported",
+    "thread": "",
+    "links": [
+     {
+      "label": "The Tribune (PTI)",
+      "url": "https://www.tribuneindia.com/news/india/tata-sons-files-caveats-as-tata-trusts-weigh-appeal-against-bombay-hc-order-declining-plea-for-stalling-board-meet/"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261129-22",
+    "domain": "Foreign relations",
+    "text": "Sheikh Hasina says she will return to Bangladesh from India on Dec 16, possibly over a land border. Dhaka says it will arrest her, which puts New Delhi in an awkward spot.",
+    "tier": 2,
+    "verification": "Reported",
+    "thread": "",
+    "links": [
+     {
+      "label": "The Quint",
+      "url": "https://www.thequint.com/news/breaking-news/sheikh-hasina-land-border-return-bangladesh-unrest"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261129-23",
+    "domain": "Infrastructure, transport & housing",
+    "text": "Thirteen pilgrims from Bihar were killed when their SUV hit a heavy vehicle on the Ranchi–Patna highway in Jharkhand early on Nov 29.",
+    "tier": 2,
+    "verification": "Confirmed",
+    "thread": "",
+    "links": [
+     {
+      "label": "The Week (PTI)",
+      "url": "https://www.theweek.in/news/india/2026/11/29/jharkhand-road-accident-suv-crash-ramgarh.html"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261129-24",
+    "domain": "Environment, energy & disasters",
+    "text": "Delhi's AQI slipped back to 'very poor' (329) on Nov 29, with Chandni Chowk above 500, as calm winds and fog trapped smoke.",
+    "tier": 2,
+    "verification": "Confirmed",
+    "thread": "Delhi-NCR air pollution season",
+    "links": [
+     {
+      "label": "Oneindia",
+      "url": "https://www.oneindia.com/new-delhi/delhi-chokes-as-aqi-hits-329-chandni-chowk-records-over-500-amid-severe-pollution-8273391.html"
+     }
+    ],
+    "paywalled": false
+   }
+  ]
+ },
+ "city": [
+  {
+   "kind": "Weather",
+   "text": "Hard frost: IMGW level-1 severe-frost warning for southern Małopolska until Mon 08:00. In Kraków, about -6°C by day on Sunday and down to about -12°C overnight into Monday. It stays below zero until Thursday.",
+   "link": "https://www.polsatnews.pl/wiadomosc/2026-11-28/siarczysty-mroz-i-zamiecie-sniezne-imgw-ostrzega-cztery-wojewodztwa/"
+  },
+  {
+   "kind": "Air quality",
+   "text": "The latest readings we could access (27 Nov) were very good across Kraków stations (PM10 at most about 31 µg/m³ at al. Krasińskiego). Frosty, still nights raise the smog risk from home heating, so check GIOŚ before going out. Today's readings were not available to us.",
+   "link": "https://powietrze.gios.gov.pl/"
+  },
+  {
+   "kind": "Event",
+   "text": "Christmas market on Rynek Główny (about 100 stalls, to 1 Jan) with concrete barriers, extra CCTV and patrols. Open to 23:00 on Fri–Sat. A second fair opens on Mały Rynek on 30 Nov.",
+   "link": "https://radiokrakow.pl/wiadomosci/krakow/jarmark-bozonarodzeniowy-na-rynku-glownym-szczegolne-srodki-bezpieczenstwa/188304"
+  },
+  {
+   "kind": "Event",
+   "text": "Football: Legia v Wieczysta Kraków today 17:30 (in Warsaw); Korona v Cracovia Mon 19:00. Wisła drew 1-1 with Motor on Saturday.",
+   "link": "https://legia.net/news/xvi-kolejka-pko-ekstraklasy-6/105903"
+  },
+  {
+   "kind": "Transit",
+   "text": "From Sat 5 Dec, trams 1, 3, 8 and 20 run every 10 min (not 20) on Saturdays and holidays from about 10:00 to 19:00. Line 78 also runs more often, and line 12 every 10 min on holidays.",
+   "link": "https://lovekrakow.pl/tramwaje-beda-kursowac-czesciej-zmiany-od-grudnia"
+  },
+  {
+   "kind": "Event",
+   "text": "City Council, Wed 2 Dec 11:00: 2027 budget first reading and the vote on replacing 15/30-minute tickets with 20/40-minute ones (streamed on BIP).",
+   "link": "https://www.bip.krakow.pl/?dok_id=192166&sub=porzadek_obrad"
+  }
+ ],
+ "relations": {
+  "US–Poland": [
+   {
+    "id": "E-261129-26",
+    "domain": "Defense, security & crime",
+    "text": "The White House decision on a permanent US base in Poland may slip to late December or early January, RMF24 reports; Poznań/Oborniki, Oleśnica, Leszno and Powidz are in contention.",
+    "tier": 2,
+    "verification": "Reported",
+    "thread": "Permanent US base in Poland",
+    "links": [
+     {
+      "label": "RMF24",
+      "url": "https://www.rmf24.pl/fakty/polska/news-wielkopolska-czy-dolny-slask-sprawdzamy-gdzie-moze-powstac-s,nIdn,1028073"
+     }
+    ],
+    "paywalled": false
+   }
+  ],
+  "US–India": [],
+  "Poland–India": [],
+  "US–Poland–India": []
+ },
+ "rules": [],
+ "deepDive": {
+  "domain": "Culture, media & sport",
+  "title": "Who should run Kraków's new 400-million-złoty concert hall?",
+  "body": "Kraków's largest cultural building project in years, the **Music Centre** (Centrum Muzyki) at ul. Piastowska in Cichy Kącik near the Błonia, is close to finished. Who will run it is still open. The complex has a hall for more than 1,000 listeners, with room for 120 musicians and an 80-voice choir, plus rehearsal rooms and a 300-seat auditorium. It was first costed at about 116m zł, and LoveKraków reports the bill is now **close to 400m zł**. The opening is planned for spring 2027 ([LoveKraków](https://lovekrakow.pl/przelom-w-kwestii-centrum-muzyki-kracik-chce-innego-modelu)).\n\nThe city company **ARMK** built the hall and wanted to manage it. The city's orchestras, led by **Capella Cracoviensis**, argued that a cultural institution should run it and keep its income. In October, acting mayor Stanisław Kracik proposed handing it to **Sinfonietta Cracovia**. The drafts were withdrawn on 21 October, after Łukasz Gibała took office ([Kurier Krakowski](https://kk24.info/centrum-muzyki-w-krakowie-pod-lupa-radni-chca-przeswietlic-koszty-inwestycji-i-zmienic-sposob-zarzadzania/)).\n\nAfter a public hearing on 5 November, Deputy Mayor Jan Hoffman announced a compromise for 2027 as a transition year. ARMK keeps the building, and the orchestras rent it with extra city grants. ARMK estimates the annual running cost at up to 15m zł ([LoveKraków](https://lovekrakow.pl/zapadla-tymczasowa-decyzja-w-kwestii-centrum-muzyki-w-2027-roku-obiekt-zostanie-w-rekach-spolki)).\n\nCritics, led by culture committee chair Magdalena Mazurkiewicz (KO), point to the ICE congress centre as proof that a city cultural institution can run a large venue. On **25 November** the council passed their non-binding resolution asking the mayor to put the hall under such an institution. In the debate, KO's Bartłomiej Kocurek objected that ARMK had proposed a **10-year** term to Capella, despite the talk of a pilot. Capella's director said ARMK wanted about **1.8m zł a year** plus property tax. Hoffman replied that the contract could still be changed and that the fees, needed for VAT reasons, would be covered by larger grants ([LoveKraków](https://lovekrakow.pl/10-letnia-umowa-i-milionowe-oplaty-spor-o-zarzadzanie-centrum-muzyki)).\n\nWhat to watch: whether a long lease is signed before the opening, and on what terms. KO councillors also want an independent audit of how the costs grew.",
+  "links": [
+   {
+    "label": "LoveKraków: lease and fees dispute (25 Nov)",
+    "url": "https://lovekrakow.pl/10-letnia-umowa-i-milionowe-oplaty-spor-o-zarzadzanie-centrum-muzyki"
+   },
+   {
+    "label": "LoveKraków: temporary 2027 compromise (5 Nov)",
+    "url": "https://lovekrakow.pl/zapadla-tymczasowa-decyzja-w-kwestii-centrum-muzyki-w-2027-roku-obiekt-zostanie-w-rekach-spolki"
+   },
+   {
+    "label": "Kurier Krakowski: councillors seek audit (18 Nov)",
+    "url": "https://kk24.info/centrum-muzyki-w-krakowie-pod-lupa-radni-chca-przeswietlic-koszty-inwestycji-i-zmienic-sposob-zarzadzania/"
+   },
+   {
+    "label": "LoveKraków: Kracik's Sinfonietta plan (13 Oct)",
+    "url": "https://lovekrakow.pl/przelom-w-kwestii-centrum-muzyki-kracik-chce-innego-modelu"
+   }
+  ]
+ },
+ "readInFull": [
+  {
+   "readingId": "RL-261129-02",
+   "title": "As DMK Supports Delimitation Bill, Critics Call It Abandoning the Anti-BJP Position",
+   "reporter": "",
+   "outlet": "The Wire",
+   "url": "https://m.thewire.in/article/politics/as-dmk-supports-delimitation-bill-critics-call-it-abandoning-the-anti-bjp-position",
+   "why": "Sets out the DMK's reasoning and its critics' arithmetic on Tamil Nadu's future seat share.",
+   "place": "India",
+   "domain": "Politics & government",
+   "language": "English"
+  },
+  {
+   "readingId": "RL-261129-01",
+   "title": "10-letnia umowa i milionowe opłaty. Spór o zarządzanie Centrum Muzyki",
+   "reporter": "Bartosz Dybała",
+   "outlet": "LoveKraków",
+   "url": "https://lovekrakow.pl/10-letnia-umowa-i-milionowe-oplaty-spor-o-zarzadzanie-centrum-muzyki",
+   "why": "Sets out the positions of the city, ARMK, Capella's director and KO councillors on lease length and fees for the new concert hall.",
+   "place": "Kraków",
+   "domain": "Culture, media & sport",
+   "language": "Polish"
+  }
+ ],
+ "comingUp": [
+  {
+   "date": "2026-11-29",
+   "text": "Cygnus NG-25 cargo launch to the ISS, 10:47 a.m. EST (backup Nov 30).",
+   "place": "US"
+  },
+  {
+   "date": "2026-11-29",
+   "text": "PiS rally at the Constitutional Tribunal, Warsaw, 15:00.",
+   "place": "Poland"
+  },
+  {
+   "date": "2026-11-29",
+   "text": "Legia v Wieczysta Kraków, 17:30 (Warsaw).",
+   "place": "Kraków"
+  },
+  {
+   "date": "2026-11-30",
+   "text": "Congress returns; Supreme Court December sitting opens; Nidal Hasan stay hearing.",
+   "place": "US"
+  },
+  {
+   "date": "2026-11-30",
+   "text": "Likely deadline for Nawrocki on the abortion bills; Operation Horyzont mandate and SAFE-loan decision due.",
+   "place": "Poland"
+  },
+  {
+   "date": "2026-11-30",
+   "text": "Mały Rynek Christmas fair opens; frost warning ends 08:00.",
+   "place": "Kraków"
+  },
+  {
+   "date": "2026-11-30",
+   "text": "Parliament special sitting opens with the delimitation bills; Q2 GDP release; Tata Sons board meeting.",
+   "place": "India"
+  },
+  {
+   "date": "2026-12-01",
+   "text": "City Hall Health Office starts work; Morskie Oko horse-cart deadline.",
+   "place": "Kraków"
+  },
+  {
+   "date": "2026-12-02",
+   "text": "City Council: 2027 budget first reading and 20/40-minute ticket vote.",
+   "place": "Kraków"
+  },
+  {
+   "date": "2026-12-02",
+   "text": "Poznań mayor meets Deputy Defence Minister Zalewski on a US base site.",
+   "place": "US–Poland"
+  },
+  {
+   "date": "2026-12-04",
+   "text": "RBI rate decision; Leh hill council polls.",
+   "place": "India"
+  }
+ ],
+ "gaps": [
+  {
+   "place": "US",
+   "domain": "Politics & government",
+   "status": "quiet"
+  },
+  {
+   "place": "US",
+   "domain": "Trade & tariffs",
+   "status": "quiet"
+  },
+  {
+   "place": "US",
+   "domain": "Health, medicine & food safety",
+   "status": "quiet"
+  },
+  {
+   "place": "US",
+   "domain": "Science & space",
+   "status": "quiet"
+  },
+  {
+   "place": "US",
+   "domain": "Technology, AI & cyber",
+   "status": "quiet"
+  },
+  {
+   "place": "US",
+   "domain": "Foreign relations",
+   "status": "quiet"
+  },
+  {
+   "place": "US",
+   "domain": "Society: education, labor, immigration",
+   "status": "quiet"
+  },
+  {
+   "place": "US",
+   "domain": "Environment, energy & disasters",
+   "status": "quiet"
+  },
+  {
+   "place": "US",
+   "domain": "Culture, media & sport",
+   "status": "quiet"
+  },
+  {
+   "place": "US–Poland–India",
+   "domain": "Foreign relations",
+   "status": "quiet"
+  },
+  {
+   "place": "Poland",
+   "domain": "Law, courts & regulation",
+   "status": "quiet"
+  },
+  {
+   "place": "Poland",
+   "domain": "Trade & tariffs",
+   "status": "quiet"
+  },
+  {
+   "place": "Poland",
+   "domain": "Health, medicine & food safety",
+   "status": "quiet",
+   "note": "GIS warnings page could not be fetched (permission not granted); no new GIS recall found in news searches for Nov 28–29"
+  },
+  {
+   "place": "Poland",
+   "domain": "Science & space",
+   "status": "quiet"
+  },
+  {
+   "place": "Poland",
+   "domain": "Technology, AI & cyber",
+   "status": "quiet"
+  },
+  {
+   "place": "Poland",
+   "domain": "Defense, security & crime",
+   "status": "quiet"
+  },
+  {
+   "place": "Poland",
+   "domain": "Foreign relations",
+   "status": "quiet"
+  },
+  {
+   "place": "Poland",
+   "domain": "Infrastructure, transport & housing",
+   "status": "quiet"
+  },
+  {
+   "place": "Poland",
+   "domain": "Culture, media & sport",
+   "status": "quiet"
+  },
+  {
+   "place": "US–Poland",
+   "domain": "Foreign relations",
+   "status": "quiet"
+  },
+  {
+   "place": "US–Poland",
+   "domain": "Trade & tariffs",
+   "status": "quiet"
+  },
+  {
+   "place": "US–Poland",
+   "domain": "Economy, business & markets",
+   "status": "quiet"
+  },
+  {
+   "place": "US–Poland",
+   "domain": "Technology, AI & cyber",
+   "status": "quiet"
+  },
+  {
+   "place": "Poland–India",
+   "domain": "Foreign relations",
+   "status": "quiet"
+  },
+  {
+   "place": "Poland–India",
+   "domain": "Defense, security & crime",
+   "status": "quiet"
+  },
+  {
+   "place": "Poland–India",
+   "domain": "Trade & tariffs",
+   "status": "quiet"
+  },
+  {
+   "place": "Poland–India",
+   "domain": "Economy, business & markets",
+   "status": "quiet"
+  },
+  {
+   "place": "Kraków",
+   "domain": "Politics & government",
+   "status": "quiet"
+  },
+  {
+   "place": "Kraków",
+   "domain": "Law, courts & regulation",
+   "status": "quiet"
+  },
+  {
+   "place": "Kraków",
+   "domain": "Economy, business & markets",
+   "status": "quiet"
+  },
+  {
+   "place": "Kraków",
+   "domain": "Science & space",
+   "status": "quiet"
+  },
+  {
+   "place": "Kraków",
+   "domain": "Technology, AI & cyber",
+   "status": "quiet"
+  },
+  {
+   "place": "Kraków",
+   "domain": "Defense, security & crime",
+   "status": "quiet"
+  },
+  {
+   "place": "Kraków",
+   "domain": "Foreign relations",
+   "status": "quiet"
+  },
+  {
+   "place": "Kraków",
+   "domain": "Society: education, labor, immigration",
+   "status": "quiet"
+  },
+  {
+   "place": "Kraków",
+   "domain": "Infrastructure, transport & housing",
+   "status": "quiet"
+  },
+  {
+   "place": "India",
+   "domain": "Trade & tariffs",
+   "status": "quiet"
+  },
+  {
+   "place": "India",
+   "domain": "Health, medicine & food safety",
+   "status": "quiet"
+  },
+  {
+   "place": "India",
+   "domain": "Science & space",
+   "status": "quiet"
+  },
+  {
+   "place": "India",
+   "domain": "Technology, AI & cyber",
+   "status": "quiet"
+  },
+  {
+   "place": "India",
+   "domain": "Defense, security & crime",
+   "status": "quiet"
+  },
+  {
+   "place": "India",
+   "domain": "Society: education, labor, immigration",
+   "status": "quiet"
+  },
+  {
+   "place": "India",
+   "domain": "Culture, media & sport",
+   "status": "quiet"
+  },
+  {
+   "place": "US–India",
+   "domain": "Trade & tariffs",
+   "status": "quiet"
+  },
+  {
+   "place": "US–India",
+   "domain": "Foreign relations",
+   "status": "quiet"
+  },
+  {
+   "place": "US–India",
+   "domain": "Society: education, labor, immigration",
+   "status": "quiet"
+  },
+  {
+   "place": "US–India",
+   "domain": "Technology, AI & cyber",
+   "status": "quiet"
+  },
+  {
+   "place": "US–India",
+   "domain": "Law, courts & regulation",
+   "status": "quiet"
+  },
+  {
+   "place": "US–India",
+   "domain": "Economy, business & markets",
+   "status": "quiet"
+  }
+ ],
+ "sources": [
+  {
+   "title": "AP via ABC News: United Fidelity Bank seized",
+   "url": "https://abcnews.com/Business/wireStory/united-fidelity-bank-seized-biggest-us-bank-failure-138501489",
+   "paywalled": false
+  },
+  {
+   "title": "Jerusalem Post: US strikes ship in Gulf of Oman",
+   "url": "https://www.jpost.com/middle-east/iran-news/article-916339",
+   "paywalled": false
+  },
+  {
+   "title": "NASA space station blog, Nov 27",
+   "url": "https://www.nasa.gov/blogs/spacestation/2026/11/27/nasa-partners-preps-on-track-for-sunday-space-station-cargo-launch/",
+   "paywalled": false
+  },
+  {
+   "title": "Supreme Court December 2026 argument calendar",
+   "url": "https://www.supremecourt.gov/oral_arguments/argument_calendars/MonthlyArgumentCalDecember2026.pdf",
+   "paywalled": false
+  },
+  {
+   "title": "KCTV5: Hasan stay hearing",
+   "url": "https://www.kctv5.com/2026/11/27/fort-hood-shooter-argue-monday-stay-execution-kansas-court/",
+   "paywalled": false
+  },
+  {
+   "title": "JBizNews: TSA Sunday forecast",
+   "url": "https://jbiznews.com/tsa-expects-more-than-3-million-flyers-sunday-close-to-its-all-time-record-as-a-storm-heads-for-the-east-coast/",
+   "paywalled": false
+  },
+  {
+   "title": "Fox Weather: post-Thanksgiving storms",
+   "url": "https://www.foxweather.com/weather-news/after-thanksgiving-storms-holiday-season-kicks-off",
+   "paywalled": false
+  },
+  {
+   "title": "RMF24: Marsz kobiet w Warszawie",
+   "url": "https://www.rmf24.pl/regiony/warszawa/news-marsz-kobiet-w-warszawie-nie-mamy-prawa-do-decydowania-o-sob,nIdn,1028120",
+   "paywalled": false
+  },
+  {
+   "title": "Interia: Marsz Kobiet przed Pałacem",
+   "url": "https://wydarzenia.interia.pl/kraj/news-marsz-kobiet-przed-palacem-mija-kluczowy-termin-dla-prezyden,nId,23580586",
+   "paywalled": false
+  },
+  {
+   "title": "RMF24: Where a permanent US base may be built",
+   "url": "https://www.rmf24.pl/fakty/polska/news-wielkopolska-czy-dolny-slask-sprawdzamy-gdzie-moze-powstac-s,nIdn,1028073",
+   "paywalled": false
+  },
+  {
+   "title": "Forsal: Szłapka on the tax veto",
+   "url": "https://forsal.pl/kraj/aktualnosci/artykuly/11408409,szlapka-o-wecie-prezydenta-straty-dla-polakow.html",
+   "paywalled": false
+  },
+  {
+   "title": "Rzeczpospolita: Tusk's joint-list plan",
+   "url": "https://www.rp.pl/polityka/art45550611-donald-tusk-ma-plan-na-utrzymanie-sie-przy-wladzy-w-2027-r-koalicjanci-moga-nie-miec-wyjscia",
+   "paywalled": true
+  },
+  {
+   "title": "Polsat News: IMGW frost warnings",
+   "url": "https://www.polsatnews.pl/wiadomosc/2026-11-28/siarczysty-mroz-i-zamiecie-sniezne-imgw-ostrzega-cztery-wojewodztwa/",
+   "paywalled": false
+  },
+  {
+   "title": "prawo.pl: judges' act still awaiting decision (Nov 27)",
+   "url": "https://www.prawo.pl/prawnicy-sady/konkursy-sedziowskie-decyzja-krs-co-z-podpisem-prezydenta,1558876.html",
+   "paywalled": false
+  },
+  {
+   "title": "LoveKraków – Music Centre lease dispute",
+   "url": "https://lovekrakow.pl/10-letnia-umowa-i-milionowe-oplaty-spor-o-zarzadzanie-centrum-muzyki",
+   "paywalled": false
+  },
+  {
+   "title": "RMF24 – IMGW frost warnings",
+   "url": "https://www.rmf24.pl/fakty/pogoda/news-silny-mroz-i-zamiecie-sniezne-ostrzezenia-imgw-dla-czterech-,nIdn,1028091",
+   "paywalled": false
+  },
+  {
+   "title": "KRKnews – Kraków weekend weather",
+   "url": "https://krknews.pl/pogoda-krakow-weekend-28-29-listopada-2026-mr/",
+   "paywalled": false
+  },
+  {
+   "title": "Super Biznes/PAP – Hennig-Kloska on Morskie Oko",
+   "url": "https://superbiz.se.pl/wiadomosci/awantura-o-konie-nad-morskim-okiem-hennig-kloska-mowi-nie-aa-AZdp-Mq5M-Tzmy.html",
+   "paywalled": false
+  },
+  {
+   "title": "Szpital Rydygiera – statement",
+   "url": "https://www.szpitalrydygier.pl/informacja-ws-wykrycia-podwyzszonego-poziomu-promieniowania-jonizujacego-w-odpadach-ktore-znajdowaly-sie-na-terenie-nalezacym-do-szpitala-rydygiera-w-krakowie/",
+   "paywalled": false
+  },
+  {
+   "title": "Ekstraklasa.org – Wisła v Motor",
+   "url": "https://ekstraklasa.org/mecz/af2cc918-8ac3-437f-b910-e3c98bee90ff/wisla-krakow-motor-lublin/relacja/",
+   "paywalled": false
+  },
+  {
+   "title": "The Wire: DMK supports delimitation bill",
+   "url": "https://m.thewire.in/article/politics/as-dmk-supports-delimitation-bill-critics-call-it-abandoning-the-anti-bjp-position",
+   "paywalled": false
+  },
+  {
+   "title": "The Week: DMK U-turn",
+   "url": "https://www.theweek.in/news/india/2026/11/28/delimitation-bill-rahul-gandhi-mk-stalin-alliance-breakup.html",
+   "paywalled": false
+  },
+  {
+   "title": "ETV Bharat Hindi: INDIA bloc meeting",
+   "url": "https://www.etvbharat.com/hi/bharat/delimitation-bill-2026-india-bloc-strategy-meeting-nda-gets-dmk-ncp-sp-support-hin26112802504",
+   "paywalled": false
+  },
+  {
+   "title": "Hitavada: INDIA bloc to oppose",
+   "url": "https://www.thehitavada.com/Encyc/2026/11/29/india-bloc-decides-to-oppose-delimitation-bill-says-it-is-against-scssts-will-end-democracy.html",
+   "paywalled": false
+  },
+  {
+   "title": "Punjab Kesari (IANS): SP whip",
+   "url": "https://english.punjabkesari.com/india/sp-issues-whip-for-ls-mps-to-oppose-delimitation-bill-during-special-session",
+   "paywalled": false
+  },
+  {
+   "title": "Oneindia: Congress outreach to Stalin, Pawar",
+   "url": "https://www.oneindia.com/india/congress-leaders-to-meet-stalin-and-pawar-to-persuade-them-to-withdraw-support-for-delimitation-bill-8273403.html",
+   "paywalled": false
+  },
+  {
+   "title": "Asianet (ANI): Deepam lit",
+   "url": "https://newsable.asianetnews.com/india/sacred-karthigai-deepam-lit-at-madurai-hill-amid-strict-security-articleshow-w72g0he",
+   "paywalled": false
+  }
+ ]
+}
