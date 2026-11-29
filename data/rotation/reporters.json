@@ -1427,6 +1427,62 @@
    "trackRecord": "Regular Premium Times correspondent on Plateau violence",
    "dateAdded": "2026-11-27",
    "status": "Watch"
+  },
+  {
+   "id": "jorge-liboreiro",
+   "name": "Jorge Liboreiro",
+   "segment": "EU politics + cross-cutting",
+   "countries": "EU institutions",
+   "languages": "English, Spanish",
+   "outlets": "Euronews",
+   "basedIn": "Brussels",
+   "slant": "Explanatory EU-institutions reporting",
+   "url": "https://www.euronews.com/2026/11/28/what-now-for-the-eu-budget-after-a-chaotic-inconclusive-summit",
+   "trackRecord": "Long-serving Euronews Brussels correspondent covering budgets, sanctions and summits",
+   "dateAdded": "2026-11-29",
+   "status": "Watch"
+  },
+  {
+   "id": "mirjana-r-milenkovic",
+   "name": "Mirjana R. Milenković",
+   "segment": "EU politics + cross-cutting",
+   "countries": "Serbia",
+   "languages": "Serbian",
+   "outlets": "Danas",
+   "basedIn": "Belgrade",
+   "slant": "Independent daily; politics desk",
+   "url": "https://www.danas.rs/vesti/politika/ko-se-kandiduje-predsednik-izbori-27-decembar/",
+   "trackRecord": "Regular Danas political reporter with on-record confirmations from candidates",
+   "dateAdded": "2026-11-29",
+   "status": "Watch"
+  },
+  {
+   "id": "mariusz-jaloszewski",
+   "name": "Mariusz Jałoszewski",
+   "segment": "EU politics + cross-cutting",
+   "countries": "Poland",
+   "languages": "Polish",
+   "outlets": "OKO.press",
+   "basedIn": "Warsaw",
+   "slant": "Rule-of-law focus; critical of the 2015–23 judicial changes",
+   "url": "https://oko.press/",
+   "trackRecord": "Years of document-based coverage of the Constitutional Tribunal and Supreme Court dispute",
+   "dateAdded": "2026-11-29",
+   "status": "Watch"
+  },
+  {
+   "id": "johan-wicklen",
+   "name": "Johan Wicklén",
+   "segment": "EU politics + cross-cutting",
+   "countries": "Sweden",
+   "languages": "Swedish",
+   "outlets": "SVT Nyheter",
+   "basedIn": "Stockholm",
+   "slant": "Public broadcaster; domestic politics",
+   "url": "https://www.svt.se/nyheter/inrikes/talmannen-kristersson-provas-som-statsminister-pa-mandag",
+   "trackRecord": "SVT domestic political commentator covering Riksdag and government formation",
+   "dateAdded": "2026-11-29",
+   "status": "Watch"
   }
  ]
 }

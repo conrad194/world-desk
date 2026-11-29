@@ -1549,6 +1549,96 @@
    "checkDate": "2026-12-10",
    "happened": "",
    "eventId": ""
+  },
+  {
+   "id": "W-261129-01",
+   "dateAdded": "2026-11-29",
+   "segment": "EU politics + cross-cutting",
+   "what": "Belgium: [[p:Bart De Wever]] meets the five majority party presidents on 30 Nov on a widened €13bn budget effort, with Vooruit's attendance conditional; he says the government ends if no budget is agreed by 1 Jan.",
+   "expected": "De Wever (Belga, 23 Nov); VRT NWS liveblog (meeting time).",
+   "checkDate": "2026-12-02",
+   "happened": "",
+   "eventId": "E-261129-23"
+  },
+  {
+   "id": "W-261129-02",
+   "dateAdded": "2026-11-29",
+   "segment": "EU politics + cross-cutting",
+   "what": "UN Secretary-General race: tenth Security Council straw poll, 30 Nov, with colour-coded ballots.",
+   "expected": "Security Council Report (25 Nov).",
+   "checkDate": "2026-12-01",
+   "happened": "",
+   "eventId": "E-261129-31"
+  },
+  {
+   "id": "W-261129-03",
+   "dateAdded": "2026-11-29",
+   "segment": "EU politics + cross-cutting",
+   "what": "France: new reading of the social security budget (Assembly plenary from 7 Dec) and the Senate vote on the state budget on 9 Dec, before the 17 Dec deadline for ordinances.",
+   "expected": "NosParlementaires; Previssima (late Nov).",
+   "checkDate": "2026-12-10",
+   "happened": "",
+   "eventId": "E-261129-22"
+  },
+  {
+   "id": "W-261129-04",
+   "dateAdded": "2026-11-29",
+   "segment": "EU politics + cross-cutting",
+   "what": "Serbia: candidacy deadline for the 27 Dec presidential election is 7 Dec; SPS decides on 1 Dec and the SNS assembly on 13 Dec whether to run.",
+   "expected": "BBC News na srpskom; Danas (26 Nov).",
+   "checkDate": "2026-12-14",
+   "happened": "",
+   "eventId": "E-261129-17"
+  },
+  {
+   "id": "W-261129-05",
+   "dateAdded": "2026-11-29",
+   "segment": "EU politics + cross-cutting",
+   "what": "European Council, 17–18 Dec: second attempt at the 2028–34 budget and the €45bn Ukraine loan for 2027.",
+   "expected": "Costa and EU diplomats (Euronews, 28 Nov).",
+   "checkDate": "2026-12-19",
+   "happened": "",
+   "eventId": "E-261129-05"
+  },
+  {
+   "id": "W-261129-06",
+   "dateAdded": "2026-11-29",
+   "segment": "EU politics + cross-cutting",
+   "what": "ECB rate decision, 17 Dec: a 25bp hike is widely expected.",
+   "expected": "Reuters (Balazs Koranyi), citing the October accounts and market pricing.",
+   "checkDate": "2026-12-18",
+   "happened": "",
+   "eventId": "E-261129-14"
+  },
+  {
+   "id": "W-261129-07",
+   "dateAdded": "2026-11-29",
+   "segment": "EU politics + cross-cutting",
+   "what": "EU adoption of the 22nd Russia sanctions package, targeted before the Christmas break.",
+   "expected": "Commission (Euronews, 23 Nov).",
+   "checkDate": "2026-12-23",
+   "happened": "",
+   "eventId": "E-261129-08"
+  },
+  {
+   "id": "W-261129-08",
+   "dateAdded": "2026-11-29",
+   "segment": "EU politics + cross-cutting",
+   "what": "[[p:Zaporizhzhia Nuclear Power Plant]]: whether a local ceasefire allows repair of its last external power line before diesel stocks (about ten days) run low.",
+   "expected": "IAEA (World Nuclear News, 27 Nov).",
+   "checkDate": "2026-12-06",
+   "happened": "",
+   "eventId": "E-261129-33"
+  },
+  {
+   "id": "W-261129-09",
+   "dateAdded": "2026-11-29",
+   "segment": "Africa",
+   "what": "Gambia presidential election, 5 Dec, with [[p:Adama Barrow]] seeking a third term.",
+   "expected": "Africa Center for Strategic Studies election calendar.",
+   "checkDate": "2026-12-07",
+   "happened": "",
+   "eventId": ""
   }
  ]
 }
