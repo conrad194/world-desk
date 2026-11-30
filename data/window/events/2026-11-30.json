@@ -860,6 +860,46 @@
    "thread": "",
    "followsUp": "",
    "notes": ""
+  },
+  {
+   "id": "E-261130-44",
+   "dateLogged": "2026-11-30",
+   "place": "US–Poland",
+   "eventDate": "2026-11-29",
+   "domain": "Foreign relations",
+   "text": "Presidents Nawrocki and Trump spoke by phone. According to aide Marcin Przydacz, Trump reaffirmed NATO Article 5 and said Poland 'is and will be safe'. They discussed the US military presence, defence-industry cooperation and the Miami G20, to which Nawrocki is invited. Nawrocki thanked Trump for placing Europe's first PAC-3 service centre in Poland.",
+   "tier": 1,
+   "verification": "Claimed",
+   "reporter": "",
+   "outlet": "TVN24",
+   "language": "Polish",
+   "link1": "https://tvn24.pl/polska/karol-nawrocki-rozmawial-z-donaldem-trumpem-st9363894",
+   "link2": "https://wiadomosci.wp.pl/przydacz-trump-potwierdzil-zobowiazania-wynikajace-z-art-5-7356357073012832a",
+   "archive": "",
+   "paywalled": "N",
+   "thread": "Permanent US base in Poland",
+   "followsUp": "",
+   "notes": "Polish readout only; no White House statement found. Nothing new on a permanent base."
+  },
+  {
+   "id": "E-261130-45",
+   "dateLogged": "2026-11-30",
+   "place": "US–India",
+   "eventDate": "2026-11-29",
+   "domain": "Foreign relations",
+   "text": "Trump told reporters he is 'a big Modi fan' and called Modi 'a great leader'. PTI places this ahead of Modi's likely trip to the Miami G20 on Dec 14–15, where the two may review the pending trade pact.",
+   "tier": 2,
+   "verification": "Confirmed",
+   "reporter": "",
+   "outlet": "Business Standard (PTI)",
+   "language": "English",
+   "link1": "https://www.business-standard.com/india-news/modi-a-great-leader-has-done-fantastic-job-trump-says-he-is-a-big-fan-126113000043_1.html",
+   "link2": "",
+   "archive": "",
+   "paywalled": "N",
+   "thread": "Quad and India–US diplomacy",
+   "followsUp": "",
+   "notes": ""
   }
  ]
 }
