@@ -487,7 +487,7 @@
    "what": "Spain general election, 29 Nov.",
    "expected": "Called by PM Sánchez on 5 Oct; polls show a PP–Vox majority (Infobae).",
    "checkDate": "2026-11-30",
-   "happened": "",
+   "happened": "Feijóo's PP won 134 seats against 116 for the PSOE and 52 for Vox on about 79.5% turnout; PP and Vox together have a 186-seat majority, though their terms have not been agreed. [El Español](https://www.elespanol.com/elecciones/generales/)",
    "eventId": "E-261108-15"
   },
   {
@@ -657,7 +657,7 @@
    "what": "Rodrigo Duterte's ICC crimes-against-humanity trial opens in The Hague, 30 Nov.",
    "expected": "ICC Trial Chamber III (per MindaNews)",
    "checkDate": "2026-11-30",
-   "happened": "",
+   "happened": "Yes: the trial opened on 30 November in The Hague, where Duterte appeared in person and pleaded not guilty to all three counts of crimes against humanity. [Malay Mail/AFP](https://www.malaymail.com/news/world/2026/11/30/i-plead-not-guilty-ex-philippines-president-duterte-denies-all-charges-as-historic-icc-trial-opens/245384)",
    "eventId": "E-261111-09"
   },
   {
@@ -707,7 +707,7 @@
    "what": "Ecuador local elections (prefects, mayors, councillors, CPCCS), with Noboa campaigning for ADN.",
    "expected": "Vote on 29 Nov, per the CNE calendar (Prensa Latina).",
    "checkDate": "2026-11-30",
-   "happened": "",
+   "happened": "Voting took place on 29 November. On partial counts, correísmo-aligned Pabel Muñoz led clearly for Quito mayor and his ADN rival conceded, while Noboa's ADN led narrowly in Guayaquil (Cynthia Viteri) and led in Guayas and Manabí; more than half of CPCCS ballots were blank or null. [El Comercio](https://www.elcomercio.com/elecciones/elecciones-2026-ecuador-mapa-poder-territorial/)",
    "eventId": ""
   },
   {
@@ -797,7 +797,7 @@
    "what": "Gagauzia bashkan runoff on 29 Nov: [[p:Alexandr Stoianoglo]] against the Socialists' Fiodor Gagauz.",
    "expected": "Moldova's electoral authorities, per Pivot and QNC News; date of 29 Nov per TV8 and Timpul",
    "checkDate": "2026-11-30",
-   "happened": "",
+   "happened": "[[p:Alexandr Stoianoglo]] won the 29 November runoff against pro-Moscow candidate Fiodor Gagauz with roughly 58% to 41% in preliminary CEC results. [TVP World](https://tvpworld.com/96786447/moldova-gagauzia-elects-alexandr-stoianoglo-as-governor)",
    "eventId": "E-261116-19"
   },
   {
@@ -1417,7 +1417,7 @@
    "what": "Guinea: indirect regional elections on 29 Nov, then senatorial elections on 20 Dec.",
    "expected": "Doumbouya instructions, per Guinee360",
    "checkDate": "2026-11-30",
-   "happened": "",
+   "happened": "Municipal councillors voted on 29 November to choose 424 regional councillors from among themselves. Only partial local results were available, such as Kaloum in Conakry, and no national results had been proclaimed. [Rio Times](https://www.riotimesonline.com/guinea-regional-council-election-first-results/)",
    "eventId": "E-261127-45"
   },
   {
@@ -1437,7 +1437,7 @@
    "what": "Mali: JNIM's 27 Nov deadline for residents to leave Tonka (Timbuktu region), after which it threatens a blockade.",
    "expected": "RFI, via Leral.net",
    "checkDate": "2026-11-30",
-   "happened": "",
+   "happened": "A France 24 report dated 27 November says JNIM began a blockade of Tonka that day. An earlier AFP report the same day had found no mass departure of residents, and no confirmed reporting after the deadline was found. [Boursorama/France 24](https://www.boursorama.com/videos/actualites/mali-les-djihadistes-du-jnim-impose-un-blocus-sur-la-ville-de-tonka-7c701927f856a42442f72d651f58a379)",
    "eventId": "E-261127-36"
   },
   {
@@ -1457,7 +1457,7 @@
    "what": "OPEC ministers meet on 2027 production targets amid the Hormuz disruption",
    "expected": "Al Jazeera reports the ministerial meeting for Sunday",
    "checkDate": "2026-11-29",
-   "happened": "",
+   "happened": "OPEC+ ministers kept output targets unchanged through Q1 2027 and endorsed a DeGolyer and MacNaughton capacity audit as the benchmark for baselines, but postponed the binding 2027 baseline decision to 6 June 2027 after objections from Iraq and Kazakhstan. [TDS News](https://www.thedailyscrumnews.com/opec-plus-keeps-oil-output-targets-unchanged-into-the-first-months-of-2027/)",
    "eventId": ""
   },
   {
