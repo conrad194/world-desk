@@ -3045,6 +3045,128 @@
    ],
    "recallQ": "Follow one rule from Brussels to a Kraków resident: which instruments could carry an EU goal into binding Polish law, and which body could block the final step?",
    "recallA": "An EU directive sets the goal, which Poland transposes through an act of the Sejm; the act can authorise a minister to issue a detailed regulation, and a city council can add local law where a statute allows. Each rung needs the one above it, and the President can veto the act, as Nawrocki did with the law enforcing the Digital Services Act."
+  },
+  {
+   "id": "L21",
+   "num": 21,
+   "unit": "US history",
+   "title": "Civil War and Reconstruction",
+   "dateTaught": "2026-11-30",
+   "minutes": 11,
+   "pulledForward": false,
+   "prevQuestion": "Name the two big compromises of the 1787 Convention and explain how each still shapes US politics today.",
+   "prevAnswer": "The Connecticut Compromise gave the House seats by population and the Senate two per state, which is why small states hold outsized power in the Senate and the Electoral College. The Three-fifths Compromise counted enslaved people as three-fifths of a person for apportionment, boosting slave states' power until the 14th Amendment ended it after the Civil War.",
+   "body": "Lesson 20 ended with a flaw the framers left in place: slavery, protected by the Three-fifths Compromise and by the Constitution's silence. This lesson shows how that flaw broke the Union, and how the country rebuilt its Constitution afterwards. The rebuilding matters today because it created the rules on citizenship, equal protection and House seats that US courts still apply.\n\n**Why the Union split.** By the 1850s the fight was over whether slavery could spread into new western territories. In [#Dred Scott v. Sandford](https://en.wikipedia.org/wiki/Dred_Scott_v._Sandford) (1857) the Supreme Court ruled that Black Americans could not be citizens and that Congress could not ban slavery in the territories. When [@Abraham Lincoln](https://en.wikipedia.org/wiki/Abraham_Lincoln), who opposed slavery's expansion, won the 1860 election, eleven Southern states declared secession and formed the [#Confederate States of America](https://en.wikipedia.org/wiki/Confederate_States_of_America). Southern leaders said they were defending states' rights, but their own secession declarations named slavery as the core issue; most historians today agree it was the central cause.\n\n> The [#American Civil War](https://en.wikipedia.org/wiki/American_Civil_War) began with the Confederate attack on Fort Sumter, South Carolina, in April 1861 and ended in spring 1865. About 620,000–750,000 soldiers died.\n\n**The war and emancipation.** Lincoln first framed the war as saving the Union. The [#Emancipation Proclamation](https://en.wikipedia.org/wiki/Emancipation_Proclamation) of 1863 freed enslaved people in rebel-held areas and let Black men join the Union army; by the war's end some 180,000 had served. Black abolitionists such as [@Frederick Douglass](https://en.wikipedia.org/wiki/Frederick_Douglass) pushed hard for both. After the Union victory, the Supreme Court confirmed in [#Texas v. White](https://en.wikipedia.org/wiki/Texas_v._White) (1869) that a state has no right to leave the Union.\n\n**Three amendments: a second founding.** Using the hard amendment route from Lesson 2 (two-thirds of Congress, three-quarters of the states), Congress passed three changes. The [#Thirteenth Amendment to the United States Constitution](https://en.wikipedia.org/wiki/Thirteenth_Amendment_to_the_United_States_Constitution) (1865) abolished slavery. The [#Fourteenth Amendment to the United States Constitution](https://en.wikipedia.org/wiki/Fourteenth_Amendment_to_the_United_States_Constitution) (1868) made everyone born in the US a citizen. It barred states from denying \"equal protection of the laws\" or due process, and it replaced the three-fifths rule: House seats would now count \"the whole number of persons\" in each state. The [#Fifteenth Amendment to the United States Constitution](https://en.wikipedia.org/wiki/Fifteenth_Amendment_to_the_United_States_Constitution) (1870) banned racial discrimination in voting.\n\nThe 14th Amendment changed federalism (Lesson 10) for good. Before it, the Bill of Rights restrained only the national government. Afterwards, federal courts could strike down state laws that violated equal protection, and most US civil-rights cases still rest on that clause.\n\n**Reconstruction and its collapse.** During the [#Reconstruction era](https://en.wikipedia.org/wiki/Reconstruction_era), federal troops occupied the South, and Black men voted and held office. [@Hiram R. Revels](https://en.wikipedia.org/wiki/Hiram_R._Revels) became the first Black senator in 1870. President [@Andrew Johnson](https://en.wikipedia.org/wiki/Andrew_Johnson) resisted much of this and was impeached in 1868 but survived by one vote. Southern resistance, including terror by the Ku Klux Klan, wore Northern support down. The [#Compromise of 1877](https://en.wikipedia.org/wiki/Compromise_of_1877) withdrew the last troops. Southern states then used poll taxes, literacy tests and segregation, the [#Jim Crow laws](https://en.wikipedia.org/wiki/Jim_Crow_laws), to empty the new amendments of meaning, and the Court approved \"separate but equal\" in [#Plessy v. Ferguson](https://en.wikipedia.org/wiki/Plessy_v._Ferguson) (1896). Historians long portrayed Reconstruction as a failure caused by Black officeholding; most now see it as a democratic experiment that was defeated by violence.\n\n**The comparison.** In the same decades the Russian Empire's [#Emancipation reform of 1861](https://en.wikipedia.org/wiki/Emancipation_reform_of_1861) freed its serfs, and after Poland's [#January Uprising](https://en.wikipedia.org/wiki/January_Uprising) (1863–64) the tsar granted land to the peasants of Russian-ruled Poland, partly to win them away from the Polish nobility. In India, the [#Indian Rebellion of 1857](https://en.wikipedia.org/wiki/Indian_Rebellion_of_1857) led to the [#Government of India Act 1858](https://en.wikipedia.org/wiki/Government_of_India_Act_1858), which moved power from the East India Company to the British Crown. All three were 'refoundings' imposed from above after violence. India's 1950 Constitution later did what the US needed amendments for: it abolished untouchability (Article 17) and guaranteed equality before the law (Article 14) from the very first day.",
+   "comparison": [
+    {
+     "aspect": "Founding flaw that forced a rebuild",
+     "US": "Slavery and the Three-fifths Compromise, leading to the [#American Civil War](https://en.wikipedia.org/wiki/American_Civil_War) (1861–65)",
+     "Poland": "No Polish state existed; after the [#January Uprising](https://en.wikipedia.org/wiki/January_Uprising) (1863–64), Russia ruled directly",
+     "India": "Company rule, ended by the [#Indian Rebellion of 1857](https://en.wikipedia.org/wiki/Indian_Rebellion_of_1857)"
+    },
+    {
+     "aspect": "Ending unfree status",
+     "US": "13th Amendment (1865) abolished slavery",
+     "Poland": "The tsar's 1864 land grant to peasants in Russian-ruled Poland",
+     "India": "Article 17 of the 1950 Constitution abolished untouchability"
+    },
+    {
+     "aspect": "Equality guarantee",
+     "US": "14th Amendment's equal protection clause (1868)",
+     "Poland": "Article 32 of the 1997 Constitution (equality before the law)",
+     "India": "Article 14 (equality before the law)"
+    },
+    {
+     "aspect": "Can a region leave?",
+     "US": "No: [#Texas v. White](https://en.wikipedia.org/wiki/Texas_v._White) (1869)",
+     "Poland": "Unitary state; the Constitution declares the Republic indivisible (Art. 3)",
+     "India": "No right of secession; Parliament can reshape states (Art. 3)"
+    },
+    {
+     "aspect": "How seats follow population",
+     "US": "14th Amendment: House seats reshared after every census",
+     "Poland": "Electoral Code ties Sejm seats in 41 constituencies to population",
+     "India": "State shares of Lok Sabha seats frozen at the 1971 census"
+    }
+   ],
+   "keyTerms": [
+    {
+     "term": "Secession",
+     "meaning": "A state's claim to leave a federation. The South's attempt in 1860–61 caused the Civil War, and the Supreme Court later ruled it unconstitutional."
+    },
+    {
+     "term": "Reconstruction Amendments",
+     "meaning": "The 13th, 14th and 15th Amendments (1865–70), which abolished slavery, defined citizenship and equal protection, and banned racial bars to voting."
+    },
+    {
+     "term": "Equal protection",
+     "meaning": "The 14th Amendment's rule that no state may deny any person 'equal protection of the laws'. It is the basis of most US civil-rights cases. India's equivalent is Article 14."
+    },
+    {
+     "term": "Apportionment",
+     "meaning": "Sharing legislative seats among states by population. In the US it is done after each census; India froze it in 1976 (in Hindi, parisiman means delimitation)."
+    },
+    {
+     "term": "Jim Crow",
+     "meaning": "Southern segregation and voter-suppression laws from the 1870s to the 1960s. They hollowed out the Reconstruction Amendments until the civil-rights era."
+    }
+   ],
+   "example": "Section 2 of the 14th Amendment is the reason the US census still recounts everyone every ten years and moves House seats between states. After the 2020 census, Texas gained two seats and states such as New York and Ohio each lost one, because the 435 House seats are reshared by \"the whole number of persons.\" India took a different path. Its [#Forty-second Amendment of the Constitution of India](https://en.wikipedia.org/wiki/Forty-second_Amendment_of_the_Constitution_of_India) (1976) froze each state's share of Lok Sabha seats at the 1971 census, so that states which cut their birth rates would not lose power. That freeze has been extended ever since. Poland sits in between: its Electoral Code ties the number of Sejm seats in each of its 41 constituencies to population, though critics say the allocation has not kept pace with the shifts recorded in recent counts.",
+   "inTheNews": "The Lok Sabha is debating the Constitution (132nd Amendment) Bill, which would enlarge the House to 850 seats while keeping each state's share frozen. The US 14th Amendment was written to do the opposite: reshare seats by 'the whole number of persons' after every count. Like the Reconstruction Amendments, the bill needs a two-thirds vote, and today's tallies (371 claimed, about 353 counted by PTI) sit close to that line.",
+   "newsEvents": [
+    "E-261130-33",
+    "E-261130-34",
+    "E-261130-36"
+   ],
+   "check": [
+    {
+     "q": "Why was the 14th Amendment, more than the 13th, such a big change to US federalism?",
+     "options": [
+      "It moved the capital to Washington",
+      "It let federal courts strike down state laws that denied equal protection or due process",
+      "It abolished the Senate's equal representation",
+      "It gave the president power to dissolve state legislatures"
+     ],
+     "answer": 1,
+     "explain": "Before 1868 the Bill of Rights limited only the national government. The 14th Amendment bound the states too, giving federal courts a tool to review state laws."
+    },
+    {
+     "q": "The Reconstruction Amendments were on the books from 1870, yet Southern Black citizens were largely barred from voting until the 1960s. What best explains the gap?",
+     "options": [
+      "The amendments were repealed in 1877",
+      "The Supreme Court declared them unconstitutional",
+      "Federal enforcement was withdrawn, and states used poll taxes, literacy tests and violence while courts tolerated segregation",
+      "Congress never ratified them"
+     ],
+     "answer": 2,
+     "explain": "A constitutional right depends on enforcement. After the troops left in 1877, Jim Crow laws and the Plessy ruling emptied the amendments in practice until the civil-rights era."
+    },
+    {
+     "q": "How does India's approach to sharing Lok Sabha seats differ from the US rule set by the 14th Amendment?",
+     "options": [
+      "India reallocates seats every five years",
+      "India froze each state's share at the 1971 census, while the US reshares House seats after every census",
+      "India gives every state the same number of seats",
+      "There is no difference"
+     ],
+     "answer": 1,
+     "explain": "The 14th Amendment requires seats to follow 'the whole number of persons' after each census. India froze state shares in 1976 so that states that slowed population growth would not lose influence."
+    }
+   ],
+   "recallQ": "Name the three Reconstruction Amendments and say which one still decides how US House seats are shared out, and how.",
+   "recallA": "The 13th (1865) abolished slavery, the 14th (1868) set out citizenship, due process and equal protection, and the 15th (1870) banned racial discrimination in voting. The 14th Amendment's Section 2 replaced the three-fifths rule, so House seats are reshared after every census by the whole number of persons in each state.",
+   "readMore": [
+    {
+     "title": "14th Amendment to the U.S. Constitution (National Archives)",
+     "url": "https://www.archives.gov/milestone-documents/14th-amendment",
+     "why": "The original document with a short history of how it was passed and ratified."
+    },
+    {
+     "title": "Reconstruction (Britannica)",
+     "url": "https://www.britannica.com/event/Reconstruction-United-States-history",
+     "why": "A clear overview of 1865–77, from presidential to Radical Reconstruction and the 1877 Compromise."
+    }
+   ]
   }
  ]
 }
