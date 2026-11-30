@@ -1,0 +1,868 @@
+{
+ "date": "2026-11-30",
+ "segment": "Russia–Ukraine & European security",
+ "windowFrom": "2026-11-23",
+ "tier1Summary": "Moscow is opening a side door for Europe. [[p:Sergey Lavrov]] offers to host European 'consultations' on conditions, while the Kremlin hopes for a US-brokered round before year-end with no date set. Washington's reported January target meets [[p:Donald Trump]]'s 'no timeline'.\n\nThe Pentagon's Europe posture review is delayed, with a smaller cut now expected. Poland wants NATO to study downing Russian missiles over Ukraine, Estonia closes its Russian crossings, and [[p:Alexandr Stoianoglo]] won Gagauzia. Russia's drones grind at Ukraine's grid ahead of an expected mass strike, and the Zaporizhzhia plant runs on diesel.\n\nElsewhere: Spain's right won a majority, Israel's unity talks stalled, Gaza's stabilisation force gets a pilot, the Hormuz mine war and Houthi–Saudi strikes continue, Duterte's ICC trial opened and Kim heads to Beijing.",
+ "segmentItems": [
+  {
+   "id": "E-261130-09",
+   "segment": "Russia–Ukraine & European security",
+   "country": "Russia",
+   "text": "[[p:Sergey Lavrov]] says Moscow will host European 'consultations' on Ukraine, on conditions including Russia's 'root causes' and western-border guarantees. No date or delegation.",
+   "tier": 1,
+   "verification": "Confirmed",
+   "reporter": "",
+   "outlet": "Interfax",
+   "opinion": "",
+   "thread": "Russia–Ukraine peace talks",
+   "links": [
+    {
+     "label": "Interfax",
+     "url": "https://www.interfax.ru/russia/1132163"
+    },
+    {
+     "label": "Cross-check",
+     "url": "https://news.ru/vlast/lavrov-rf-gotova-prinyat-predstavitelej-evropy-dlya-konsultacij-po-ukraine"
+    }
+   ],
+   "paywalled": false
+  },
+  {
+   "id": "E-261130-13",
+   "segment": "Russia–Ukraine & European security",
+   "country": "Ukraine / United States",
+   "text": "[[p:Volodymyr Zelenskyy]] says US envoys want a deal by January and he would turn to the new Congress if none comes; [[p:Donald Trump]] says he has no timeline.",
+   "tier": 1,
+   "verification": "Confirmed",
+   "reporter": "",
+   "outlet": "Meduza",
+   "opinion": "",
+   "thread": "Russia–Ukraine peace talks",
+   "links": [
+    {
+     "label": "Meduza",
+     "url": "https://meduza.io/en/news/2026/11/25/zelensky-says-u-s-wants-peace-deal-by-january-trump-says-he-has-no-timeline-for-ending-war"
+    },
+    {
+     "label": "Cross-check",
+     "url": "https://www.kyivpost.com/post/90759"
+    }
+   ],
+   "paywalled": false
+  },
+  {
+   "id": "E-261130-12",
+   "segment": "Russia–Ukraine & European security",
+   "country": "Russia / Ukraine",
+   "text": "[[p:Yuri Ushakov]] says European participation is 'not being discussed'; a single RBC-Ukraine source says Russia has accepted a four-way round. Accounts conflict.",
+   "tier": 2,
+   "verification": "Reported",
+   "reporter": "Valeriy Ulyanenko, Milan Lelich (RBC-Ukraine)",
+   "outlet": "Interfax / RBC-Ukraine",
+   "opinion": "",
+   "thread": "Russia–Ukraine peace talks",
+   "links": [
+    {
+     "label": "Interfax / RBC-Ukraine",
+     "url": "https://www.interfax.ru/russia/1131339"
+    },
+    {
+     "label": "Cross-check",
+     "url": "https://www.rbc.ua/ukr/news/rf-pogodilasya-uchast-evropi-peregovorah-1795711338.html"
+    }
+   ],
+   "paywalled": false
+  },
+  {
+   "id": "E-261130-27",
+   "segment": "Russia–Ukraine & European security",
+   "country": "NATO",
+   "text": "The Pentagon's Europe posture review will miss the 2 Dec NATO ministerial. Bloomberg says allies now expect a cut of about 5,000 troops, not up to 25,000.",
+   "tier": 1,
+   "verification": "Reported",
+   "reporter": "Jennifer H. Svan",
+   "outlet": "Stars and Stripes",
+   "opinion": "",
+   "thread": "",
+   "links": [
+    {
+     "label": "Stars and Stripes",
+     "url": "https://www.stripes.com/theaters/europe/2026-11-27/europe-force-posture-review-delayed-23593261.html"
+    },
+    {
+     "label": "Cross-check",
+     "url": "https://tvpworld.com/96699945/nato-30-us-forces-review-on-hold-till-2027"
+    }
+   ],
+   "paywalled": false
+  },
+  {
+   "id": "E-261130-28",
+   "segment": "Russia–Ukraine & European security",
+   "country": "Poland",
+   "text": "Poland asked allies to study shooting down Russian missiles over Ukraine before they reach NATO territory, Bloomberg reports; there is no consensus.",
+   "tier": 1,
+   "verification": "Reported",
+   "reporter": "Adam Zygiel",
+   "outlet": "Rzeczpospolita",
+   "opinion": "",
+   "thread": "",
+   "links": [
+    {
+     "label": "Rzeczpospolita",
+     "url": "https://www.rp.pl/konflikty-zbrojne/art45540631-nieoficjalnie-polska-prosi-nato-o-zestrzeliwanie-pociskow-rosyjskich-nad-ukraina"
+    },
+    {
+     "label": "Cross-check",
+     "url": "https://united24media.com/world/poland-wants-nato-to-shoot-down-russian-missiles-over-ukraine-before-they-reach-alliance-territory-24707"
+    }
+   ],
+   "paywalled": true
+  },
+  {
+   "id": "E-261130-31",
+   "segment": "Russia–Ukraine & European security",
+   "country": "Poland",
+   "text": "Polish counter-intelligence says the [[p:GRU|Main Directorate of the General Staff of the Armed Forces of the Russian Federation]] paid people via Telegram to deface monuments so Ukrainians would be blamed; arrests in three cities.",
+   "tier": 2,
+   "verification": "Confirmed",
+   "reporter": "Piotr Parzysz",
+   "outlet": "RMF24",
+   "opinion": "",
+   "thread": "Russian hybrid attacks on Europe",
+   "links": [
+    {
+     "label": "RMF24",
+     "url": "https://rmf24.pl/fakty/polska/news-tyle-rosja-placi-za-prowokacje-w-polsce-abw-ujawnia-mechaniz,nIdn,1028222"
+    },
+    {
+     "label": "Cross-check",
+     "url": "https://www.lublin112.pl/abw-rosyjskie-sluzby-placily-za-prowokacje-na-polskich-pomnikach-zatrzymano-wykonawcow/"
+    }
+   ],
+   "paywalled": false
+  },
+  {
+   "id": "E-261130-16",
+   "segment": "Russia–Ukraine & European security",
+   "country": "Ukraine",
+   "text": "No mass Russian missile strike yet, but 139–162 drones a night hit substations in five regions; [[p:Ukrenergo]] says Russia has changed tactics.",
+   "tier": 2,
+   "verification": "Confirmed",
+   "reporter": "Anna Konyuchenko (ZN.ua)",
+   "outlet": "ZN.ua",
+   "opinion": "",
+   "thread": "Russia–Ukraine front line and long-range strikes",
+   "links": [
+    {
+     "label": "ZN.ua",
+     "url": "https://zn.ua/ukr/energetics/namahajutsja-skoristatisja-morozom-vijska-rf-atakuvali-pidstantsiji-v-pjati-oblastjakh.html"
+    },
+    {
+     "label": "Cross-check",
+     "url": "https://lb.ua/society/2026/11/28/784378_rosiya_atakuvala_ukrayinu_162.html"
+    }
+   ],
+   "paywalled": false
+  },
+  {
+   "id": "E-261130-23",
+   "segment": "Russia–Ukraine & European security",
+   "country": "Russia",
+   "text": "Ukrainian drones hit about two dozen Russian regions, setting fire to a rubber plant in Tolyatti; Moscow's mayor counted 542 drones toward the capital region.",
+   "tier": 2,
+   "verification": "Reported",
+   "reporter": "Darya Liubarska (TSN)",
+   "outlet": "TSN / RIA-Pivden",
+   "opinion": "",
+   "thread": "Russia–Ukraine front line and long-range strikes",
+   "links": [
+    {
+     "label": "TSN / RIA-Pivden",
+     "url": "https://ria-m.tv/ua/news/419467/masovana-ataka-droniv-na-rf-u-tolyatti-gorit-zavod-tolyattikauchuk-yakiy-viroblyae-sirovinu-dlya-raketnogo-paliva.html"
+    },
+    {
+     "label": "Cross-check",
+     "url": "https://tsn.ua/svit/nich-zakhu-dlia-rosiyi-drony-atakuvaly-moskvu-ta-polihon-zvidky-zapuskaly-oryeshnik-foto-video-3229759.html"
+    }
+   ],
+   "paywalled": false
+  },
+  {
+   "id": "E-261130-14",
+   "segment": "Russia–Ukraine & European security",
+   "country": "Ukraine",
+   "text": "The [[p:Zaporizhzhia Nuclear Power Plant]] lost its last external line on 26 Nov and runs on diesel; the IAEA seeks a ninth local ceasefire for repairs.",
+   "tier": 2,
+   "verification": "Confirmed",
+   "reporter": "",
+   "outlet": "Anadolu (A News)",
+   "opinion": "",
+   "thread": "Russia–Ukraine front line and long-range strikes",
+   "links": [
+    {
+     "label": "Anadolu (A News)",
+     "url": "https://www.anews.com.tr/world/2026/11/27/iaea-seeks-9th-local-ceasefire-at-ukraines-zaporizhzhia-nuclear-plant"
+    },
+    {
+     "label": "Cross-check",
+     "url": "https://www.usnews.com/news/world/articles/2026-11-26/iaea-working-with-russia-ukraine-on-ceasefire-to-repair-power-link-at-zaporizhzhia-nuclear-plant"
+    }
+   ],
+   "paywalled": false
+  },
+  {
+   "id": "E-261130-21",
+   "segment": "Russia–Ukraine & European security",
+   "country": "Russia / Ukraine",
+   "text": "Russia claims Kolomiitsi in Dnipropetrovsk region; ISW sees no evidence and assesses Ukrainian gains near Dobropillia and in Kostiantynivka.",
+   "tier": 3,
+   "verification": "Claimed",
+   "reporter": "Nikita Esipenko, Anastasia Korovina (Izvestia); Kateryna Hirnyk (UNIAN)",
+   "outlet": "Izvestia / UNIAN",
+   "opinion": "analysis (ISW)",
+   "thread": "Russia–Ukraine front line and long-range strikes",
+   "links": [
+    {
+     "label": "Izvestia / UNIAN",
+     "url": "https://iz.ru/2210247/2026-11-29/vs-rf-osvobodili-naselennyi-punkt-kolomiitcy-v-dnepropetrovskoi-oblasti"
+    },
+    {
+     "label": "Cross-check",
+     "url": "https://www.unian.ua/war/viyna-v-ukrajini-zsu-prosunulis-na-vazhlivomu-napryamku-13575312.html"
+    }
+   ],
+   "paywalled": false
+  },
+  {
+   "id": "E-261130-19",
+   "segment": "Russia–Ukraine & European security",
+   "country": "Ukraine",
+   "text": "[[p:NABU|National Anti-Corruption Bureau of Ukraine]] director Semen Kryvonos says detectives were wiretapped and the cases against them are fabricated; the Energoatom case heads to court.",
+   "tier": 2,
+   "verification": "Confirmed",
+   "reporter": "Zoriana Stepanenko",
+   "outlet": "Radio Svoboda",
+   "opinion": "",
+   "thread": "Ukraine anti-corruption cases",
+   "links": [
+    {
+     "label": "Radio Svoboda",
+     "url": "https://www.radiosvoboda.org/a/nabu-sap-sbu-koruptsiya-rozsliduvannya-konflikt-tsk/33907105.html"
+    },
+    {
+     "label": "Cross-check",
+     "url": "https://www.radiosvoboda.org/a/khto-takyy-vova-zapytaly-zelenskoho-tysk-na-nabu-sap-detali/33907193.html"
+    }
+   ],
+   "paywalled": false
+  },
+  {
+   "id": "E-261130-20",
+   "segment": "Russia–Ukraine & European security",
+   "country": "Ukraine",
+   "text": "The Cabinet sent the 2027 budget back for second reading: almost UAH 5tn for defence, VAT rises dropped, vote eyed for 9 Dec.",
+   "tier": 2,
+   "verification": "Confirmed",
+   "reporter": "Dmytro Mykhailov",
+   "outlet": "Suspilne",
+   "opinion": "",
+   "thread": "",
+   "links": [
+    {
+     "label": "Suspilne",
+     "url": "https://suspilne.media/1458545-urad-shvaliv-doopracovanij-do-drugogo-citanna-u-radi-proekt-derzbudzetu-2027-koreckij/"
+    },
+    {
+     "label": "Cross-check",
+     "url": "https://lb.ua/economics/2026/11/27/784310_uryad_shvaliv_doopratsovaniy.html"
+    }
+   ],
+   "paywalled": false
+  },
+  {
+   "id": "E-261130-34",
+   "segment": "Russia–Ukraine & European security",
+   "country": "Estonia",
+   "text": "Estonia closes all five road crossings with Russia from 1 Dec; PM [[p:Kristen Michal]] says it may last indefinitely. Latvia decides in early December.",
+   "tier": 2,
+   "verification": "Confirmed",
+   "reporter": "Dmitri Fedotkin",
+   "outlet": "ERR",
+   "opinion": "",
+   "thread": "Russian hybrid attacks on Europe",
+   "links": [
+    {
+     "label": "ERR",
+     "url": "https://www.err.ee/1610210863/galerii-narva-piiripunkti-viimasel-toopaeva-hommikul-nappis-piiriuletajaid"
+    },
+    {
+     "label": "Cross-check",
+     "url": "https://kriis.ee/en/suspension-border-crossings"
+    }
+   ],
+   "paywalled": false
+  },
+  {
+   "id": "E-261130-36",
+   "segment": "Russia–Ukraine & European security",
+   "country": "Finland",
+   "text": "Zelenskyy confirmed Ukraine hit the Sparta II, which drifted burning into Finnish waters; Norway urged caution.",
+   "tier": 2,
+   "verification": "Confirmed",
+   "reporter": "Saga Mannila, Henrik Wacker",
+   "outlet": "Yle",
+   "opinion": "",
+   "thread": "",
+   "links": [
+    {
+     "label": "Yle",
+     "url": "https://yle.fi/a/74-20258533"
+    },
+    {
+     "label": "Cross-check",
+     "url": "https://www.arabnews.com/world/zelensky-confirms-ukraine-hit-russian-ship-in-gulf-of-finland-ally-norway-urges-caution-3013882"
+    }
+   ],
+   "paywalled": false
+  },
+  {
+   "id": "E-261130-38",
+   "segment": "Russia–Ukraine & European security",
+   "country": "Moldova",
+   "text": "[[p:Alexandr Stoianoglo]] won Gagauzia's governorship {{note: Gagauzia, a Turkic-speaking autonomous region of southern Moldova, gained autonomy in 1994 and elects a bashkan as governor.}} with 58.7% against the Socialists' Fiodor Gagauz, who conceded; he will get a cabinet seat.",
+   "tier": 2,
+   "verification": "Confirmed",
+   "reporter": "Artem Sereteanu",
+   "outlet": "NewsMaker",
+   "opinion": "",
+   "thread": "",
+   "links": [
+    {
+     "label": "NewsMaker",
+     "url": "https://newsmaker.md/ru/aleksandr-stoyanoglo-pobedil-na-vyborah-bashkana-gagauzii"
+    },
+    {
+     "label": "Cross-check",
+     "url": "https://theins.ru/news/300129"
+    }
+   ],
+   "paywalled": false
+  }
+ ],
+ "tier1Check": [
+  {
+   "id": "E-261130-01",
+   "segment": "EU politics + cross-cutting",
+   "country": "Spain",
+   "text": "Feijóo's PP won Spain's [[e:2026 Spanish general election|election]] with 134 seats; with Vox (52) it has a majority, but no coalition terms yet.",
+   "tier": 1,
+   "verification": "Confirmed",
+   "reporter": "",
+   "outlet": "El Español",
+   "opinion": "",
+   "thread": "Spanish snap election 2026",
+   "links": [
+    {
+     "label": "El Español",
+     "url": "https://www.elespanol.com/elecciones/generales/"
+    },
+    {
+     "label": "Cross-check",
+     "url": "https://theleader.info/2026/11/30/feijoo-wins-spanish-election-as-vox-gains-open-path-to-power/"
+    }
+   ],
+   "paywalled": false
+  },
+  {
+   "id": "E-261130-03",
+   "segment": "Middle East",
+   "country": "Israel",
+   "text": "[[p:Benjamin Netanyahu]] and [[p:Gadi Eisenkot]] met on a unity government without agreement; Eisenkot's mandate runs to 6 Dec.",
+   "tier": 1,
+   "verification": "Confirmed",
+   "reporter": "Giovanna Dell'Orto, Sam Metz",
+   "outlet": "AP (via PBS NewsHour)",
+   "opinion": "",
+   "thread": "Israeli election 2026",
+   "links": [
+    {
+     "label": "AP (via PBS NewsHour)",
+     "url": "https://www.pbs.org/newshour/world/israels-netanyahu-and-eisenkot-met-to-discuss-forming-national-unity-government"
+    },
+    {
+     "label": "Cross-check",
+     "url": "https://www.jta.org/2026/11/29/israel/eisenkot-pushes-to-meet-dec-6-deadline-to-form-government-as-netanyahu-unity-talks-falter"
+    }
+   ],
+   "paywalled": false
+  },
+  {
+   "id": "E-261130-04",
+   "segment": "Middle East",
+   "country": "Israel / Gaza",
+   "text": "Israel's cabinet approved a pilot deployment of the International Stabilization Force in Gaza, starting around Rafah.",
+   "tier": 1,
+   "verification": "Confirmed",
+   "reporter": "",
+   "outlet": "Reuters (via Arab News)",
+   "opinion": "",
+   "thread": "Gaza ceasefire and Board of Peace plan",
+   "links": [
+    {
+     "label": "Reuters (via Arab News)",
+     "url": "https://www.arabnews.com/middle-east/israel-approves-pilot-deployment-of-gaza-stabilization-force-3014525"
+    },
+    {
+     "label": "Cross-check",
+     "url": "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas"
+    }
+   ],
+   "paywalled": false
+  },
+  {
+   "id": "E-261130-05",
+   "segment": "Middle East",
+   "country": "Iran / Strait of Hormuz",
+   "text": "The [[p:Islamic Revolutionary Guard Corps|IRGC]] claims three tankers hit mines in Hormuz; [[p:United States Central Command|CENTCOM]] says it destroyed a mine-laying boat.",
+   "tier": 1,
+   "verification": "Claimed",
+   "reporter": "",
+   "outlet": "Al Jazeera",
+   "opinion": "",
+   "thread": "US–Iran war and Hormuz",
+   "links": [
+    {
+     "label": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says"
+    },
+    {
+     "label": "Cross-check",
+     "url": "https://www.jpost.com/middle-east/iran-news/article-916548"
+    }
+   ],
+   "paywalled": false
+  },
+  {
+   "id": "E-261130-06",
+   "segment": "Middle East",
+   "country": "Saudi Arabia / Yemen",
+   "text": "The [[p:Houthis]] claim strikes on Jeddah port and Saudi gas plants; the coalition hit Ras Isa port.",
+   "tier": 1,
+   "verification": "Reported",
+   "reporter": "Eman Abouhassira et al.",
+   "outlet": "Reuters (via MarineLink)",
+   "opinion": "",
+   "thread": "Saudi–Houthi war",
+   "links": [
+    {
+     "label": "Reuters (via MarineLink)",
+     "url": "https://www.marinelink.com/news/houthis-claim-attacks-saudi-arabias-544594"
+    },
+    {
+     "label": "Cross-check",
+     "url": "https://www.thenationalnews.com/news/mena/2026/11/30/live-iran-war-saudi-riyadh-houthi-missile/"
+    }
+   ],
+   "paywalled": false
+  },
+  {
+   "id": "E-261130-07",
+   "segment": "East & Southeast Asia",
+   "country": "Philippines / ICC",
+   "text": "[[p:Rodrigo Duterte]]'s trial opened at the [[p:International Criminal Court]]; he pleaded not guilty.",
+   "tier": 1,
+   "verification": "Confirmed",
+   "reporter": "",
+   "outlet": "AFP (via Malay Mail)",
+   "opinion": "",
+   "thread": "Duterte impeachment and ICC trials",
+   "links": [
+    {
+     "label": "AFP (via Malay Mail)",
+     "url": "https://www.malaymail.com/news/world/2026/11/30/i-plead-not-guilty-ex-philippines-president-duterte-denies-all-charges-as-historic-icc-trial-opens/245384"
+    },
+    {
+     "label": "Cross-check",
+     "url": "https://www.hrw.org/news/2026/11/30/icc-trial-of-philippine-ex-president-duterte-opens"
+    }
+   ],
+   "paywalled": false
+  },
+  {
+   "id": "E-261130-08",
+   "segment": "East & Southeast Asia",
+   "country": "China / North Korea",
+   "text": "[[p:Kim Jong Un]] will make a state visit to China, two weeks before [[p:Xi Jinping]] meets Trump in Miami.",
+   "tier": 1,
+   "verification": "Confirmed",
+   "reporter": "",
+   "outlet": "AP (via NPR/KCSM)",
+   "opinion": "",
+   "thread": "Korean peninsula tensions",
+   "links": [
+    {
+     "label": "AP (via NPR/KCSM)",
+     "url": "https://www.kcsm.org/npr-news/2026-11-30/chinas-xi-jinping-to-host-north-koreas-kim-jong-un-in-state-visit"
+    },
+    {
+     "label": "Cross-check",
+     "url": "https://www.tbsnews.net/worldbiz/asia/north-koreas-kim-make-state-visit-china-ties-deepen-trump-speculation-grows-1618541"
+    }
+   ],
+   "paywalled": false
+  }
+ ],
+ "readInFull": [
+  {
+   "readingId": "RL-261130-01",
+   "title": "«Всі кейси щодо детективів абсолютно сфальсифіковані» — інтерв'ю з директором НАБУ Семеном Кривоносом",
+   "reporter": "Zoriana Stepanenko",
+   "outlet": "Radio Svoboda",
+   "url": "https://www.radiosvoboda.org/a/nabu-sap-sbu-koruptsiya-rozsliduvannya-konflikt-tsk/33907105.html",
+   "why": "The NABU chief's own account of the bureau's conflict with the SBU and prosecutors, the parliamentary inquiry, and where the Midas/Energoatom, Carthage and Forest Gump cases stand.",
+   "segment": "Russia–Ukraine & European security",
+   "language": "Ukrainian"
+  },
+  {
+   "readingId": "RL-261130-02",
+   "title": "Venäläisalus sai drooni-iskun jälkeen apua kolmelta valtiolta (Russian ship received help from three states after drone strike)",
+   "reporter": "Saga Mannila, Henrik Wacker",
+   "outlet": "Yle",
+   "url": "https://yle.fi/a/74-20258533",
+   "why": "Yle's verification team rebuilds the Sparta II timeline from the strike, through the drift into Finnish waters and the joint Finnish-Estonian-Russian firefighting, to the tow back to St Petersburg. It also sets out the ship's sanctioned military-logistics ownership, which is the core of the Nordic unease about Ukrainian strikes in the Baltic.",
+   "segment": "Russia–Ukraine & European security",
+   "language": "Finnish"
+  }
+ ],
+ "watchThisWeek": [
+  {
+   "date": "2026-12-01",
+   "text": "Estonia's Russian border closure takes effect.",
+   "segment": "Russia–Ukraine & European security",
+   "watchId": "W-261116-02"
+  },
+  {
+   "date": "2026-12-01",
+   "text": "Armenia–Russia: EAEU board reviews Russia's curbs on Armenian goods.",
+   "segment": "South & Central Asia",
+   "watchId": "W-261128-10"
+  },
+  {
+   "date": "2026-12-02",
+   "text": "NATO foreign ministers meet in Brussels.",
+   "segment": "Russia–Ukraine & European security",
+   "watchId": "W-261130-02"
+  },
+  {
+   "date": "2026-12-03",
+   "text": "Expected Russian mass strike on Ukraine's grid.",
+   "segment": "Russia–Ukraine & European security",
+   "watchId": "W-261130-01"
+  },
+  {
+   "date": "2026-12-04",
+   "text": "Latvia decides on closing its Russian crossings.",
+   "segment": "Russia–Ukraine & European security",
+   "watchId": "W-261130-03"
+  },
+  {
+   "date": "2026-12-04",
+   "text": "Pentagon Europe posture review: now delayed.",
+   "segment": "Russia–Ukraine & European security",
+   "watchId": "W-261026-05"
+  },
+  {
+   "date": "2026-12-05",
+   "text": "Gambia presidential election.",
+   "segment": "Africa",
+   "watchId": "W-261129-09"
+  },
+  {
+   "date": "2026-12-06",
+   "text": "Israel: Eisenkot's mandate ends.",
+   "segment": "Middle East",
+   "watchId": "W-261109-09"
+  },
+  {
+   "date": "2026-12-06",
+   "text": "Zaporizhzhia plant: ceasefire for repairs or diesel running low.",
+   "segment": "EU politics + cross-cutting",
+   "watchId": "W-261129-08"
+  },
+  {
+   "date": "2026-12-07",
+   "text": "Moldova: Stoianoglo's cabinet appointment.",
+   "segment": "Russia–Ukraine & European security",
+   "watchId": "W-261130-05"
+  },
+  {
+   "date": "2026-12-07",
+   "text": "Rada inquiry into pressure on NABU (7 and 11 Dec).",
+   "segment": "Russia–Ukraine & European security",
+   "watchId": "W-261130-04"
+  },
+  {
+   "date": "2026-12-07",
+   "text": "Europeans' answer to Moscow's consultations offer.",
+   "segment": "Russia–Ukraine & European security",
+   "watchId": "W-261123-03"
+  }
+ ],
+ "gaps": [
+  {
+   "country": "Lithuania",
+   "status": "quiet"
+  },
+  {
+   "country": "Belarus",
+   "status": "quiet"
+  },
+  {
+   "country": "Romania",
+   "status": "quiet"
+  },
+  {
+   "country": "Norway",
+   "status": "quiet"
+  },
+  {
+   "country": "Bulgaria (new ship attacks)",
+   "status": "quiet"
+  },
+  {
+   "country": "Russia (economy, key rate, mobilisation)",
+   "status": "quiet"
+  },
+  {
+   "country": "Ukraine (mobilisation, appointments)",
+   "status": "no sources found"
+  },
+  {
+   "country": "Black Sea shadow-fleet strikes",
+   "status": "no sources found"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Interfax — Russia",
+   "url": "https://www.interfax.ru/russia/1132163",
+   "paywalled": false
+  },
+  {
+   "title": "Cross-check — Russia",
+   "url": "https://news.ru/vlast/lavrov-rf-gotova-prinyat-predstavitelej-evropy-dlya-konsultacij-po-ukraine",
+   "paywalled": false
+  },
+  {
+   "title": "Meduza — Ukraine / United States",
+   "url": "https://meduza.io/en/news/2026/11/25/zelensky-says-u-s-wants-peace-deal-by-january-trump-says-he-has-no-timeline-for-ending-war",
+   "paywalled": false
+  },
+  {
+   "title": "Cross-check — Ukraine / United States",
+   "url": "https://www.kyivpost.com/post/90759",
+   "paywalled": false
+  },
+  {
+   "title": "Interfax / RBC-Ukraine — Russia / Ukraine",
+   "url": "https://www.interfax.ru/russia/1131339",
+   "paywalled": false
+  },
+  {
+   "title": "Cross-check — Russia / Ukraine",
+   "url": "https://www.rbc.ua/ukr/news/rf-pogodilasya-uchast-evropi-peregovorah-1795711338.html",
+   "paywalled": false
+  },
+  {
+   "title": "Stars and Stripes — NATO",
+   "url": "https://www.stripes.com/theaters/europe/2026-11-27/europe-force-posture-review-delayed-23593261.html",
+   "paywalled": false
+  },
+  {
+   "title": "Cross-check — NATO",
+   "url": "https://tvpworld.com/96699945/nato-30-us-forces-review-on-hold-till-2027",
+   "paywalled": false
+  },
+  {
+   "title": "Rzeczpospolita — Poland",
+   "url": "https://www.rp.pl/konflikty-zbrojne/art45540631-nieoficjalnie-polska-prosi-nato-o-zestrzeliwanie-pociskow-rosyjskich-nad-ukraina",
+   "paywalled": true
+  },
+  {
+   "title": "Cross-check — Poland",
+   "url": "https://united24media.com/world/poland-wants-nato-to-shoot-down-russian-missiles-over-ukraine-before-they-reach-alliance-territory-24707",
+   "paywalled": false
+  },
+  {
+   "title": "RMF24 — Poland",
+   "url": "https://rmf24.pl/fakty/polska/news-tyle-rosja-placi-za-prowokacje-w-polsce-abw-ujawnia-mechaniz,nIdn,1028222",
+   "paywalled": false
+  },
+  {
+   "title": "Cross-check — Poland",
+   "url": "https://www.lublin112.pl/abw-rosyjskie-sluzby-placily-za-prowokacje-na-polskich-pomnikach-zatrzymano-wykonawcow/",
+   "paywalled": false
+  },
+  {
+   "title": "ZN.ua — Ukraine",
+   "url": "https://zn.ua/ukr/energetics/namahajutsja-skoristatisja-morozom-vijska-rf-atakuvali-pidstantsiji-v-pjati-oblastjakh.html",
+   "paywalled": false
+  },
+  {
+   "title": "Cross-check — Ukraine",
+   "url": "https://lb.ua/society/2026/11/28/784378_rosiya_atakuvala_ukrayinu_162.html",
+   "paywalled": false
+  },
+  {
+   "title": "TSN / RIA-Pivden — Russia",
+   "url": "https://ria-m.tv/ua/news/419467/masovana-ataka-droniv-na-rf-u-tolyatti-gorit-zavod-tolyattikauchuk-yakiy-viroblyae-sirovinu-dlya-raketnogo-paliva.html",
+   "paywalled": false
+  },
+  {
+   "title": "Cross-check — Russia",
+   "url": "https://tsn.ua/svit/nich-zakhu-dlia-rosiyi-drony-atakuvaly-moskvu-ta-polihon-zvidky-zapuskaly-oryeshnik-foto-video-3229759.html",
+   "paywalled": false
+  },
+  {
+   "title": "Anadolu (A News) — Ukraine",
+   "url": "https://www.anews.com.tr/world/2026/11/27/iaea-seeks-9th-local-ceasefire-at-ukraines-zaporizhzhia-nuclear-plant",
+   "paywalled": false
+  },
+  {
+   "title": "Cross-check — Ukraine",
+   "url": "https://www.usnews.com/news/world/articles/2026-11-26/iaea-working-with-russia-ukraine-on-ceasefire-to-repair-power-link-at-zaporizhzhia-nuclear-plant",
+   "paywalled": false
+  },
+  {
+   "title": "Izvestia / UNIAN — Russia / Ukraine",
+   "url": "https://iz.ru/2210247/2026-11-29/vs-rf-osvobodili-naselennyi-punkt-kolomiitcy-v-dnepropetrovskoi-oblasti",
+   "paywalled": false
+  },
+  {
+   "title": "Cross-check — Russia / Ukraine",
+   "url": "https://www.unian.ua/war/viyna-v-ukrajini-zsu-prosunulis-na-vazhlivomu-napryamku-13575312.html",
+   "paywalled": false
+  },
+  {
+   "title": "Radio Svoboda — Ukraine",
+   "url": "https://www.radiosvoboda.org/a/nabu-sap-sbu-koruptsiya-rozsliduvannya-konflikt-tsk/33907105.html",
+   "paywalled": false
+  },
+  {
+   "title": "Cross-check — Ukraine",
+   "url": "https://www.radiosvoboda.org/a/khto-takyy-vova-zapytaly-zelenskoho-tysk-na-nabu-sap-detali/33907193.html",
+   "paywalled": false
+  },
+  {
+   "title": "Suspilne — Ukraine",
+   "url": "https://suspilne.media/1458545-urad-shvaliv-doopracovanij-do-drugogo-citanna-u-radi-proekt-derzbudzetu-2027-koreckij/",
+   "paywalled": false
+  },
+  {
+   "title": "Cross-check — Ukraine",
+   "url": "https://lb.ua/economics/2026/11/27/784310_uryad_shvaliv_doopratsovaniy.html",
+   "paywalled": false
+  },
+  {
+   "title": "ERR — Estonia",
+   "url": "https://www.err.ee/1610210863/galerii-narva-piiripunkti-viimasel-toopaeva-hommikul-nappis-piiriuletajaid",
+   "paywalled": false
+  },
+  {
+   "title": "Cross-check — Estonia",
+   "url": "https://kriis.ee/en/suspension-border-crossings",
+   "paywalled": false
+  },
+  {
+   "title": "Yle — Finland",
+   "url": "https://yle.fi/a/74-20258533",
+   "paywalled": false
+  },
+  {
+   "title": "Cross-check — Finland",
+   "url": "https://www.arabnews.com/world/zelensky-confirms-ukraine-hit-russian-ship-in-gulf-of-finland-ally-norway-urges-caution-3013882",
+   "paywalled": false
+  },
+  {
+   "title": "NewsMaker — Moldova",
+   "url": "https://newsmaker.md/ru/aleksandr-stoyanoglo-pobedil-na-vyborah-bashkana-gagauzii",
+   "paywalled": false
+  },
+  {
+   "title": "Cross-check — Moldova",
+   "url": "https://theins.ru/news/300129",
+   "paywalled": false
+  },
+  {
+   "title": "El Español — Spain",
+   "url": "https://www.elespanol.com/elecciones/generales/",
+   "paywalled": false
+  },
+  {
+   "title": "Cross-check — Spain",
+   "url": "https://theleader.info/2026/11/30/feijoo-wins-spanish-election-as-vox-gains-open-path-to-power/",
+   "paywalled": false
+  },
+  {
+   "title": "AP (via PBS NewsHour) — Israel",
+   "url": "https://www.pbs.org/newshour/world/israels-netanyahu-and-eisenkot-met-to-discuss-forming-national-unity-government",
+   "paywalled": false
+  },
+  {
+   "title": "Cross-check — Israel",
+   "url": "https://www.jta.org/2026/11/29/israel/eisenkot-pushes-to-meet-dec-6-deadline-to-form-government-as-netanyahu-unity-talks-falter",
+   "paywalled": false
+  },
+  {
+   "title": "Reuters (via Arab News) — Israel / Gaza",
+   "url": "https://www.arabnews.com/middle-east/israel-approves-pilot-deployment-of-gaza-stabilization-force-3014525",
+   "paywalled": false
+  },
+  {
+   "title": "Cross-check — Israel / Gaza",
+   "url": "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas",
+   "paywalled": false
+  },
+  {
+   "title": "Al Jazeera — Iran / Strait of Hormuz",
+   "url": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says",
+   "paywalled": false
+  },
+  {
+   "title": "Cross-check — Iran / Strait of Hormuz",
+   "url": "https://www.jpost.com/middle-east/iran-news/article-916548",
+   "paywalled": false
+  },
+  {
+   "title": "Reuters (via MarineLink) — Saudi Arabia / Yemen",
+   "url": "https://www.marinelink.com/news/houthis-claim-attacks-saudi-arabias-544594",
+   "paywalled": false
+  },
+  {
+   "title": "Cross-check — Saudi Arabia / Yemen",
+   "url": "https://www.thenationalnews.com/news/mena/2026/11/30/live-iran-war-saudi-riyadh-houthi-missile/",
+   "paywalled": false
+  },
+  {
+   "title": "AFP (via Malay Mail) — Philippines / ICC",
+   "url": "https://www.malaymail.com/news/world/2026/11/30/i-plead-not-guilty-ex-philippines-president-duterte-denies-all-charges-as-historic-icc-trial-opens/245384",
+   "paywalled": false
+  },
+  {
+   "title": "Cross-check — Philippines / ICC",
+   "url": "https://www.hrw.org/news/2026/11/30/icc-trial-of-philippine-ex-president-duterte-opens",
+   "paywalled": false
+  },
+  {
+   "title": "AP (via NPR/KCSM) — China / North Korea",
+   "url": "https://www.kcsm.org/npr-news/2026-11-30/chinas-xi-jinping-to-host-north-koreas-kim-jong-un-in-state-visit",
+   "paywalled": false
+  },
+  {
+   "title": "Cross-check — China / North Korea",
+   "url": "https://www.tbsnews.net/worldbiz/asia/north-koreas-kim-make-state-visit-china-ties-deepen-trump-speculation-grows-1618541",
+   "paywalled": false
+  }
+ ]
+}
