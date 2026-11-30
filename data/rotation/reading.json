@@ -604,6 +604,28 @@
    "language": "Serbian",
    "url": "https://www.danas.rs/bbc-news-serbian/raspisani-predsednicki-izbori-u-srbiji-za-27-decembar-manje-od-mesec-dana-za-kampanju/",
    "why": "Explains the rules and timetable of Serbia's snap presidential race, called by the [[p:Student List]] speaker less than a month before the vote."
+  },
+  {
+   "id": "RL-261130-01",
+   "dateAdded": "2026-11-30",
+   "segment": "Russia–Ukraine & European security",
+   "title": "«Всі кейси щодо детективів абсолютно сфальсифіковані» — інтерв'ю з директором НАБУ Семеном Кривоносом",
+   "reporter": "Zoriana Stepanenko",
+   "outlet": "Radio Svoboda",
+   "language": "Ukrainian",
+   "url": "https://www.radiosvoboda.org/a/nabu-sap-sbu-koruptsiya-rozsliduvannya-konflikt-tsk/33907105.html",
+   "why": "The NABU chief's own account of the bureau's conflict with the SBU and prosecutors, the parliamentary inquiry, and where the Midas/Energoatom, Carthage and Forest Gump cases stand."
+  },
+  {
+   "id": "RL-261130-02",
+   "dateAdded": "2026-11-30",
+   "segment": "Russia–Ukraine & European security",
+   "title": "Venäläisalus sai drooni-iskun jälkeen apua kolmelta valtiolta (Russian ship received help from three states after drone strike)",
+   "reporter": "Saga Mannila, Henrik Wacker",
+   "outlet": "Yle",
+   "language": "Finnish",
+   "url": "https://yle.fi/a/74-20258533",
+   "why": "Yle's verification team rebuilds the Sparta II timeline from the strike, through the drift into Finnish waters and the joint Finnish-Estonian-Russian firefighting, to the tow back to St Petersburg. It also sets out the ship's sanctioned military-logistics ownership, which is the core of the Nordic unease about Ukrainian strikes in the Baltic."
   }
  ]
 }

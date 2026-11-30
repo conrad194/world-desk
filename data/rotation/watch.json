@@ -265,7 +265,7 @@
    "dateAdded": "2026-10-26",
    "segment": "Russia–Ukraine & European security",
    "what": "Pentagon recommendation on US force posture in Europe (possible drawdown of 25,000–40,000).",
-   "expected": "Final recommendation due in November, per NBC reporting in September. Update 9 Nov: Elbridge Colby said in Bucharest (4 Nov) that Trump is expected to decide US force levels in Europe in early December (Romania Insider).",
+   "expected": "Stars and Stripes, citing Politico, reports the review will not be ready for the 2 Dec NATO foreign ministers' meeting; Bloomberg says allies now expect a cut of about 5,000 troops; TVP World sources say it may slip to 2027.",
    "checkDate": "2026-12-04",
    "happened": "",
    "eventId": ""
@@ -798,7 +798,7 @@
    "expected": "Moldova's electoral authorities, per Pivot and QNC News; date of 29 Nov per TV8 and Timpul",
    "checkDate": "2026-11-30",
    "happened": "[[p:Alexandr Stoianoglo]] won the 29 November runoff against pro-Moscow candidate Fiodor Gagauz with roughly 58% to 41% in preliminary CEC results. [TVP World](https://tvpworld.com/96786447/moldova-gagauzia-elects-alexandr-stoianoglo-as-governor)",
-   "eventId": "E-261116-19"
+   "eventId": "E-261130-38"
   },
   {
    "id": "W-261116-02",
@@ -1214,9 +1214,9 @@
    "id": "W-261123-03",
    "dateAdded": "2026-11-23",
    "segment": "Russia–Ukraine & European security",
-   "what": "Possible visit by the French, German and British national security advisers to Moscow at [[p:Yuri Ushakov]]'s invitation.",
-   "expected": "RFE/RL, via Kyiv Post",
-   "checkDate": "2026-11-30",
+   "what": "Whether French, German and British security advisers (or other European representatives) take up Moscow's invitation for consultations.",
+   "expected": "[[p:Sergey Lavrov]] wrote on 30 Nov that Moscow is ready to host European representatives, with conditions; no visit was scheduled as of 30 Nov.",
+   "checkDate": "2026-12-07",
    "happened": "",
    "eventId": "E-261123-06"
   },
@@ -1225,7 +1225,7 @@
    "dateAdded": "2026-11-23",
    "segment": "Russia–Ukraine & European security",
    "what": "Next Ukraine–Europe–US–Russia round, proposed by the US for before Christmas; security advisers meet first to set the agenda.",
-   "expected": "[[p:Volodymyr Zelenskyy]]; Kremlin spokesman Dmitry Peskov says no dates yet",
+   "expected": "Peskov (30 Nov) hopes for a trilateral round before year-end, with no date agreed; Ukrainian intelligence chief Budanov expects a four-party meeting before Christmas; an RBC-Ukraine source says Russia has accepted a four-way format.",
    "checkDate": "2026-12-24",
    "happened": "",
    "eventId": "E-261123-05"
@@ -1235,7 +1235,7 @@
    "dateAdded": "2026-11-23",
    "segment": "Russia–Ukraine & European security",
    "what": "Verkhovna Rada final vote on Ukraine's 2027 budget, now expected 7–10 Dec.",
-   "expected": "MP Yaroslav Zhelezniak, per UNN",
+   "expected": "Suspilne reports the second-reading vote is tentatively set for 9 Dec after the Cabinet approved the revised draft.",
    "checkDate": "2026-12-10",
    "happened": "",
    "eventId": "E-261123-18"
@@ -1637,6 +1637,76 @@
    "what": "Gambia presidential election, 5 Dec, with [[p:Adama Barrow]] seeking a third term.",
    "expected": "Africa Center for Strategic Studies election calendar.",
    "checkDate": "2026-12-07",
+   "happened": "",
+   "eventId": ""
+  },
+  {
+   "id": "W-261130-01",
+   "dateAdded": "2026-11-30",
+   "segment": "Russia–Ukraine & European security",
+   "what": "Large Russian missile-and-drone strike on Ukraine's energy grid.",
+   "expected": "[[p:Volodymyr Zelenskyy]] warned on 26–27 Nov that Russia was finishing preparations; none reported as of 30 Nov.",
+   "checkDate": "2026-12-03",
+   "happened": "",
+   "eventId": ""
+  },
+  {
+   "id": "W-261130-02",
+   "dateAdded": "2026-11-30",
+   "segment": "Russia–Ukraine & European security",
+   "what": "NATO foreign ministers meet in Brussels: Polish request to study downing Russian missiles over Ukraine, air defence for the eastern flank.",
+   "expected": "NATO's published schedule; Stars and Stripes says no US posture findings are expected there.",
+   "checkDate": "2026-12-02",
+   "happened": "",
+   "eventId": ""
+  },
+  {
+   "id": "W-261130-03",
+   "dateAdded": "2026-11-30",
+   "segment": "Russia–Ukraine & European security",
+   "what": "Latvia decides whether to follow Estonia and close its road crossings with Russia.",
+   "expected": "LSM reports the government will decide in early December.",
+   "checkDate": "2026-12-04",
+   "happened": "",
+   "eventId": ""
+  },
+  {
+   "id": "W-261130-04",
+   "dateAdded": "2026-11-30",
+   "segment": "Russia–Ukraine & European security",
+   "what": "Verkhovna Rada inquiry sessions on law enforcement pressure on [[p:National Anti-Corruption Bureau of Ukraine|NABU]], and whether director Semen Kryvonos attends.",
+   "expected": "Radio Svoboda reports sessions on 7 and 11 Dec.",
+   "checkDate": "2026-12-11",
+   "happened": "",
+   "eventId": ""
+  },
+  {
+   "id": "W-261130-05",
+   "dateAdded": "2026-11-30",
+   "segment": "Russia–Ukraine & European security",
+   "what": "Moldova: Sandu's decree appointing [[p:Alexandr Stoianoglo]] to the cabinet and the first session of Gagauzia's People's Assembly.",
+   "expected": "The government spokesman confirmed the ex officio cabinet seat; no date announced.",
+   "checkDate": "2026-12-07",
+   "happened": "",
+   "eventId": ""
+  },
+  {
+   "id": "W-261130-06",
+   "dateAdded": "2026-11-30",
+   "segment": "Russia–Ukraine & European security",
+   "what": "Transnistria's 'presidential election' on 13 Dec.",
+   "expected": "The Tiraspol authorities' electoral calendar, as reported by Moldovan media.",
+   "checkDate": "2026-12-14",
+   "happened": "",
+   "eventId": ""
+  },
+  {
+   "id": "W-261130-07",
+   "dateAdded": "2026-11-30",
+   "segment": "Russia–Ukraine & European security",
+   "what": "Moldova's 30-day energy-sector state of alert expires or is renewed.",
+   "expected": "Government decision of 25 Nov sets 30 days.",
+   "checkDate": "2026-12-23",
    "happened": "",
    "eventId": ""
   }
