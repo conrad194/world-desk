@@ -1,0 +1,1051 @@
+{
+ "date": "2026-11-30",
+ "top5": [
+  {
+   "text": "India's Lok Sabha takes up the 850-seat delimitation and women's quota amendment. The government claims 371 votes and PTI counts about 353. The vote is due by Dec 3.",
+   "place": "India",
+   "links": [
+    {
+     "label": "Business Today",
+     "url": "https://www.businesstoday.in/india/story/parliament-reconvenes-for-special-sitting-today-centre-seeks-numbers-for-delimitation-other-bills-570167-2026-11-30"
+    }
+   ]
+  },
+  {
+   "text": "Nawrocki's deadline on the abortion bills is today. Kaczyński told a Tribunal rally that PiS will protest until a 'legal' Tribunal president takes office.",
+   "place": "Poland",
+   "links": [
+    {
+     "label": "Polsat News",
+     "url": "https://www.polsatnews.pl/wiadomosc/2026-11-29/kaczynski-przemowil-pod-tk-wspomnial-o-niemcach-i-rosjanach/"
+    }
+   ]
+  },
+  {
+   "text": "In a call with Nawrocki, Trump reaffirmed NATO Article 5, according to the Polish readout.",
+   "place": "US–Poland",
+   "links": [
+    {
+     "label": "TVN24",
+     "url": "https://tvn24.pl/polska/karol-nawrocki-rozmawial-z-donaldem-trumpem-st9363894"
+    }
+   ]
+  },
+  {
+   "text": "Huang faces four congressional committees this week, and the White House defended Trump's role in his Nvidia return.",
+   "place": "US",
+   "links": [
+    {
+     "label": "AP (via FOX 9)",
+     "url": "https://www.fox9.com/news/white-house-defends-trumps-nvidia-intervention-jensen-huang-faces-capitol-hill-hearings"
+    }
+   ]
+  },
+  {
+   "text": "Kraków: the frost continues, and Balicka goes single-lane around the clock from today.",
+   "place": "Kraków",
+   "links": [
+    {
+     "label": "Kurier Krakowski",
+     "url": "https://kk24.info/duze-utrudnienia-na-ul-balickiej-w-krakowie-od-30-listopada-zmiana-organizacji-ruchu-tak-bedzie-rowniez-noca/"
+    }
+   ]
+  }
+ ],
+ "places": {
+  "US": [
+   {
+    "id": "E-261130-02",
+    "domain": "Politics & government",
+    "text": "Jensen Huang faces three House committees behind closed doors on Tuesday and a public Senate Banking hearing on Thursday. Rep. Fitzpatrick (R) wants an investigation into his reinstatement.",
+    "tier": 2,
+    "verification": "Confirmed",
+    "thread": "Nvidia leadership crisis",
+    "links": [
+     {
+      "label": "CBS News",
+      "url": "https://www.cbsnews.com/news/brian-fitzpatrick-ai-guardrails-face-the-nation-interview/"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261130-01",
+    "domain": "Technology, AI & cyber",
+    "text": "Kevin Hassett defended Trump's role in Huang's return to Nvidia, calling it a board decision and playing down the risk of chip leaks to China.",
+    "tier": 2,
+    "verification": "Confirmed",
+    "thread": "Nvidia leadership crisis",
+    "links": [
+     {
+      "label": "AP (via FOX 9)",
+      "url": "https://www.fox9.com/news/white-house-defends-trumps-nvidia-intervention-jensen-huang-faces-capitol-hill-hearings"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261130-03",
+    "domain": "Politics & government",
+    "text": "Senate Democrats vote Tuesday on the leadership challenge. Van Hollen claims 15+ votes, and Schumer has 16 public backers.",
+    "tier": 2,
+    "verification": "Confirmed",
+    "thread": "2026 US midterms",
+    "links": [
+     {
+      "label": "CBS News",
+      "url": "https://www.cbsnews.com/news/chris-van-hollen-chuck-schumer-senate-leadership-challenge/"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261130-04",
+    "domain": "Politics & government",
+    "text": "Congress returns facing the Dec 11 funding deadline. Iran war money is the main fight, and one outlet reports a request for about $350bn more for defence.",
+    "tier": 2,
+    "verification": "Single-source",
+    "thread": "",
+    "links": [
+     {
+      "label": "FOX 5 DC",
+      "url": "https://www.fox9.com/news/congress-returns-monday-shutdown-deadline-leadership-race-nvidia-hearings"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261130-06",
+    "domain": "Health, medicine & food safety",
+    "text": "CBS reports more than 6,000 measles cases this year and 14 deaths in state counts. A former CDC director calls for a funded national plan.",
+    "tier": 2,
+    "verification": "Reported",
+    "thread": "US measles resurgence",
+    "links": [
+     {
+      "label": "CBS News",
+      "url": "https://www.cbsnews.com/news/mandy-cohen-former-cdc-director-face-the-nation-transcript-11-29-2026/"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261130-10",
+    "domain": "Defense, security & crime",
+    "text": "UKMTO warns that more tanker attacks in Hormuz are highly likely. No new US blockade action was found for Sunday.",
+    "tier": 2,
+    "verification": "Single-source",
+    "thread": "US–Iran war and negotiations",
+    "links": [
+     {
+      "label": "Iran International",
+      "url": "https://www.iranintl.com/en/liveblog/202611214578"
+     }
+    ],
+    "paywalled": false
+   }
+  ],
+  "Poland": [
+   {
+    "id": "E-261130-13",
+    "domain": "Law, courts & regulation",
+    "text": "**Deadline day:** Nawrocki must decide on the two abortion bills today, and the judges' act appears to be on the same clock. Czarzasty will ask the Tribunal for an interpretation if the abortion bills are vetoed.",
+    "tier": 1,
+    "verification": "Reported",
+    "thread": "Poland abortion law",
+    "links": [
+     {
+      "label": "Interia",
+      "url": "https://wydarzenia.interia.pl/kraj/news-marsz-kobiet-przed-palacem-mija-kluczowy-termin-dla-prezyden,nId,23580586"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261130-11",
+    "domain": "Politics & government",
+    "text": "Kaczyński told a PiS rally at the Tribunal that the protest will run until a 'legal' Tribunal president takes office, and called for a movement to defend the 2027 election. Polsat counted at least several hundred people.",
+    "tier": 1,
+    "verification": "Confirmed",
+    "thread": "Poland Constitutional Tribunal crisis",
+    "links": [
+     {
+      "label": "Polsat News",
+      "url": "https://www.polsatnews.pl/wiadomosc/2026-11-29/kaczynski-przemowil-pod-tk-wspomnial-o-niemcach-i-rosjanach/"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261130-12",
+    "domain": "Law, courts & regulation",
+    "text": "The appeal court let the Tribunal protest camp stay until Jan 5, 2027.",
+    "tier": 2,
+    "verification": "Confirmed",
+    "thread": "Poland Constitutional Tribunal crisis",
+    "links": [
+     {
+      "label": "Polsat News (PAP)",
+      "url": "https://www.polsatnews.pl/wiadomosc/2026-11-29/wyrok-sadu-ws-protestu-pod-tk-jest-reakcja-korwin-piotrowskiej/"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261130-14",
+    "domain": "Law, courts & regulation",
+    "text": "The government planned to pay Tribunal staff today via BGK after the NBP freeze. NBP rejects the route.",
+    "tier": 2,
+    "verification": "Reported",
+    "thread": "Poland Constitutional Tribunal crisis",
+    "links": [
+     {
+      "label": "money.pl",
+      "url": "https://www.money.pl/finanse/jest-rachunek-dla-tk-przelewy-w-poniedzialek-7355579812645024a.html"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261130-15",
+    "domain": "Economy, business & markets",
+    "text": "Analysis: the Nov 30 publication rule means the PIT/CIT changes cannot apply in January, even if the veto were overridden.",
+    "tier": 2,
+    "verification": "Reported",
+    "thread": "Poland 2027 tax reform",
+    "links": [
+     {
+      "label": "money.pl",
+      "url": "https://www.money.pl/polityka/rzadzacy-odrzuca-weto-w-sejmie-problemem-nie-arytmetyka-a-kalendarz-7356202059249760a.html"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261130-16",
+    "domain": "Defense, security & crime",
+    "text": "Polish jets were scrambled as a precaution during Sunday's Russian strike on Ukraine. RCB alerts went to Lubelskie and Podkarpackie.",
+    "tier": 2,
+    "verification": "Confirmed",
+    "thread": "Russian missiles and drones over Poland",
+    "links": [
+     {
+      "label": "Polsat News",
+      "url": "https://www.polsatnews.pl/wiadomosc/2026-11-29/atak-rosji-na-ukraine-reaguje-polska-armia-uruchomiono-niezbedne-sily/"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261130-17",
+    "domain": "Society: education, labor, immigration",
+    "text": "Trial air-raid evacuations start today in one school per voivodeship.",
+    "tier": 2,
+    "verification": "Reported",
+    "thread": "",
+    "links": [
+     {
+      "label": "Newsmax Polska (citing wp.pl)",
+      "url": "https://newsmaxpolska.pl/kraj/aktualnosci/84327/ewakuacja-szkol-od-poniedzialku-cwiczenia-w-calej-polsce/news"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261130-18",
+    "domain": "Science & space",
+    "text": "POLSA is watching the re-entry of a 5-tonne Chinese rocket stage between this afternoon and Tuesday morning, and doesn't rule out a pass over Poland.",
+    "tier": 2,
+    "verification": "Confirmed",
+    "thread": "",
+    "links": [
+     {
+      "label": "Polsat News",
+      "url": "https://www.polsatnews.pl/wiadomosc/2026-11-29/chinska-rakieta-nad-polska-jej-szczatki-moga-spasc-na-ziemie/"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261130-19",
+    "domain": "Defense, security & crime",
+    "text": "Five people were detained over the 'Slava UPA' graffiti on Warsaw memorials, with a possible foreign-intelligence link (single source).",
+    "tier": 2,
+    "verification": "Single-source",
+    "thread": "",
+    "links": [
+     {
+      "label": "TVN24",
+      "url": "https://tvn24.pl/polska/piec-rzeczy-ktore-warto-dzis-wiedziec-najwazniejsze-informacje-29-listopada-2026-roku-st9363009"
+     }
+    ],
+    "paywalled": false
+   }
+  ],
+  "Kraków": [
+   {
+    "id": "E-261130-25",
+    "domain": "Environment, energy & disasters",
+    "text": "IMGW extended the severe-frost warning to Tue 09:00 for southern Małopolska. Kraków stays below zero all day, with about -12°C overnight. (Correction: the warning names the southern counties, not the city.)",
+    "tier": 1,
+    "verification": "Reported",
+    "thread": "",
+    "links": [
+     {
+      "label": "Radio ESKA Kraków",
+      "url": "https://krakow.eska.pl/ostrzezenia-imgw-dla-poludnia-polski-nadciaga-mroz-do-20-stopni-i-wiatr-aa-yTbX-3WbX-ECKH.html"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261130-26",
+    "domain": "Infrastructure, transport & housing",
+    "text": "Ul. Balicka goes to round-the-clock single-lane alternating traffic from today until about May 2027.",
+    "tier": 1,
+    "verification": "Single-source",
+    "thread": "",
+    "links": [
+     {
+      "label": "Kurier Krakowski (kk24.info)",
+      "url": "https://kk24.info/duze-utrudnienia-na-ul-balickiej-w-krakowie-od-30-listopada-zmiana-organizacji-ruchu-tak-bedzie-rowniez-noca/"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261130-27",
+    "domain": "Infrastructure, transport & housing",
+    "text": "Draft resolution druk 1639 would tighten the income limits for social rental and open a new all-year route to municipal leases.",
+    "tier": 2,
+    "verification": "Single-source",
+    "thread": "",
+    "links": [
+     {
+      "label": "KRKnews",
+      "url": "https://krknews.pl/kto-dostanie-mieszkanie-od-miasta-krakow-chce-obnizyc-progi-najmu-socjalnego-i-otworzyc-nabor-dla-osob-o-wyzszych-dochodach/"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261130-28",
+    "domain": "Defense, security & crime",
+    "text": "A drone restricted zone covers central Kraków until Dec 4, and flights need DroneTower approval.",
+    "tier": 2,
+    "verification": "Single-source",
+    "thread": "",
+    "links": [
+     {
+      "label": "CowKrakowie.pl",
+      "url": "https://cowkrakowie.pl/2026/11/specjalna-strefa-nad-krakowem-o-co-chodzi"
+     }
+    ],
+    "paywalled": false
+   }
+  ],
+  "India": [
+   {
+    "id": "E-261130-33",
+    "domain": "Politics & government",
+    "text": "**Delimitation:** the 132nd Amendment and Delimitation (Second) Bills are listed in the Lok Sabha today. They would create 850 seats, apply a uniform 50% rise, freeze shares until 2051 and start the women's quota after delimitation. A vote is expected by Dec 3.",
+    "tier": 1,
+    "verification": "Reported",
+    "thread": "Delimitation and women's reservation amendment",
+    "links": [
+     {
+      "label": "Business Today",
+      "url": "https://www.businesstoday.in/india/story/parliament-reconvenes-for-special-sitting-today-centre-seeks-numbers-for-delimitation-other-bills-570167-2026-11-30"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261130-34",
+    "domain": "Politics & government",
+    "text": "Government sources claim 371 votes and PTI's tally is about 353, so it's tight. Reports conflict on how the NCP(SP) and JMM will vote.",
+    "tier": 1,
+    "verification": "Claimed",
+    "thread": "Delimitation and women's reservation amendment",
+    "links": [
+     {
+      "label": "Business Today (PTI)",
+      "url": "https://www.businesstoday.in/india/story/parliament-reconvenes-for-special-sitting-today-centre-seeks-numbers-for-delimitation-other-bills-570167-2026-11-30"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261130-35",
+    "domain": "Politics & government",
+    "text": "Modi appealed for cross-party support. Raut alleged MPs were offered ₹150 crore, which the government denies (unverified).",
+    "tier": 2,
+    "verification": "Reported",
+    "thread": "Delimitation and women's reservation amendment",
+    "links": [
+     {
+      "label": "Business Standard (ANI)",
+      "url": "https://www.business-standard.com/india-news/pm-modi-appeals-to-mps-across-party-lines-to-support-women-s-quota-bill-126113000121_1.html"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261130-37",
+    "domain": "Economy, business & markets",
+    "text": "Q2 GDP is due this afternoon. Consensus is about 7.6%, after 7.8% in Q1.",
+    "tier": 1,
+    "verification": "Reported",
+    "thread": "",
+    "links": [
+     {
+      "label": "Business Today",
+      "url": "https://www.businesstoday.in/india/story/indias-q2-gdp-data-out-today-will-growth-remain-above-7-heres-what-to-expect-570190-2026-11-30"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261130-38",
+    "domain": "Economy, business & markets",
+    "text": "Most economists expect a 25 bp RBI hike on Dec 4, and SBI says 50 bp.",
+    "tier": 2,
+    "verification": "Reported",
+    "thread": "",
+    "links": [
+     {
+      "label": "Greater Kashmir (PTI)",
+      "url": "https://www.greaterkashmir.com/business/rbi-likely-to-raise-repo-rate-by-25-bps-in-december-12852134"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261130-39",
+    "domain": "Economy, business & markets",
+    "text": "The Tata Sons board meets on a listing roadmap and a third term for Chandrasekaran, subject to Bombay HC orders.",
+    "tier": 2,
+    "verification": "Reported",
+    "thread": "",
+    "links": [
+     {
+      "label": "Business Today",
+      "url": "https://www.businesstoday.in/latest/corporate/story/tata-sons-november-30-board-meet-ipo-roadmap-chandras-third-term-and-funding-top-agenda-570134-2026-11-29"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261130-41",
+    "domain": "Environment, energy & disasters",
+    "text": "Delhi's AQI eased to 286 this morning from a 311 daily average.",
+    "tier": 2,
+    "verification": "Confirmed",
+    "thread": "Delhi-NCR air pollution season",
+    "links": [
+     {
+      "label": "Business Standard",
+      "url": "https://www.business-standard.com/amp/india-news/delhi-aqi-at-286-as-weak-winds-keep-pollutants-trapped-over-the-capital-126113000090_1.html"
+     }
+    ],
+    "paywalled": false
+   }
+  ]
+ },
+ "city": [
+  {
+   "kind": "Weather",
+   "text": "Frost all day, with a high of about -3°C and down to about -12°C tonight. IMGW's severe-frost warning for southern Małopolska runs until Tue 09:00.",
+   "link": "https://krakow.eska.pl/ostrzezenia-imgw-dla-poludnia-polski-nadciaga-mroz-do-20-stopni-i-wiatr-aa-yTbX-3WbX-ECKH.html"
+  },
+  {
+   "kind": "Closure",
+   "text": "Ul. Balicka (Bronowice) has single-lane alternating traffic 24/7 from no. 134 to the rail viaduct, until about May 2027.",
+   "link": "https://kk24.info/duze-utrudnienia-na-ul-balickiej-w-krakowie-od-30-listopada-zmiana-organizacji-ruchu-tak-bedzie-rowniez-noca/"
+  },
+  {
+   "kind": "Event",
+   "text": "Mały Rynek Christmas fair opens today. A drone restricted zone (DRA-R2914) covers the centre until Dec 4.",
+   "link": "https://cowkrakowie.pl/2026/11/specjalna-strefa-nad-krakowem-o-co-chodzi"
+  },
+  {
+   "kind": "Air quality",
+   "text": "No reading for today was reachable. The last snapshot (Sun 09:00) was 'good' (AQI 46), but cold, still air can build up smog.",
+   "link": "https://aqicn.org/city/krakow/"
+  },
+  {
+   "kind": "Transit",
+   "text": "Nothing confirmed for MPK changes on Dec 1. The city lists more weekend and holiday trams from Dec 5 (headline only).",
+   "link": "https://www.krakow.pl/"
+  }
+ ],
+ "relations": {
+  "US–Poland": [
+   {
+    "id": "E-261130-44",
+    "domain": "Foreign relations",
+    "text": "Nawrocki–Trump call: according to the Polish readout, Trump reaffirmed Article 5. They discussed US forces, defence industry and the Miami G20. There's no White House readout, and nothing new on a permanent base.",
+    "tier": 1,
+    "verification": "Claimed",
+    "thread": "Permanent US base in Poland",
+    "links": [
+     {
+      "label": "TVN24",
+      "url": "https://tvn24.pl/polska/karol-nawrocki-rozmawial-z-donaldem-trumpem-st9363894"
+     }
+    ],
+    "paywalled": false
+   }
+  ],
+  "US–India": [
+   {
+    "id": "E-261130-45",
+    "domain": "Foreign relations",
+    "text": "Trump called himself 'a big Modi fan' ahead of a possible meeting at the Miami G20 (Dec 14–15), where the trade pact may come up.",
+    "tier": 2,
+    "verification": "Confirmed",
+    "thread": "Quad and India–US diplomacy",
+    "links": [
+     {
+      "label": "Business Standard (PTI)",
+      "url": "https://www.business-standard.com/india-news/modi-a-great-leader-has-done-fantastic-job-trump-says-he-is-a-big-fan-126113000043_1.html"
+     }
+    ],
+    "paywalled": false
+   }
+  ],
+  "Poland–India": [],
+  "US–Poland–India": []
+ },
+ "rules": [
+  {
+   "id": "R-261127-01",
+   "name": "Constitution (132nd Amendment) Bill and Delimitation (Second) Bill, 2026 (revised women's reservation package)",
+   "place": "India",
+   "body": "Union Government / Parliament",
+   "stage": "Proposed",
+   "changes": "Raises the Lok Sabha to 850 seats (815 from states, 35 from UTs) by raising every state's and UT's seats by 50%, freezes seat shares until 2051, lets state assemblies grow to 650 seats, and starts the one-third women's quota after the first delimitation.",
+   "affects": "All voters and states; shifts seats between states; brings women's reservation into the 2029 Lok Sabha election.",
+   "effectiveDate": "",
+   "commentDeadline": "",
+   "officialLink": "",
+   "newsLink": "https://www.businesstoday.in/india/story/parliament-reconvenes-for-special-sitting-today-centre-seeks-numbers-for-delimitation-other-bills-570167-2026-11-30"
+  },
+  {
+   "id": "R-261026-06",
+   "name": "Bill restoring abortion for severe foetal defects; Criminal Code amendment partially decriminalising abortion assistance",
+   "place": "Poland",
+   "body": "Sejm / Senate / President",
+   "stage": "Passed / final",
+   "changes": "On Nov 6 the Senate passed both bills without amendments (58–33–3 and 56–34–0). They now await President Nawrocki's signature or veto.",
+   "affects": "Pregnant women, doctors, nurses and midwives, and anyone helping a woman obtain an abortion.",
+   "effectiveDate": "",
+   "commentDeadline": "",
+   "officialLink": "",
+   "newsLink": "https://www.rynekzdrowia.pl/Polityka-zdrowotna/Przerwanie-ciazy-ze-wzgledu-na-wady-plodu-Teraz-wszystko-w-rekach-prezydenta,290971,14.html"
+  },
+  {
+   "id": "R-261106-03",
+   "name": "'Rule of law' act on the status of judges appointed on KRS recommendations from 2018 to 2026",
+   "place": "Poland",
+   "body": "Sejm / Senate / President",
+   "stage": "Passed / final",
+   "changes": "Voids KRS resolutions from March 2018 to May 2026 that recommended judicial appointments, except those concerning junior judges. The affected posts become vacant and are re-advertised, and the judges concerned return to their earlier posts or professions. The Sejm passed it on Oct 22 and the Senate without amendments on Nov 6 (63–32). It awaits the President.",
+   "affects": "Judges appointed since 2018 on the recommendation of the reformed KRS, courts and litigants.",
+   "effectiveDate": "",
+   "commentDeadline": "",
+   "officialLink": "",
+   "newsLink": "https://wydarzenia.interia.pl/kraj/news-senat-zdecydowal-ws-ustawy-praworzadnosciowej-chodzi-o-tzw-n,nId,23570104"
+  }
+ ],
+ "deepDive": {
+  "domain": "Law, courts & regulation",
+  "title": "Poland's legal standoff on deadline day",
+  "body": "Today is the last day for President Nawrocki to decide on the two abortion bills, according to Interia and Zero.pl. The 'rule of law' act on judges appointed by the post-2018 National Council of the Judiciary (KRS) passed the Senate on the same day, Nov 6, so it is most likely on the same 21-day clock, though no source gives the exact date. His options for each bill are to sign it, veto it, or send it to the Constitutional Tribunal. A veto can only be overridden by three-fifths of the Sejm, which the coalition does not have, as the PIT/CIT veto showed.\n\nThe Tribunal itself is at the centre of the standoff. The government does not recognise rulings by panels it considers improperly constituted. The president's camp and PiS treat the current leadership as lawful. The fight has now reached the Tribunal's money: NBP froze its account, Friday's payroll failed, and the government says it is paying staff today through an auxiliary BGK account. NBP calls that unlawful and has asked prosecutors to seek a court ruling on who may sign payments ([money.pl](https://www.money.pl/finanse/jest-rachunek-dla-tk-przelewy-w-poniedzialek-7355579812645024a.html)).\n\nThe ordinary courts have also stepped in. On Nov 28 the Warsaw Court of Appeal let PiS supporters keep their protest camp outside the Tribunal until Jan 5. Kaczyński used it on Sunday to promise a months-long protest and an 'election-defence' movement ([Polsat News](https://www.polsatnews.pl/wiadomosc/2026-11-29/kaczynski-przemowil-pod-tk-wspomnial-o-niemcach-i-rosjanach/)).\n\n**What to watch:** if the abortion bills are vetoed, Sejm Marshal Czarzasty says he will ask the Tribunal for an interpretation. That would put a contested court in the position of ruling on a contested law. The same calendar also explains why the 2027 tax changes are effectively dead for January: tax rules that make taxpayers worse off must be published by today to apply from Jan 1.",
+  "links": [
+   {
+    "label": "Interia",
+    "url": "https://wydarzenia.interia.pl/kraj/news-marsz-kobiet-przed-palacem-mija-kluczowy-termin-dla-prezyden,nId,23580586"
+   },
+   {
+    "label": "money.pl",
+    "url": "https://www.money.pl/polityka/rzadzacy-odrzuca-weto-w-sejmie-problemem-nie-arytmetyka-a-kalendarz-7356202059249760a.html"
+   }
+  ]
+ },
+ "readInFull": [
+  {
+   "readingId": "RL-261130-01",
+   "title": "New delimitation bill inflates Lok Sabha with no gains for citizens' democratic rights",
+   "reporter": "Nikhil Sanjay-Rekha Adsule",
+   "outlet": "Scroll",
+   "url": "https://scroll.in/article/1097408/new-delimitation-bill-inflates-lok-sabha-with-no-gains-for-citizens-democratic-rights",
+   "why": "Works through the numbers behind the 850-seat plan, including how much each MP represents by state and the Rajya Sabha's reduced weight in joint sittings. Opinion, critical of the bill.",
+   "place": "India",
+   "domain": "Politics & government",
+   "language": "English"
+  },
+  {
+   "readingId": "RL-261130-02",
+   "title": "Rządzący odrzucą weto w Sejmie? Problemem nie arytmetyka, a kalendarz",
+   "reporter": "",
+   "outlet": "money.pl",
+   "url": "https://www.money.pl/polityka/rzadzacy-odrzuca-weto-w-sejmie-problemem-nie-arytmetyka-a-kalendarz-7356202059249760a.html",
+   "why": "Explains why the Nov 30 publication rule means the 2027 tax changes cannot start in January, even if the veto were overridden.",
+   "place": "Poland",
+   "domain": "Economy, business & markets",
+   "language": "Polish"
+  }
+ ],
+ "comingUp": [
+  {
+   "date": "2026-11-30",
+   "text": "Nawrocki's deadline on the abortion bills (and probably the judges' act). Operation Horyzont mandate expires. SAFE-loan decision due.",
+   "place": "Poland"
+  },
+  {
+   "date": "2026-11-30",
+   "text": "India's Q2 GDP (about 16:00 IST). Tata Sons board meeting.",
+   "place": "India"
+  },
+  {
+   "date": "2026-11-30",
+   "text": "Chinese rocket stage re-entry window opens 14:17 (to Dec 1 11:09).",
+   "place": "Poland"
+  },
+  {
+   "date": "2026-12-01",
+   "text": "Senate Democratic leadership vote. Huang's closed-door House interviews.",
+   "place": "US"
+  },
+  {
+   "date": "2026-12-01",
+   "text": "City Hall Health Office starts work. Frost warning ends 09:00. Morskie Oko horse-cart deadline.",
+   "place": "Kraków"
+  },
+  {
+   "date": "2026-12-02",
+   "text": "City Council: 2027 budget first reading, 20/40-minute ticket vote, Eurocities exit.",
+   "place": "Kraków"
+  },
+  {
+   "date": "2026-12-02",
+   "text": "Poznań mayor meets Deputy Defence Minister Zalewski on a US base site.",
+   "place": "US–Poland"
+  },
+  {
+   "date": "2026-12-03",
+   "text": "Huang at the Senate Banking hearing. Chutkan ruling on the memorial arch. Nidal Hasan execution date.",
+   "place": "US"
+  },
+  {
+   "date": "2026-12-03",
+   "text": "Last Lok Sabha sitting day: vote on the delimitation amendment expected.",
+   "place": "India"
+  },
+  {
+   "date": "2026-12-04",
+   "text": "RBI rate decision. Ladakh hill-council polls.",
+   "place": "India"
+  },
+  {
+   "date": "2026-12-04",
+   "text": "Senate vote on the semiconductor-funding and Data Act bills.",
+   "place": "Poland"
+  }
+ ],
+ "gaps": [
+  {
+   "place": "US",
+   "domain": "Law, courts & regulation",
+   "status": "quiet"
+  },
+  {
+   "place": "US",
+   "domain": "Trade & tariffs",
+   "status": "quiet"
+  },
+  {
+   "place": "US",
+   "domain": "Foreign relations",
+   "status": "quiet"
+  },
+  {
+   "place": "US",
+   "domain": "Environment, energy & disasters",
+   "status": "quiet"
+  },
+  {
+   "place": "US",
+   "domain": "Infrastructure, transport & housing",
+   "status": "quiet"
+  },
+  {
+   "place": "Poland",
+   "domain": "Trade & tariffs",
+   "status": "no sources found"
+  },
+  {
+   "place": "Poland",
+   "domain": "Health, medicine & food safety",
+   "status": "no sources found"
+  },
+  {
+   "place": "Poland",
+   "domain": "Technology, AI & cyber",
+   "status": "no sources found"
+  },
+  {
+   "place": "Poland",
+   "domain": "Foreign relations",
+   "status": "quiet"
+  },
+  {
+   "place": "Poland",
+   "domain": "Environment, energy & disasters",
+   "status": "quiet"
+  },
+  {
+   "place": "Poland",
+   "domain": "Infrastructure, transport & housing",
+   "status": "quiet"
+  },
+  {
+   "place": "Kraków",
+   "domain": "Law, courts & regulation",
+   "status": "quiet"
+  },
+  {
+   "place": "Kraków",
+   "domain": "Economy, business & markets",
+   "status": "no sources found"
+  },
+  {
+   "place": "Kraków",
+   "domain": "Health, medicine & food safety",
+   "status": "no sources found"
+  },
+  {
+   "place": "Kraków",
+   "domain": "Science & space",
+   "status": "no sources found"
+  },
+  {
+   "place": "Kraków",
+   "domain": "Technology, AI & cyber",
+   "status": "no sources found"
+  },
+  {
+   "place": "Kraków",
+   "domain": "Society: education, labor, immigration",
+   "status": "quiet"
+  },
+  {
+   "place": "India",
+   "domain": "Law, courts & regulation",
+   "status": "quiet"
+  },
+  {
+   "place": "India",
+   "domain": "Trade & tariffs",
+   "status": "quiet"
+  },
+  {
+   "place": "India",
+   "domain": "Health, medicine & food safety",
+   "status": "quiet"
+  },
+  {
+   "place": "India",
+   "domain": "Science & space",
+   "status": "quiet"
+  },
+  {
+   "place": "India",
+   "domain": "Technology, AI & cyber",
+   "status": "no sources found"
+  },
+  {
+   "place": "India",
+   "domain": "Foreign relations",
+   "status": "quiet"
+  },
+  {
+   "place": "India",
+   "domain": "Society: education, labor, immigration",
+   "status": "quiet"
+  },
+  {
+   "place": "India",
+   "domain": "Infrastructure, transport & housing",
+   "status": "no sources found"
+  }
+ ],
+ "sources": [
+  {
+   "title": "AP (via FOX 9)",
+   "url": "https://www.fox9.com/news/white-house-defends-trumps-nvidia-intervention-jensen-huang-faces-capitol-hill-hearings",
+   "paywalled": false
+  },
+  {
+   "title": "AP (via FOX 9)",
+   "url": "https://www.cbsnews.com/news/kevin-hassett-national-economic-council-face-the-nation-transcript-11-29-2026/",
+   "paywalled": false
+  },
+  {
+   "title": "CBS News",
+   "url": "https://www.cbsnews.com/news/brian-fitzpatrick-ai-guardrails-face-the-nation-interview/",
+   "paywalled": false
+  },
+  {
+   "title": "CBS News",
+   "url": "https://www.fox9.com/news/congress-returns-monday-shutdown-deadline-leadership-race-nvidia-hearings",
+   "paywalled": false
+  },
+  {
+   "title": "CBS News",
+   "url": "https://www.cbsnews.com/news/chris-van-hollen-chuck-schumer-senate-leadership-challenge/",
+   "paywalled": false
+  },
+  {
+   "title": "FOX 5 DC",
+   "url": "https://www.wsmv.com/2026/11/29/week-ahead-washington-november-29/",
+   "paywalled": false
+  },
+  {
+   "title": "CBS News",
+   "url": "https://www.cbsnews.com/news/mandy-cohen-former-cdc-director-face-the-nation-transcript-11-29-2026/",
+   "paywalled": false
+  },
+  {
+   "title": "CBS News",
+   "url": "https://www.cbsnews.com/news/denis-mcdonough-feeding-america-face-the-nation-transcript-11-29-2026/",
+   "paywalled": false
+  },
+  {
+   "title": "Reuters (via WHTC)",
+   "url": "https://whtc.com/2026/11/29/trump-says-he-is-working-on-legislation-to-bring-film-tv-production-back-to-us/",
+   "paywalled": false
+  },
+  {
+   "title": "Reuters (via WHTC)",
+   "url": "https://trumpstruth.org/statuses/43783",
+   "paywalled": false
+  },
+  {
+   "title": "Next Spaceflight",
+   "url": "https://www.nextspaceflight.com/launches/details/7076/",
+   "paywalled": false
+  },
+  {
+   "title": "Iran International",
+   "url": "https://www.iranintl.com/en/liveblog/202611214578",
+   "paywalled": false
+  },
+  {
+   "title": "Polsat News",
+   "url": "https://www.polsatnews.pl/wiadomosc/2026-11-29/kaczynski-przemowil-pod-tk-wspomnial-o-niemcach-i-rosjanach/",
+   "paywalled": false
+  },
+  {
+   "title": "Polsat News",
+   "url": "https://www.rp.pl/polityka/art45559121-jaroslaw-kaczynski-przed-tk-zadnych-resetow-tylko-zwyciestwo-na-miare-1989-roku",
+   "paywalled": false
+  },
+  {
+   "title": "Polsat News (PAP)",
+   "url": "https://www.polsatnews.pl/wiadomosc/2026-11-29/wyrok-sadu-ws-protestu-pod-tk-jest-reakcja-korwin-piotrowskiej/",
+   "paywalled": false
+  },
+  {
+   "title": "Interia",
+   "url": "https://wydarzenia.interia.pl/kraj/news-marsz-kobiet-przed-palacem-mija-kluczowy-termin-dla-prezyden,nId,23580586",
+   "paywalled": false
+  },
+  {
+   "title": "Interia",
+   "url": "https://www.rp.pl/prawo-w-polsce/art45547111-ustawa-aborcyjna-czarzasty-jesli-prezydent-ja-zawetuje-poprosze-tk-o-wykladnie",
+   "paywalled": false
+  },
+  {
+   "title": "money.pl",
+   "url": "https://www.money.pl/finanse/jest-rachunek-dla-tk-przelewy-w-poniedzialek-7355579812645024a.html",
+   "paywalled": false
+  },
+  {
+   "title": "money.pl",
+   "url": "https://www.rmf24.pl/fakty/polska/news-nbp-chce-zlozenia-pozwu-chodzi-o-pieniadze-trybunalu-konstyt,nIdn,1028025",
+   "paywalled": false
+  },
+  {
+   "title": "money.pl",
+   "url": "https://www.money.pl/polityka/rzadzacy-odrzuca-weto-w-sejmie-problemem-nie-arytmetyka-a-kalendarz-7356202059249760a.html",
+   "paywalled": false
+  },
+  {
+   "title": "Polsat News",
+   "url": "https://www.polsatnews.pl/wiadomosc/2026-11-29/atak-rosji-na-ukraine-reaguje-polska-armia-uruchomiono-niezbedne-sily/",
+   "paywalled": false
+  },
+  {
+   "title": "Newsmax Polska (citing wp.pl)",
+   "url": "https://newsmaxpolska.pl/kraj/aktualnosci/84327/ewakuacja-szkol-od-poniedzialku-cwiczenia-w-calej-polsce/news",
+   "paywalled": false
+  },
+  {
+   "title": "Polsat News",
+   "url": "https://www.polsatnews.pl/wiadomosc/2026-11-29/chinska-rakieta-nad-polska-jej-szczatki-moga-spasc-na-ziemie/",
+   "paywalled": false
+  },
+  {
+   "title": "TVN24",
+   "url": "https://tvn24.pl/polska/piec-rzeczy-ktore-warto-dzis-wiedziec-najwazniejsze-informacje-29-listopada-2026-roku-st9363009",
+   "paywalled": false
+  },
+  {
+   "title": "Newsmax Polska (citing WP)",
+   "url": "https://newsmaxpolska.pl/kraj/aktualnosci/84296/sondaz-kto-bedzie-rzadzil-po-wyborach/news",
+   "paywalled": false
+  },
+  {
+   "title": "Newsmax Polska (citing KPRP)",
+   "url": "https://newsmaxpolska.pl/kraj/aktualnosci/84334/prezydent-nawrocki-przypomina-o-znaczeniu-dnia-podchorazego/news",
+   "paywalled": false
+  },
+  {
+   "title": "TVN24",
+   "url": "https://tvn24.pl/trojmiasto/gdansk-mezczyzna-zaatakowany-w-hotelu-trafil-do-szpitala-st9363721",
+   "paywalled": false
+  },
+  {
+   "title": "Newsmax Polska",
+   "url": "https://newsmaxpolska.pl/kraj/aktualnosci/84332/jak-minal-dzien-najwazniejsze-informacje-z-29-listopada-2026/news",
+   "paywalled": false
+  },
+  {
+   "title": "Radio ESKA Kraków",
+   "url": "https://krakow.eska.pl/ostrzezenia-imgw-dla-poludnia-polski-nadciaga-mroz-do-20-stopni-i-wiatr-aa-yTbX-3WbX-ECKH.html",
+   "paywalled": false
+  },
+  {
+   "title": "Radio ESKA Kraków",
+   "url": "https://pogoda.se.pl/calodobowy-mroz-lodowate-noce-prognoza-na-poniedzialek-mrozi-krew-w-zylach-aa-ujGw-A2dG-5eKZ.html",
+   "paywalled": false
+  },
+  {
+   "title": "Kurier Krakowski (kk24.info)",
+   "url": "https://kk24.info/duze-utrudnienia-na-ul-balickiej-w-krakowie-od-30-listopada-zmiana-organizacji-ruchu-tak-bedzie-rowniez-noca/",
+   "paywalled": false
+  },
+  {
+   "title": "KRKnews",
+   "url": "https://krknews.pl/kto-dostanie-mieszkanie-od-miasta-krakow-chce-obnizyc-progi-najmu-socjalnego-i-otworzyc-nabor-dla-osob-o-wyzszych-dochodach/",
+   "paywalled": false
+  },
+  {
+   "title": "CowKrakowie.pl",
+   "url": "https://cowkrakowie.pl/2026/11/specjalna-strefa-nad-krakowem-o-co-chodzi",
+   "paywalled": false
+  },
+  {
+   "title": "BIP Kraków",
+   "url": "https://www.bip.krakow.pl/?bip_id=1&mmi=100",
+   "paywalled": false
+  },
+  {
+   "title": "Polsat Sport",
+   "url": "https://www.polsatsport.pl/wiadomosc/2026-11-29/legia-wraca-na-podium-ekstraklasy-osme-zwyciestwo-w-tym-sezonie/",
+   "paywalled": false
+  },
+  {
+   "title": "Głos24",
+   "url": "https://glos24.pl/pozar-pod-tarnowem-na-miejscu-liczne-oddzialy-strazy",
+   "paywalled": false
+  },
+  {
+   "title": "KRKnews",
+   "url": "https://krknews.pl/miedzy-rozsadkiem-a-polityka-spor-o-metro-w-krakowie-niepolityczny-krakow/",
+   "paywalled": false
+  },
+  {
+   "title": "Business Today",
+   "url": "https://www.businesstoday.in/india/story/parliament-reconvenes-for-special-sitting-today-centre-seeks-numbers-for-delimitation-other-bills-570167-2026-11-30",
+   "paywalled": false
+  },
+  {
+   "title": "Business Today",
+   "url": "https://daijiworld.com/news/newsDisplay?newsID=1336688",
+   "paywalled": false
+  },
+  {
+   "title": "Business Today (PTI)",
+   "url": "https://www.airnews.in/articles/b2176f1d5b-modi-marshals-371-mps-ahead-of-lok-sabha-vote-on-850-seat-delimitation-bill",
+   "paywalled": false
+  },
+  {
+   "title": "Business Standard (ANI)",
+   "url": "https://www.business-standard.com/india-news/pm-modi-appeals-to-mps-across-party-lines-to-support-women-s-quota-bill-126113000121_1.html",
+   "paywalled": false
+  },
+  {
+   "title": "Business Standard (ANI)",
+   "url": "https://www.airnews.in/articles/775389f384-meghwal-tables-delimitation-bill-in-lok-sabha-to-expand-house-to-850-seats",
+   "paywalled": false
+  },
+  {
+   "title": "Scroll",
+   "url": "https://scroll.in/article/1097408/new-delimitation-bill-inflates-lok-sabha-with-no-gains-for-citizens-democratic-rights",
+   "paywalled": false
+  },
+  {
+   "title": "Business Today",
+   "url": "https://www.businesstoday.in/india/story/indias-q2-gdp-data-out-today-will-growth-remain-above-7-heres-what-to-expect-570190-2026-11-30",
+   "paywalled": false
+  },
+  {
+   "title": "Greater Kashmir (PTI)",
+   "url": "https://www.greaterkashmir.com/business/rbi-likely-to-raise-repo-rate-by-25-bps-in-december-12852134",
+   "paywalled": false
+  },
+  {
+   "title": "Greater Kashmir (PTI)",
+   "url": "https://www.business-standard.com/amp/economy/news/india-gdp-growth-data-manufacturing-pmi-rbi-mpc-forex-reserves-december-126113000232_1.html",
+   "paywalled": false
+  },
+  {
+   "title": "Business Today",
+   "url": "https://www.businesstoday.in/latest/corporate/story/tata-sons-november-30-board-meet-ipo-roadmap-chandras-third-term-and-funding-top-agenda-570134-2026-11-29",
+   "paywalled": false
+  },
+  {
+   "title": "Business Today",
+   "url": "https://www.businesstoday.in/markets/stocks/story/bt-opening-bell-sensex-rises-700-pts-nifty-crosses-25800-as-asian-markets-rally-570187-2026-11-30",
+   "paywalled": false
+  },
+  {
+   "title": "Business Standard",
+   "url": "https://www.business-standard.com/amp/india-news/delhi-aqi-at-286-as-weak-winds-keep-pollutants-trapped-over-the-capital-126113000090_1.html",
+   "paywalled": false
+  },
+  {
+   "title": "Amar Ujala",
+   "url": "https://www.amarujala.com/india-news/30-november-2026-major-event-2026-11-29",
+   "paywalled": false
+  },
+  {
+   "title": "TVN24",
+   "url": "https://tvn24.pl/polska/karol-nawrocki-rozmawial-z-donaldem-trumpem-st9363894",
+   "paywalled": false
+  },
+  {
+   "title": "TVN24",
+   "url": "https://wiadomosci.wp.pl/przydacz-trump-potwierdzil-zobowiazania-wynikajace-z-art-5-7356357073012832a",
+   "paywalled": false
+  },
+  {
+   "title": "Business Standard (PTI)",
+   "url": "https://www.business-standard.com/india-news/modi-a-great-leader-has-done-fantastic-job-trump-says-he-is-a-big-fan-126113000043_1.html",
+   "paywalled": false
+  }
+ ]
+}
