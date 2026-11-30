@@ -2312,6 +2312,107 @@
    "prevAnswer": "Soviet Armenia's parliament and Nagorno-Karabakh's Armenian council jointly proclaimed Karabakh's reunification with Armenia. Armenia's 1990 Declaration of Independence cited it in its preamble, and the 1995 constitution grounded itself in that declaration, which is why Azerbaijan treats the constitution as carrying a territorial claim.",
    "recallQ": "Why did the EU's 2022 oil embargo exempt pipeline crude, and which countries pushed for it?",
    "recallA": "Landlocked Hungary and Slovakia, along with Czechia, relied on Russian crude through the Druzhba pipeline and had no quick alternative supply. The exemption was the price of getting unanimity for the sixth package in June 2022."
+  },
+  {
+   "id": "2026-11-30",
+   "date": "2026-11-30",
+   "segment": "Russia–Ukraine & European security",
+   "title": "Why America keeps troops in Europe, and why the number keeps changing",
+   "thread": "",
+   "eventIds": [
+    "E-261130-27"
+   ],
+   "minutes": 4,
+   "hook": "The Pentagon's review of US forces in Europe has slipped past this week's [[p:NATO]] ministerial, and allies now expect a cut of about 5,000 troops rather than up to 25,000. The argument over how many Americans should stand guard in Europe is as old as the alliance itself.",
+   "body": "When the Second World War ended, the United States had millions of soldiers in Europe and wanted almost all of them home. Within two years demobilisation had shrunk them to an occupation force in Germany and Austria. What reversed that was fear of the Soviet Union. The [[e:Berlin Blockade]] {{note: The Soviet Union cut road and rail access to West Berlin from June 1948 to May 1949; the Western allies supplied the city by air.}} pushed Washington into the [[e:North Atlantic Treaty]] of April 1949, its first peacetime alliance in Europe since the 18th century.\n\nA treaty was still not an army. The turning point came in Asia: North Korea's invasion of the South in June 1950 convinced the Truman administration that Moscow might gamble in Europe too. Over a fierce Senate debate, Truman sent four more divisions, and [[p:Dwight D. Eisenhower]] became NATO's first supreme commander in 1951. The [[p:United States European Command]] {{note: EUCOM was set up as a unified command on 1 August 1952 to direct all US forces in Europe.}} followed, and by the late 1950s around 475,000 Americans were stationed on the continent.\n\nThe logic was partly military and partly political. A few hundred thousand troops could not stop the Red Army alone, but they made it certain that any attack on Western Europe would kill Americans and draw in the US, nuclear arsenal included. Strategists called this the **tripwire**. It also reassured West Germans and others that they would not be abandoned.\n\nThe cost bred a counter-argument that never went away. From 1966 Senate majority leader [[p:Mike Mansfield]] pressed resolutions to cut US forces in Europe sharply, arguing that rich allies should defend themselves. They failed, partly because the Nixon administration warned they would undercut talks with Moscow. Instead the Pentagon leaned on reinforcement: the [[e:Exercise Reforger|REFORGER]] {{note: Annual NATO exercises from 1969 to 1993 that flew US-based units to Germany to draw prepositioned equipment.}} drills rehearsed flying divisions across the Atlantic in a crisis. Even so, US strength stayed above 300,000 through the 1980s.\n\nThe [[e:Dissolution of the Soviet Union|Soviet collapse]] ended that era. By the mid-1990s the figure was near 100,000, and it kept sliding; in 2013 the last American tanks left Europe. A year later the [[e:Annexation of Crimea by the Russian Federation|annexation of Crimea]] brought them back, funded through the [[p:European Deterrence Initiative]], with armoured brigades rotating through Poland and the Baltic states rather than being based there permanently. In 2020 [[p:Donald Trump]] ordered about 12,000 troops out of Germany, a plan his successor froze. After the [[e:Russian invasion of Ukraine]] in 2022, numbers rose above 100,000 again.\n\nToday's review sits on that long seesaw. US strength has fallen back to roughly 78,000, and Washington wants Europeans to replace American capabilities. The smaller cut now expected suggests the old fear, that pulling back too fast would invite Russia to test the alliance, still carries weight.",
+   "timeline": [
+    {
+     "when": "1945",
+     "text": "Millions of US troops in Europe at the war's end; rapid demobilisation follows"
+    },
+    {
+     "when": "Apr 1949",
+     "text": "The [[e:North Atlantic Treaty]] is signed in Washington"
+    },
+    {
+     "when": "1950–1951",
+     "text": "After the [[e:Korean War]] begins, Truman sends four more divisions and Eisenhower takes NATO's command"
+    },
+    {
+     "when": "Late 1950s",
+     "text": "US forces in Europe peak at around 475,000"
+    },
+    {
+     "when": "1966–1971",
+     "text": "[[p:Mike Mansfield]]'s resolutions to cut troops in Europe fail in the Senate"
+    },
+    {
+     "when": "1990s",
+     "text": "After the Cold War, US strength falls to about 100,000"
+    },
+    {
+     "when": "2014–2022",
+     "text": "Crimea brings rotational brigades back; the 2022 invasion pushes numbers above 100,000"
+    },
+    {
+     "when": "Nov 2026",
+     "text": "The Pentagon's posture review is delayed; allies expect a cut of about 5,000 from roughly 78,000"
+    }
+   ],
+   "perspectives": [
+    {
+     "side": "Advocates of cuts in Washington",
+     "view": "From Mansfield to today's administration, they argue that wealthy European allies have long relied on American taxpayers for their defence, and that US forces are needed more in Asia. Smaller, rotational deployments, they say, push Europe to carry its share."
+    },
+    {
+     "side": "Eastern and Northern European allies",
+     "view": "Poland, the Baltic states and others see American soldiers on their soil as the guarantee that makes NATO's promises credible. In their telling, every drawdown since 1991 was read in Moscow as weakness, and the 2014 and 2022 invasions prove the tripwire still matters."
+    },
+    {
+     "side": "Moscow",
+     "view": "Russia presents US forces and bases near its borders as a threat built up after promises it says were made at the end of the Cold War, a claim Western governments dispute. It counts NATO's eastern posture among the 'root causes' of the war in Ukraine."
+    }
+   ],
+   "keyTerms": [
+    {
+     "term": "Force posture",
+     "meaning": "Where a military's forces are based, how many, and whether they are stationed permanently or rotated in for set periods."
+    },
+    {
+     "term": "Tripwire",
+     "meaning": "A deliberately limited forward force whose presence ensures an attack would involve the stronger ally, deterring the attack in the first place."
+    },
+    {
+     "term": "EUCOM",
+     "meaning": "US European Command, the headquarters in Stuttgart, Germany, that commands American forces in Europe; its commander is also NATO's supreme allied commander."
+    },
+    {
+     "term": "Rotational forces",
+     "meaning": "Units sent from the US for several months and then replaced, used since 2017 in Poland and the Baltics instead of permanent bases."
+    }
+   ],
+   "whyItMatters": "The size of the US garrison in Europe has always been a signal as much as a fighting force, read closely in both European capitals and Moscow. A cut of 5,000 would be modest by historical standards, but which units go matters more than the headline number. Watch whether the review trims forces on NATO's eastern flank or mainly in western Europe, and what capabilities European allies commit to replace.",
+   "readMore": [
+    {
+     "title": "History of USEUCOM",
+     "url": "https://www.eucom.mil/history-of-useucom",
+     "why": "EUCOM's own account of US forces in Europe from the occupation through the Cold War and after."
+    },
+    {
+     "title": "North Atlantic Treaty Organization (NATO), 1949",
+     "url": "https://history.state.gov/milestones/1945-1952/nato",
+     "why": "The State Department historian's short account of NATO's founding and the troop build-up after Korea."
+    },
+    {
+     "title": "Where Are U.S. Military Forces Deployed in Europe?",
+     "url": "https://www.cfr.org/article/where-are-us-forces-deployed-europe",
+     "why": "Council on Foreign Relations explainer on where US forces are today and how numbers changed since the Cold War."
+    }
+   ],
+   "prevQuestion": "Why did the EU's 2022 oil embargo exempt pipeline crude, and which countries pushed for it?",
+   "prevAnswer": "Landlocked Hungary and Slovakia, along with Czechia, relied on Russian crude through the Druzhba pipeline and had no quick alternative supply. The exemption was the price of getting unanimity for the sixth package in June 2022.",
+   "recallQ": "Why did a war in Korea in 1950 lead the United States to send large numbers of troops to Europe?",
+   "recallA": "North Korea's invasion convinced the Truman administration that the Soviet bloc was willing to use force and might try the same in divided Europe. Truman sent four more divisions, Eisenhower became NATO's first supreme commander, and the treaty became an alliance with a standing army."
   }
  ]
 }
