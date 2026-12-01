@@ -3167,6 +3167,128 @@
      "why": "A clear overview of 1865–77, from presidential to Radical Reconstruction and the 1877 Compromise."
     }
    ]
+  },
+  {
+   "id": "L22",
+   "num": 22,
+   "unit": "US history",
+   "title": "The New Deal and the modern federal state",
+   "dateTaught": "2026-12-01",
+   "minutes": 11,
+   "pulledForward": false,
+   "prevQuestion": "Name the three Reconstruction Amendments and say which one still decides how US House seats are shared out, and how.",
+   "prevAnswer": "The 13th (1865) abolished slavery, the 14th (1868) set out citizenship, due process and equal protection, and the 15th (1870) banned racial discrimination in voting. The 14th Amendment's Section 2 replaced the three-fifths rule, so House seats are reshared after every census by the whole number of persons in each state.",
+   "body": "Lesson 21 rebuilt the Constitution's rules on citizenship and equality. This lesson covers the next great rebuild, which changed not the text of the Constitution but the size of the government working under it. Almost every federal agency you meet in the news, from the agencies of Lesson 12 to the FDA of Lesson 13, works inside a machine that took shape in the 1930s.\n\n**The crisis.** After the [#Wall Street crash of 1929](https://en.wikipedia.org/wiki/Wall_Street_crash_of_1929), the [#Great Depression](https://en.wikipedia.org/wiki/Great_Depression) drove US unemployment to about a quarter of the workforce by 1933, and thousands of banks failed. President [@Herbert Hoover](https://en.wikipedia.org/wiki/Herbert_Hoover) believed relief was mainly a job for states, charities and business. Voters disagreed, and in 1932 they elected [@Franklin D. Roosevelt](https://en.wikipedia.org/wiki/Franklin_D._Roosevelt), who promised a \"new deal\".\n\n**What the New Deal built.** In his first hundred days Roosevelt got Congress to pass a burst of laws: deposit insurance through the FDIC, emergency jobs programmes, farm price supports and the Tennessee Valley Authority, a federal company that dammed rivers and sold electricity. A second wave in 1935 brought the [#Social Security Act](https://en.wikipedia.org/wiki/Social_Security_Act), which created old-age pensions and unemployment insurance, and the [#National Labor Relations Act of 1935](https://en.wikipedia.org/wiki/National_Labor_Relations_Act_of_1935), which protected the right to join a union. The Fed was also restructured into roughly its modern shape. Together these made Washington responsible, for the first time, for the health of the whole economy.\n\n> The [#New Deal](https://en.wikipedia.org/wiki/New_Deal) ran from 1933 to about 1938. Its name came from Roosevelt's speech accepting the Democratic nomination in Chicago in July 1932.\n\n**The constitutional fight.** The Constitution had not changed, so the question was whether Congress's power to regulate commerce \"among the several states\" stretched this far. At first the Supreme Court said no: in [#Schechter Poultry Corp. v. United States](https://en.wikipedia.org/wiki/Schechter_Poultry_Corp._v._United_States) (1935) it struck down a central recovery law. Roosevelt answered in 1937 with a plan to add up to six justices, the [#Judicial Procedures Reform Bill of 1937](https://en.wikipedia.org/wiki/Judicial_Procedures_Reform_Bill_of_1937). Congress refused, even with a Democratic majority. But the Court shifted anyway, upholding a minimum-wage law in [#West Coast Hotel Co. v. Parrish](https://en.wikipedia.org/wiki/West_Coast_Hotel_Co._v._Parrish) (1937). By [#Wickard v. Filburn](https://en.wikipedia.org/wiki/Wickard_v._Filburn) (1942) it accepted that even wheat a farmer grew for his own animals affected interstate commerce. Historians still argue whether the Court bent to political pressure or had already been moving.\n\n**Rules for the new agencies.** A bigger government needed rules about rules. The Federal Register Act (1935) made agencies publish their regulations, and the [#Administrative Procedure Act](https://en.wikipedia.org/wiki/Administrative_Procedure_Act_(United_States)) of 1946 created the proposed-rule-and-comment process from Lesson 12. That is the legal path every FDA rule still follows.\n\n> The first daily issue of the Federal Register appeared on 14 March 1936.\n\n**Poland and India in the same years.** Poland faced the same Depression with a stronger state but less democracy. Under the [#April Constitution of Poland](https://en.wikipedia.org/wiki/April_Constitution_of_Poland) (1935), which concentrated power in the president, the government built state industry in the [#Central Industrial Region](https://en.wikipedia.org/wiki/Central_Industrial_Region_(Poland)), planned by [@Eugeniusz Kwiatkowski](https://en.wikipedia.org/wiki/Eugeniusz_Kwiatkowski). Its social-insurance body, ZUS, still pays Polish pensions. India was still ruled by Britain. The [#Government of India Act 1935](https://en.wikipedia.org/wiki/Government_of_India_Act_1935) gave provinces elected governments, and the Reserve Bank of India opened the same year. Its state-led economy came after 1947 under [@Jawaharlal Nehru](https://en.wikipedia.org/wiki/Jawaharlal_Nehru). When courts blocked land reform, India did what the US never did: it changed the Constitution itself, in the [#First Amendment of the Constitution of India](https://en.wikipedia.org/wiki/First_Amendment_of_the_Constitution_of_India) (1951).\n\n> ZUS (Zakład Ubezpieczeń Społecznych) began work in 1934, merging several older insurance funds into one state institution.\n\n**Why it matters now.** The New Deal settled that Washington runs a large permanent government. It did not settle how Congress should pay for it each year, which is why funding deadlines and shutdown fights keep returning.",
+   "comparison": [
+    {
+     "aspect": "Answer to the 1930s Depression",
+     "US": "[#New Deal](https://en.wikipedia.org/wiki/New_Deal) (1933–38): federal jobs, relief and regulation",
+     "Poland": "State industry in the [#Central Industrial Region](https://en.wikipedia.org/wiki/Central_Industrial_Region_(Poland)) (from 1936)",
+     "India": "Under British rule; little central action until independence"
+    },
+    {
+     "aspect": "Social insurance body",
+     "US": "Social Security Administration (1935)",
+     "Poland": "ZUS (1934)",
+     "India": "ESIC (1948) and EPFO (1952)"
+    },
+    {
+     "aspect": "Central bank in its modern form",
+     "US": "Fed restructured by the Banking Act of 1935",
+     "Poland": "Bank Polski (1924); NBP since 1945",
+     "India": "Reserve Bank of India opened in 1935"
+    },
+    {
+     "aspect": "When courts blocked economic reform",
+     "US": "Court-packing plan failed; the Court shifted in [#West Coast Hotel Co. v. Parrish](https://en.wikipedia.org/wiki/West_Coast_Hotel_Co._v._Parrish) (1937)",
+     "Poland": "–",
+     "India": "Parliament amended the Constitution ([#First Amendment of the Constitution of India](https://en.wikipedia.org/wiki/First_Amendment_of_the_Constitution_of_India), 1951)"
+    },
+    {
+     "aspect": "Rules on how agencies make rules",
+     "US": "Federal Register Act (1935), [#Administrative Procedure Act](https://en.wikipedia.org/wiki/Administrative_Procedure_Act_(United_States)) (1946)",
+     "Poland": "Dziennik Ustaw (since 1918); today's Code of Administrative Procedure",
+     "India": "Gazette of India notifications"
+    }
+   ],
+   "keyTerms": [
+    {
+     "term": "New Deal",
+     "meaning": "[@Franklin D. Roosevelt](https://en.wikipedia.org/wiki/Franklin_D._Roosevelt)'s programmes of 1933–38 that made the federal government responsible for jobs, banking safety, pensions and labour rights."
+    },
+    {
+     "term": "Commerce Clause",
+     "meaning": "Article I's power for Congress to regulate trade among the states. After 1937 the Supreme Court read it broadly enough to support most federal economic law."
+    },
+    {
+     "term": "Court packing",
+     "meaning": "Adding justices to change a court's majority. Roosevelt's 1937 attempt failed in Congress, and the Court has had nine members since 1869."
+    },
+    {
+     "term": "Mandatory vs discretionary spending",
+     "meaning": "Mandatory spending (like Social Security) flows under standing law; discretionary spending needs a new appropriation each year, so it stops in a shutdown."
+    },
+    {
+     "term": "ZUS",
+     "meaning": "Zakład Ubezpieczeń Społecznych, Poland's Social Insurance Institution, founded in 1934. It collects contributions and pays pensions."
+    }
+   ],
+   "example": "**Social Security in practice.** Roosevelt signed the [#Social Security Act](https://en.wikipedia.org/wiki/Social_Security_Act) on 14 August 1935. Workers and employers began paying payroll taxes in 1937, and regular monthly benefits started in 1940. Ida May Fuller, a retired legal secretary from Vermont, received the first monthly cheque, for $22.54. The design was deliberate: because benefits were tied to contributions, Roosevelt argued that no later politician could easily take them away. That bet has largely held. Social Security is now the largest single item in the federal budget, but it is mandatory spending, paid without a yearly vote. That is why it keeps flowing during a shutdown, while agencies that depend on annual appropriations, the money fought over in each funding deadline, have to send staff home.",
+   "inTheNews": "Congress has ten days to fund the government before the Dec 11 deadline: that fight is over discretionary money for the agencies the New Deal era created, not over Social Security, which runs on its own. An acting FDA head and the House's permitting overhaul are both about how far those agencies' rule-making reaches.",
+   "newsEvents": [
+    "E-261201-04",
+    "E-261201-05",
+    "E-261201-10"
+   ],
+   "check": [
+    {
+     "q": "The New Deal massively expanded federal power without a constitutional amendment. How did that become legal?",
+     "options": [
+      "Congress passed an amendment in 1937",
+      "The Supreme Court came to read the Commerce Clause broadly enough to cover it",
+      "Roosevelt added six justices to the Court",
+      "The states voted to hand their powers to Washington"
+     ],
+     "answer": 1,
+     "explain": "The text never changed. After 1937 the Court accepted that Congress's power over interstate commerce reached most economic activity; the court-packing plan itself failed in Congress."
+    },
+    {
+     "q": "If the US government shuts down on Dec 12, why would Social Security payments keep going?",
+     "options": [
+      "The Social Security Administration is part of the Fed",
+      "Pensions are paid by the states",
+      "It is mandatory spending under standing law, not money voted each year",
+      "The President can fund it by executive order"
+     ],
+     "answer": 2,
+     "explain": "Shutdowns stop only discretionary spending that needs a new appropriation. Social Security was designed in 1935 as a contribution-funded programme paid under permanent law."
+    },
+    {
+     "q": "When courts stood in the way of economic reform, how did India's response differ from the US one?",
+     "options": [
+      "India amended its Constitution; the US Court changed its own reading",
+      "India abolished its Supreme Court; the US added justices",
+      "Both amended their constitutions",
+      "Neither government responded"
+     ],
+     "answer": 0,
+     "explain": "India's Parliament passed the First Amendment in 1951 to protect land reform. In the US, Congress rejected court packing, and the Court shifted its interpretation instead."
+    }
+   ],
+   "recallQ": "Why does a US shutdown stop some federal work but not Social Security payments, and how does that trace back to the New Deal?",
+   "recallA": "The New Deal made Social Security a contribution-funded programme paid under permanent law, so it is mandatory spending that does not need a yearly vote. Most agencies, many of them created or enlarged in the 1930s, run on discretionary appropriations, and when those lapse the agencies must stop non-essential work.",
+   "readMore": [
+    {
+     "title": "Social Security Act (1935)",
+     "url": "https://www.archives.gov/milestone-documents/social-security-act",
+     "why": "The National Archives page with the original law and its background."
+    },
+    {
+     "title": "New Deal",
+     "url": "https://www.britannica.com/event/New-Deal",
+     "why": "A clear encyclopedia overview of the programmes, the court fight and the legacy."
+    }
+   ]
   }
  ]
 }
