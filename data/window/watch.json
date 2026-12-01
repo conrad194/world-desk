@@ -3134,6 +3134,39 @@
    "checkDate": "2026-12-16",
    "happened": "",
    "eventId": "E-261130-27"
+  },
+  {
+   "id": "W-261201-01",
+   "dateAdded": "2026-12-01",
+   "place": "US",
+   "domain": "Law, courts & regulation",
+   "what": "Government appeal (Tenth Circuit or Supreme Court) of Judge Mattivi's stay of Nidal Hasan's execution",
+   "expected": "No Army/DOJ statement yet; appeal possible any time",
+   "checkDate": "2026-12-07",
+   "happened": "",
+   "eventId": "E-261201-01"
+  },
+  {
+   "id": "W-261201-02",
+   "dateAdded": "2026-12-01",
+   "place": "US",
+   "domain": "Politics & government",
+   "what": "House floor vote on the Epstein Files Transparency Act II after Massie's notice",
+   "expected": "FRNT: as early as Dec 1, vote within two days of notice",
+   "checkDate": "2026-12-03",
+   "happened": "",
+   "eventId": "E-261201-11"
+  },
+  {
+   "id": "W-261201-03",
+   "dateAdded": "2026-12-01",
+   "place": "US",
+   "domain": "Technology, AI & cyber",
+   "what": "Release of the transcript of Huang's Dec 1 House interview",
+   "expected": "AP: could be released as soon as Wednesday Dec 2",
+   "checkDate": "2026-12-03",
+   "happened": "",
+   "eventId": "E-261201-03"
   }
  ]
 }

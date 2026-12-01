@@ -3047,6 +3047,30 @@
    "lean": "Unclear; treat as secondary",
    "status": "Watch",
    "dateAdded": "2026-11-29"
+  },
+  {
+   "id": "rto-insider",
+   "name": "RTO Insider",
+   "type": "Outlet",
+   "place": "US",
+   "focus": "Electricity markets, transmission and permitting legislation",
+   "language": "English",
+   "url": "https://www.rtoinsider.com/",
+   "lean": "trade press, neutral",
+   "status": "Watch",
+   "dateAdded": "2026-12-01"
+  },
+  {
+   "id": "stat",
+   "name": "STAT",
+   "type": "Outlet",
+   "place": "US",
+   "focus": "FDA, HHS and health policy",
+   "language": "English",
+   "url": "https://www.statnews.com/",
+   "lean": "specialist, neutral",
+   "status": "Watch",
+   "dateAdded": "2026-12-01"
   }
  ]
 }
