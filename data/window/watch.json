@@ -3266,6 +3266,28 @@
    "checkDate": "2026-12-03",
    "happened": "",
    "eventId": "E-261201-46"
+  },
+  {
+   "id": "W-261201-13",
+   "dateAdded": "2026-12-01",
+   "place": "US–India",
+   "domain": "Trade & tariffs",
+   "what": "Outcome of the New Delhi round of India–US trade talks (Nov 30–Dec 2): any readout, joint statement or signing date",
+   "expected": "Government sources to Business Today/ANI: talks run until Dec 2",
+   "checkDate": "2026-12-03",
+   "happened": "",
+   "eventId": "E-261201-63"
+  },
+  {
+   "id": "W-261201-14",
+   "dateAdded": "2026-12-01",
+   "place": "US–Poland",
+   "domain": "Defense, security & crime",
+   "what": "Results of Sobkowiak-Czarnecka's Washington meetings (State Dept, Pentagon, NSC): permanent base, PAC-3 centre timeline and any new Foreign Military Financing tranche for Poland",
+   "expected": "Her trip started Nov 30; Washington meetings follow after Dec 1 (wiadomosci.com, TVN24)",
+   "checkDate": "2026-12-05",
+   "happened": "",
+   "eventId": "E-261201-64"
   }
  ]
 }

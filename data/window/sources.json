@@ -3119,6 +3119,18 @@
    "lean": "unclear; regional",
    "status": "Watch",
    "dateAdded": "2026-12-01"
+  },
+  {
+   "id": "portal-obronny-super-express",
+   "name": "Portal Obronny (Super Express)",
+   "type": "Outlet",
+   "place": "US–Poland",
+   "focus": "Polish defence procurement and industry",
+   "language": "Polish",
+   "url": "https://portalobronny.se.pl/",
+   "lean": "specialist, neutral",
+   "status": "Watch",
+   "dateAdded": "2026-12-01"
   }
  ]
 }
