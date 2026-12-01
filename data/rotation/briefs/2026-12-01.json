@@ -1,0 +1,1019 @@
+{
+ "date": "2026-12-01",
+ "segment": "Middle East",
+ "windowFrom": "2026-11-24",
+ "tier1Summary": "Israel's coalition endgame is under way. Unity talks between [[p:Gadi Eisenkot]] and [[p:Benjamin Netanyahu]] collapsed, Bennett signed on, and the change bloc now courts [[p:United Torah Judaism]] before Eisenkot's mandate runs out on 6 Dec. [[p:Donald Trump]] told Israel not to strike Iran until a government forms.\n\nIran's convoy never ran the blockade, but Tehran calls it an act of war as the rial hits record lows and truckers strike. Pakistani troops have left for Saudi Arabia while the [[p:Houthis]] float a ceasefire via Oman. Baghdad and the Kurds opened talks on borders and oil.\n\nElsewhere: [[p:Ulf Kristersson]] won Sweden's PM vote, [[p:Kim Jong Un]] met Xi in Beijing, Kabila-led rebels near Uvira, and India's Lok Sabha takes up a seat expansion.",
+ "segmentItems": [
+  {
+   "id": "E-261201-21",
+   "segment": "Middle East",
+   "country": "Israel",
+   "text": "Unity talks between [[p:Gadi Eisenkot]] and [[p:Benjamin Netanyahu]] collapsed over Likud's conditions on rotation; Eisenkot then spoke with Trump for the first time.",
+   "tier": 2,
+   "verification": "Confirmed",
+   "reporter": "",
+   "outlet": "Asharq Al-Awsat (AFP)",
+   "opinion": "",
+   "thread": "Israeli election 2026",
+   "links": [
+    {
+     "label": "Asharq Al-Awsat (AFP)",
+     "url": "https://english.aawsat.com/world/5347584-eisenkot-says-israel-unity-talks-netanyahu-break-down"
+    },
+    {
+     "label": "Cross-check",
+     "url": "https://www.ynet.co.il/news/article/h1af89t17g"
+    }
+   ],
+   "paywalled": false
+  },
+  {
+   "id": "E-261201-20",
+   "segment": "Middle East",
+   "country": "Israel",
+   "text": "[[p:Naftali Bennett]]'s list signed with Eisenkot, but the change bloc has about 48 seats and needs [[p:United Torah Judaism]] or outside support to reach 61.",
+   "tier": 2,
+   "verification": "Single-source",
+   "reporter": "",
+   "outlet": "Maariv",
+   "opinion": "",
+   "thread": "Israeli election 2026",
+   "links": [
+    {
+     "label": "Maariv",
+     "url": "https://www.maariv.co.il/breaking-news/article-1394156"
+    },
+    {
+     "label": "Cross-check",
+     "url": "https://www.mako.co.il/news-politics/2026_q4/Article-988e1c51e2b22a1026.htm"
+    }
+   ],
+   "paywalled": false
+  },
+  {
+   "id": "E-261201-22",
+   "segment": "Middle East",
+   "country": "Israel",
+   "text": "The [[p:Knesset]] passed first readings repealing two judicial overhaul laws, 60–43 and 53–35.",
+   "tier": 2,
+   "verification": "Confirmed",
+   "reporter": "Amir Ettinger",
+   "outlet": "Ynet News",
+   "opinion": "",
+   "thread": "Israeli election 2026",
+   "links": [
+    {
+     "label": "Ynet News",
+     "url": "https://www.ynetnews.com/article/s1ztthjk7g"
+    },
+    {
+     "label": "Cross-check",
+     "url": "https://www.timesofisrael.com/liveblog_entry/knesset-approves-in-1st-reading-repealing-politicization-of-judicial-selection-committee/"
+    }
+   ],
+   "paywalled": false
+  },
+  {
+   "id": "E-261201-10",
+   "segment": "Middle East",
+   "country": "Iran / Israel / United States",
+   "text": "[[p:Donald Trump]] told Axios Israel should not strike Iran until a new government forms.",
+   "tier": 2,
+   "verification": "Confirmed",
+   "reporter": "Jihan Abdalla",
+   "outlet": "The National",
+   "opinion": "",
+   "thread": "US–Iran war and Hormuz",
+   "links": [
+    {
+     "label": "The National",
+     "url": "https://thenationalnews.com/news/us/2026/11/30/trump-netanyahu-iran-strikes"
+    },
+    {
+     "label": "Cross-check",
+     "url": "https://english.aawsat.com/world/5347281-report-trump-says-israel-should-not-attack-iran-new-govt-forms"
+    }
+   ],
+   "paywalled": false
+  },
+  {
+   "id": "E-261201-09",
+   "segment": "Middle East",
+   "country": "Iran / United States",
+   "text": "[[p:Mohsen Rezaei]] called the blockade an act of war, threatened US-linked AI data centres if fighting resumes and has not answered [[p:JD Vance]]'s letter.",
+   "tier": 2,
+   "verification": "Confirmed",
+   "reporter": "Lekshmy Pavithran",
+   "outlet": "Gulf News",
+   "opinion": "",
+   "thread": "US–Iran war and Hormuz",
+   "links": [
+    {
+     "label": "Gulf News",
+     "url": "https://gulfnews.com/world/mena/irans-stark-warning-to-us-ai-data-centres-could-be-targeted-if-war-resumes-1.500765748"
+    },
+    {
+     "label": "Cross-check",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-november-30-2026-6b0e1545016be"
+    }
+   ],
+   "paywalled": false
+  },
+  {
+   "id": "E-261201-08",
+   "segment": "Middle East",
+   "country": "Iran / United States",
+   "text": "Iran's Kharg tanker convoy never sailed; trackers saw no run at the [[e:2026 United States naval blockade of Iran|blockade]] line.",
+   "tier": 2,
+   "verification": "Reported",
+   "reporter": "",
+   "outlet": "INSS",
+   "opinion": "",
+   "thread": "US–Iran war and Hormuz",
+   "links": [
+    {
+     "label": "INSS",
+     "url": "https://www.inss.org.il/publication/us-forces-november-22-28/"
+    },
+    {
+     "label": "Cross-check",
+     "url": "https://www.kpler.com/blog/ais-suggests-a-breach-of-the-us-blockade-satellite-evidence-says-otherwise"
+    }
+   ],
+   "paywalled": false
+  },
+  {
+   "id": "E-261201-11",
+   "segment": "Middle East",
+   "country": "Iran",
+   "text": "The rial hit a record low near 3 million to the dollar, and a truckers' strike spread to about 30 cities, its union says.",
+   "tier": 2,
+   "verification": "Reported",
+   "reporter": "David Vujanovic, Lizzie Porter",
+   "outlet": "The National",
+   "opinion": "",
+   "thread": "US–Iran war and Hormuz",
+   "links": [
+    {
+     "label": "The National",
+     "url": "https://www.thenationalnews.com/news/gulf/2026/11/30/plunging-rial-deepens-irans-economic-crisis-as-us-blockade-and-sanctions-bite/"
+    },
+    {
+     "label": "Cross-check",
+     "url": "https://www.hra-news.org/2026/hranews/a-58457/"
+    }
+   ],
+   "paywalled": false
+  },
+  {
+   "id": "E-261201-14",
+   "segment": "Middle East",
+   "country": "Saudi Arabia / Pakistan",
+   "text": "About 140 Pakistani troops left for Saudi Arabia a day after the [[e:Mecca defence pact|Makkah defence pact]] committee met; Islamabad says they will not enter Yemen.",
+   "tier": 2,
+   "verification": "Confirmed",
+   "reporter": "Abid Hussain",
+   "outlet": "Al Jazeera",
+   "opinion": "analysis",
+   "thread": "Saudi–Houthi war",
+   "links": [
+    {
+     "label": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news-analysis/2026/11/30/will-pakistans-troops-be-drawn-into-saudi-arabias-conflict-in-yemen"
+    },
+    {
+     "label": "Cross-check",
+     "url": "https://tribune.com.pk/story/2642946/pakistani-troops-depart-for-saudi-arabia-after-send-off-ceremony-to-strengthen-kingdoms-defence-ispr"
+    }
+   ],
+   "paywalled": false
+  },
+  {
+   "id": "E-261201-15",
+   "segment": "Middle East",
+   "country": "Yemen / Saudi Arabia / Oman",
+   "text": "The [[p:Houthis]] say they sent Riyadh a ceasefire proposal via Oman; Riyadh points to the UN roadmap.",
+   "tier": 2,
+   "verification": "Claimed",
+   "reporter": "",
+   "outlet": "Al Jazeera",
+   "opinion": "",
+   "thread": "Saudi–Houthi war",
+   "links": [
+    {
+     "label": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/11/30/houthis-say-peace-proposal-sent-to-oman-for-mediation-with-saudis"
+    },
+    {
+     "label": "Cross-check",
+     "url": "https://gulfnews.com/world/gulf/middle-east-conflict-us-strikes-iranian-vessel-in-hormuz-as-yemen-peace-push-and-netanyahu-crisis-unfold-1.500765596"
+    }
+   ],
+   "paywalled": false
+  },
+  {
+   "id": "E-261201-17",
+   "segment": "Middle East",
+   "country": "Yemen",
+   "text": "The UN counts 1.8 million facing emergency hunger in government-held Yemen and 370,000+ displaced.",
+   "tier": 2,
+   "verification": "Confirmed",
+   "reporter": "Yousef Mawry",
+   "outlet": "Al Jazeera",
+   "opinion": "",
+   "thread": "Saudi–Houthi war",
+   "links": [
+    {
+     "label": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/11/28/yemen-governmen-forces-hit-houthi-positions-as-un-warns-of-hunger-crisis"
+    },
+    {
+     "label": "Cross-check",
+     "url": "https://www.arabnews.com/middle-east/yemens-presidential-council-leader-vows-to-break-houthi-siege-of-taiz-3014521"
+    }
+   ],
+   "paywalled": false
+  },
+  {
+   "id": "E-261201-23",
+   "segment": "Middle East",
+   "country": "Gaza / UN",
+   "text": "Morocco, Kosovo and Albania pledged troops to Gaza's [[p:International Stabilization Force]]; Israel signed its status agreement, but no entry date is set.",
+   "tier": 2,
+   "verification": "Confirmed",
+   "reporter": "Adla Massoud",
+   "outlet": "The National",
+   "opinion": "",
+   "thread": "Gaza ceasefire and Board of Peace plan",
+   "links": [
+    {
+     "label": "The National",
+     "url": "https://www.thenationalnews.com/news/2026/11/30/gaza-isf-morocco-albania-kosovo/"
+    },
+    {
+     "label": "Cross-check",
+     "url": "https://www.aljazeera.com/news/2026/11/30/kosovo-albania-and-morocco-sign-onto-board-of-peace-gaza-force"
+    }
+   ],
+   "paywalled": false
+  },
+  {
+   "id": "E-261201-28",
+   "segment": "Middle East",
+   "country": "Lebanon / UN",
+   "text": "France is drafting a UN text to keep some [[p:United Nations Interim Force in Lebanon|UNIFIL]] tasks past 31 Dec; reports differ on US support.",
+   "tier": 2,
+   "verification": "Reported",
+   "reporter": "Nazir Rida",
+   "outlet": "Asharq Al-Awsat",
+   "opinion": "",
+   "thread": "Lebanon: Hezbollah disarmament and Israeli occupation",
+   "links": [
+    {
+     "label": "Asharq Al-Awsat",
+     "url": "https://english.aawsat.com/arab-world/5346467-french-plan-post-unifil-lebanon-calls-phased-withdrawal-int%E2%80%99l-forces"
+    },
+    {
+     "label": "Cross-check",
+     "url": "https://www.turkiyetoday.com/region/lebanons-salam-says-france-drafting-resolution-to-keep-unifil-tasks-past-dec-31-3233380"
+    }
+   ],
+   "paywalled": false
+  },
+  {
+   "id": "E-261201-32",
+   "segment": "Middle East",
+   "country": "Turkey",
+   "text": "Turkey's [[p:Constitutional Court of Turkey|Constitutional Court]] found no rights violation in [[p:Ekrem İmamoğlu]]'s 20-month detention.",
+   "tier": 2,
+   "verification": "Confirmed",
+   "reporter": "Sait Burak Utucu",
+   "outlet": "Euronews Türkçe",
+   "opinion": "",
+   "thread": "Turkey fund crisis and opposition crackdown",
+   "links": [
+    {
+     "label": "Euronews Türkçe",
+     "url": "https://tr.euronews.com/2026/11/26/aym-imamoglunun-tutukluluk-basvurusunda-hak-ihlali-bulmadi"
+    },
+    {
+     "label": "Cross-check",
+     "url": "https://bianet.org/haber/high-courts-uphold-imamoglus-diploma-annulment-find-no-rights-violation-in-detention-325808"
+    }
+   ],
+   "paywalled": false
+  },
+  {
+   "id": "E-261201-33",
+   "segment": "Middle East",
+   "country": "Turkey",
+   "text": "Police detained former [[p:Halk TV]] anchors Ece Üner and Deniz Bayramoğlu in a widening probe.",
+   "tier": 2,
+   "verification": "Confirmed",
+   "reporter": "",
+   "outlet": "Turkish Minute",
+   "opinion": "",
+   "thread": "Turkey fund crisis and opposition crackdown",
+   "links": [
+    {
+     "label": "Turkish Minute",
+     "url": "https://turkishminute.com/2026/11/27/two-turkish-news-anchors-among-9-detained-weeks-after-state-takeover-of-halk-tv/"
+    },
+    {
+     "label": "Cross-check",
+     "url": "https://www.newarab.com/news/turkey-detains-two-former-anchors-seized-halk-tv"
+    }
+   ],
+   "paywalled": false
+  },
+  {
+   "id": "E-261201-36",
+   "segment": "Middle East",
+   "country": "Iraq / Kurdistan Region",
+   "text": "The [[p:Kurdistan Democratic Party|KDP]] and [[p:Patriotic Union of Kurdistan|PUK]] sent a joint delegation to Baghdad's 1 Dec dialogue on federal control of Kurdish borders and oil, as a government panel urged smuggling prosecutions.",
+   "tier": 2,
+   "verification": "Confirmed",
+   "reporter": "Mohamed Majed",
+   "outlet": "Anadolu Agency",
+   "opinion": "",
+   "thread": "Baghdad–Erbil dispute over Kurdistan oil and borders",
+   "links": [
+    {
+     "label": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/politics/iraq-to-hold-national-dialogue-on-constitutional-dispute-with-kurdish-regional-government/4138066"
+    },
+    {
+     "label": "Cross-check",
+     "url": "https://en.964media.com/56547/"
+    }
+   ],
+   "paywalled": false
+  }
+ ],
+ "tier1Check": [
+  {
+   "id": "E-261201-01",
+   "segment": "EU politics + cross-cutting",
+   "country": "Sweden",
+   "text": "[[p:Ulf Kristersson]] won Sweden's third PM vote and will lead a four-party centre-right minority.",
+   "tier": 1,
+   "verification": "Confirmed",
+   "reporter": "",
+   "outlet": "Sveriges riksdag",
+   "opinion": "",
+   "thread": "Swedish government formation 2026",
+   "links": [
+    {
+     "label": "Sveriges riksdag",
+     "url": "https://www.riksdagen.se/sv/aktuellt/aktuelltnotiser/2026/nov/30/ulf-kristersson-m-godkandes-som-statsminister_cmsf4457cab-d100-459b-a560-e21975e5b7e2sv/"
+    },
+    {
+     "label": "Cross-check",
+     "url": "https://www.hungarianconservative.com/articles/current/kristersson-sweden-centre-right-moderates-minority-government/"
+    }
+   ],
+   "paywalled": false
+  },
+  {
+   "id": "E-261201-02",
+   "segment": "East & Southeast Asia",
+   "country": "North Korea / China",
+   "text": "[[p:Kim Jong Un]] began his first state visit to China and met [[p:Xi Jinping]].",
+   "tier": 1,
+   "verification": "Confirmed",
+   "reporter": "Yi Whan-woo",
+   "outlet": "The Korea Times",
+   "opinion": "",
+   "thread": "Korean peninsula tensions",
+   "links": [
+    {
+     "label": "The Korea Times",
+     "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261201/kim-xi-hold-talks-in-beijing-on-1st-state-visit"
+    },
+    {
+     "label": "Cross-check",
+     "url": "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit"
+    }
+   ],
+   "paywalled": false
+  },
+  {
+   "id": "E-261201-03",
+   "segment": "The Americas",
+   "country": "Ecuador",
+   "text": "Ecuador's local vote split: the Correa camp held Quito, ADN took Guayas, Guayaquil is too close to call.",
+   "tier": 1,
+   "verification": "Reported",
+   "reporter": "Rebecca Montecinos",
+   "outlet": "Latin Times",
+   "opinion": "",
+   "thread": "",
+   "links": [
+    {
+     "label": "Latin Times",
+     "url": "https://www.latintimes.com/ecuador-local-elections-guayaquil-race-undecided-601986"
+    },
+    {
+     "label": "Cross-check",
+     "url": "https://www.riotimesonline.com/ecuador-noboa-split-local-vote-guayaquil-quito"
+    }
+   ],
+   "paywalled": false
+  },
+  {
+   "id": "E-261201-04",
+   "segment": "South & Central Asia",
+   "country": "India",
+   "text": "India reintroduced a constitutional amendment to enlarge the [[p:Lok Sabha]] and reserve a third of seats for women.",
+   "tier": 1,
+   "verification": "Confirmed",
+   "reporter": "",
+   "outlet": "India TV News",
+   "opinion": "",
+   "thread": "",
+   "links": [
+    {
+     "label": "India TV News",
+     "url": "https://www.indiatvnews.com/news/india/constitution-amendment-bill-linked-to-delimitation-women-reservation-tabled-in-lok-sabha-amid-opposition-sloganeering-latest-updates-2026-11-30-1060727"
+    },
+    {
+     "label": "Cross-check",
+     "url": "https://theprint.in/india/bills-to-implement-women-quota-law-delimitation-introduced-in-ls/3112923/"
+    }
+   ],
+   "paywalled": false
+  },
+  {
+   "id": "E-261201-05",
+   "segment": "Africa",
+   "country": "DR Congo / Burundi",
+   "text": "[[p:Joseph Kabila]]'s FRN rebels took Luvungi, 60 km north of Uvira on the Burundi border.",
+   "tier": 1,
+   "verification": "Confirmed",
+   "reporter": "",
+   "outlet": "AP",
+   "opinion": "",
+   "thread": "Eastern DRC conflict",
+   "links": [
+    {
+     "label": "AP",
+     "url": "https://abcnews.com/International/wireStory/rebels-advance-key-city-eastern-congo-sending-residents-138543417"
+    },
+    {
+     "label": "Cross-check",
+     "url": "https://nilepost.co.ug/news/391972/rebels-capture-key-town-in-eastern-dr-congo-in-renewed-push"
+    }
+   ],
+   "paywalled": false
+  },
+  {
+   "id": "E-261201-06",
+   "segment": "Russia–Ukraine & European security",
+   "country": "Ukraine / Russia / Europe",
+   "text": "Kyiv says Europe and Russia will talk online before the next Abu Dhabi round.",
+   "tier": 1,
+   "verification": "Single-source",
+   "reporter": "",
+   "outlet": "Kyiv Post",
+   "opinion": "",
+   "thread": "Russia–Ukraine peace talks",
+   "links": [
+    {
+     "label": "Kyiv Post",
+     "url": "https://www.kyivpost.com/post/91664"
+    }
+   ],
+   "paywalled": false
+  },
+  {
+   "id": "E-261201-07",
+   "segment": "EU politics + cross-cutting",
+   "country": "UN",
+   "text": "The 10th UN Secretary-General straw poll stayed deadlocked; [[p:Rebeca Grynspan]] leads.",
+   "tier": 1,
+   "verification": "Reported",
+   "reporter": "Adla Massoud",
+   "outlet": "The National",
+   "opinion": "",
+   "thread": "UN Secretary-General selection 2026",
+   "links": [
+    {
+     "label": "The National",
+     "url": "https://www.thenationalnews.com/news/2026/11/30/un-secretary-general-race-grynspan-stays-ahead-in-10th-straw-poll-and-nusseibeh-gains-veto-power-backing/"
+    },
+    {
+     "label": "Cross-check",
+     "url": "https://tafs.uz/en/2026/12/01/grynspan-keeps-her-lead-in-the-tenth-un-secretary-general-straw-poll-nusseibeh-strengthens-her-position"
+    }
+   ],
+   "paywalled": false
+  }
+ ],
+ "readInFull": [
+  {
+   "readingId": "RL-261201-01",
+   "title": "פיצוץ במגעים לאחדות, איזנקוט לנתניהו: \"מחויב לגוש השינוי\" (Unity talks blow up)",
+   "reporter": "Moran Azoulay",
+   "outlet": "Ynet",
+   "url": "https://www.ynet.co.il/news/article/h1af89t17g",
+   "why": "Inside account of why the rotation talks between [[p:Gadi Eisenkot]] and [[p:Likud]] failed, and of the change bloc's timetable for a Knesset vote.",
+   "segment": "Middle East",
+   "language": "Hebrew"
+  },
+  {
+   "readingId": "RL-261201-02",
+   "title": "Will Pakistan's troops be drawn into Saudi Arabia's conflict in Yemen?",
+   "reporter": "Abid Hussain",
+   "outlet": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news-analysis/2026/11/30/will-pakistans-troops-be-drawn-into-saudi-arabias-conflict-in-yemen",
+   "why": "Islamabad-based reporting on the first deployment linked to the [[e:Mecca defence pact|Makkah defence pact]]: what is known, what isn't, and Pakistan's stated red lines on Yemen.",
+   "segment": "Middle East",
+   "language": "English"
+  }
+ ],
+ "watchThisWeek": [
+  {
+   "date": "2026-12-01",
+   "text": "Bangladesh: [[p:Sheikh Hasina]]'s stated plan to return from India in December, India's extradition decision and further Awami League lockdowns.",
+   "segment": "South & Central Asia",
+   "watchId": "W-261121-14"
+  },
+  {
+   "date": "2026-12-01",
+   "text": "Sweden: third Riksdag prime-minister vote, on [[p:Ulf Kristersson]], 30 Nov; a fourth failure would force a snap election.",
+   "segment": "EU politics + cross-cutting",
+   "watchId": "W-261126-04"
+  },
+  {
+   "date": "2026-12-01",
+   "text": "Somalia: electoral commission's 30 Nov deadline for party registration, under the government's timetable of a parliamentary vote on 15 Apr and a presidential vote on 15 May 2027.",
+   "segment": "Africa",
+   "watchId": "W-261127-03"
+  },
+  {
+   "date": "2026-12-01",
+   "text": "UN Secretary-General race: tenth Security Council straw poll, 30 Nov, with colour-coded ballots.",
+   "segment": "EU politics + cross-cutting",
+   "watchId": "W-261129-02"
+  },
+  {
+   "date": "2026-12-02",
+   "text": "Estonia's closure of all Russian border crossings takes effect; the government decides whether it is temporary or indefinite.",
+   "segment": "Russia–Ukraine & European security",
+   "watchId": "W-261116-02"
+  },
+  {
+   "date": "2026-12-02",
+   "text": "Japan: upper-house censure motion against Education Minister Seki Yoshihiro, and whether the opposition boycott stalls the food consumption-tax cut.",
+   "segment": "East & Southeast Asia",
+   "watchId": "W-261125-06"
+  },
+  {
+   "date": "2026-12-02",
+   "text": "Baghdad–Erbil meeting under the head of the Supreme Judicial Council on federal control of the Kurdistan Region's border crossings and oilfields",
+   "segment": "Middle East",
+   "watchId": "W-261128-01"
+  },
+  {
+   "date": "2026-12-02",
+   "text": "Pakistan–Afghanistan: visit by Qatar's Mohammed Al-Khulaifi to Kabul and Islamabad to revive mediation.",
+   "segment": "South & Central Asia",
+   "watchId": "W-261128-06"
+  },
+  {
+   "date": "2026-12-02",
+   "text": "Belgium: [[p:Bart De Wever]] meets the five majority party presidents on 30 Nov on a widened €13bn budget effort, with Vooruit's attendance conditional; he says the government ends if no budget is agreed by 1 Jan.",
+   "segment": "EU politics + cross-cutting",
+   "watchId": "W-261129-01"
+  },
+  {
+   "date": "2026-12-02",
+   "text": "NATO foreign ministers meet in Brussels: Polish request to study downing Russian missiles over Ukraine, air defence for the eastern flank.",
+   "segment": "Russia–Ukraine & European security",
+   "watchId": "W-261130-02"
+  },
+  {
+   "date": "2026-12-02",
+   "text": "Kim Jong Un's China visit, day two: any joint statement or agreements with Xi.",
+   "segment": "East & Southeast Asia",
+   "watchId": "W-261201-09"
+  },
+  {
+   "date": "2026-12-03",
+   "text": "Senegal: 2 Dec is the first day President [[p:Bassirou Diomaye Faye]] can legally dissolve the National Assembly, as [[p:Ousmane Sonko]] demands early elections.",
+   "segment": "Africa",
+   "watchId": "W-261127-01"
+  },
+  {
+   "date": "2026-12-03",
+   "text": "India: special sitting of Parliament (Lok Sabha from 30 Nov, Rajya Sabha from 2 Dec) on the constitutional amendment tying women's reservation to delimitation; it needs a two-thirds majority.",
+   "segment": "South & Central Asia",
+   "watchId": "W-261128-07"
+  },
+  {
+   "date": "2026-12-03",
+   "text": "Armenia–Russia: Eurasian Economic Union board review of Russia's restrictions on Armenian goods (1 Dec), followed by Pashinyan's Moscow visit and meeting with Putin (3 Dec).",
+   "segment": "South & Central Asia",
+   "watchId": "W-261128-10"
+  },
+  {
+   "date": "2026-12-03",
+   "text": "Large Russian missile-and-drone strike on Ukraine's energy grid.",
+   "segment": "Russia–Ukraine & European security",
+   "watchId": "W-261130-01"
+  },
+  {
+   "date": "2026-12-04",
+   "text": "Pentagon recommendation on US force posture in Europe (possible drawdown of 25,000–40,000).",
+   "segment": "Russia–Ukraine & European security",
+   "watchId": "W-261026-05"
+  },
+  {
+   "date": "2026-12-04",
+   "text": "Taiwan Central Election Commission formally announces elected candidates from the 28 Nov local elections",
+   "segment": "East & Southeast Asia",
+   "watchId": "W-261128-03"
+  },
+  {
+   "date": "2026-12-04",
+   "text": "Pakistan: next IHC hearing on Imran Khan's and Bushra Bibi's £190m appeals, and the ruling on live-streaming them.",
+   "segment": "South & Central Asia",
+   "watchId": "W-261128-05"
+  },
+  {
+   "date": "2026-12-04",
+   "text": "Latvia decides whether to follow Estonia and close its road crossings with Russia.",
+   "segment": "Russia–Ukraine & European security",
+   "watchId": "W-261130-03"
+  },
+  {
+   "date": "2026-12-04",
+   "text": "ECO summit in Tehran, with a planned Pakistan–Iran foreign ministers' meeting and possible Pakistani mediation with Washington.",
+   "segment": "Middle East",
+   "watchId": "W-261201-03"
+  },
+  {
+   "date": "2026-12-04",
+   "text": "Sweden: Kristersson presents his cabinet and the government takes office.",
+   "segment": "EU politics + cross-cutting",
+   "watchId": "W-261201-12"
+  },
+  {
+   "date": "2026-12-04",
+   "text": "DR Congo: FRN advance on Uvira after the fall of Luvungi.",
+   "segment": "Africa",
+   "watchId": "W-261201-14"
+  },
+  {
+   "date": "2026-12-05",
+   "text": "Serbia: new National Assembly convenes and the Student List names a PM; presidential election due by 27 Dec.",
+   "segment": "EU politics + cross-cutting",
+   "watchId": "W-261108-07"
+  },
+  {
+   "date": "2026-12-05",
+   "text": "Somalia: Supreme Court's 30-day deadline for an election plan, which the government rejects; opposition Future Council demands mediated talks.",
+   "segment": "Africa",
+   "watchId": "W-261120-02"
+  },
+  {
+   "date": "2026-12-05",
+   "text": "Azerbaijan: final parliamentary vote on the NGO-law amendments requiring re-registration within 30 days.",
+   "segment": "South & Central Asia",
+   "watchId": "W-261121-12"
+  },
+  {
+   "date": "2026-12-06",
+   "text": "Israel: [[p:Gadi Eisenkot]]'s 28-day mandate to form a government ends (extendable by 14 days).",
+   "segment": "Middle East",
+   "watchId": "W-261109-09"
+  },
+  {
+   "date": "2026-12-06",
+   "text": "[[p:Zaporizhzhia Nuclear Power Plant]]: whether a local ceasefire allows repair of its last external power line before diesel stocks (about ten days) run low.",
+   "segment": "EU politics + cross-cutting",
+   "watchId": "W-261129-08"
+  },
+  {
+   "date": "2026-12-06",
+   "text": "Ecuador: Guayaquil mayoral recount (Viteri vs Ycaza) and CNE proclamation of local results.",
+   "segment": "The Americas",
+   "watchId": "W-261201-10"
+  },
+  {
+   "date": "2026-12-07",
+   "text": "Whether French, German and British security advisers (or other European representatives) take up Moscow's invitation for consultations.",
+   "segment": "Russia–Ukraine & European security",
+   "watchId": "W-261123-03"
+  },
+  {
+   "date": "2026-12-07",
+   "text": "Israel: whether [[p:Gadi Eisenkot]] brings a minority 'national emergency government' to a Knesset vote if Likud talks fail. Update 1 Dec: Bennett signed; the change bloc (about 48 seats) is negotiating with [[p:United Torah Judaism]] and aims for a vote around 7 Dec.",
+   "segment": "Middle East",
+   "watchId": "W-261124-02"
+  },
+  {
+   "date": "2026-12-07",
+   "text": "Gambia presidential election, 5 Dec, with [[p:Adama Barrow]] seeking a third term.",
+   "segment": "Africa",
+   "watchId": "W-261129-09"
+  },
+  {
+   "date": "2026-12-07",
+   "text": "Moldova: Sandu's decree appointing [[p:Alexandr Stoianoglo]] to the cabinet and the first session of Gagauzia's People's Assembly.",
+   "segment": "Russia–Ukraine & European security",
+   "watchId": "W-261130-05"
+  },
+  {
+   "date": "2026-12-07",
+   "text": "Saudi or Omani response to the [[p:Houthis]]' ceasefire proposal sent through Muscat.",
+   "segment": "Middle East",
+   "watchId": "W-261201-02"
+  },
+  {
+   "date": "2026-12-07",
+   "text": "Maldives: committee report on the Ras Malé real-estate bill, then a floor vote.",
+   "segment": "South & Central Asia",
+   "watchId": "W-261201-16"
+  },
+  {
+   "date": "2026-12-08",
+   "text": "South Korea: National Assembly confirmation hearings for foreign minister nominee Lim Woong-soon, unification nominee [[p:Hong Ihk-pyo]] and NIS nominee [[p:Kang Kum-sil]].",
+   "segment": "East & Southeast Asia",
+   "watchId": "W-261125-05"
+  },
+  {
+   "date": "2026-12-08",
+   "text": "Whether Iran answers [[p:JD Vance]]'s letter on resuming talks, or attempts to break the US blockade.",
+   "segment": "Middle East",
+   "watchId": "W-261201-04"
+  },
+  {
+   "date": "2026-12-08",
+   "text": "France unveils its Security Council draft on post-UNIFIL arrangements in Lebanon.",
+   "segment": "Middle East",
+   "watchId": "W-261201-06"
+  },
+  {
+   "date": "2026-12-08",
+   "text": "Canada–US trade talks resume between LeBlanc and Greer.",
+   "segment": "The Americas",
+   "watchId": "W-261201-11"
+  }
+ ],
+ "gaps": [
+  {
+   "country": "Saudi Arabia (domestic)",
+   "status": "quiet"
+  },
+  {
+   "country": "United Arab Emirates",
+   "status": "quiet"
+  },
+  {
+   "country": "Qatar (domestic)",
+   "status": "quiet"
+  },
+  {
+   "country": "Oman (domestic)",
+   "status": "quiet"
+  },
+  {
+   "country": "Kuwait (domestic)",
+   "status": "quiet"
+  },
+  {
+   "country": "Jordan",
+   "status": "quiet"
+  },
+  {
+   "country": "Syria (SDF integration)",
+   "status": "quiet"
+  },
+  {
+   "country": "West Bank (Palestinian Authority politics)",
+   "status": "no sources found"
+  },
+  {
+   "country": "Israel (economy)",
+   "status": "no sources found"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Asharq Al-Awsat (AFP): Israel",
+   "url": "https://english.aawsat.com/world/5347584-eisenkot-says-israel-unity-talks-netanyahu-break-down",
+   "paywalled": false
+  },
+  {
+   "title": "Cross-check: Israel",
+   "url": "https://www.ynet.co.il/news/article/h1af89t17g",
+   "paywalled": false
+  },
+  {
+   "title": "Maariv: Israel",
+   "url": "https://www.maariv.co.il/breaking-news/article-1394156",
+   "paywalled": false
+  },
+  {
+   "title": "Cross-check: Israel",
+   "url": "https://www.mako.co.il/news-politics/2026_q4/Article-988e1c51e2b22a1026.htm",
+   "paywalled": false
+  },
+  {
+   "title": "Ynet News: Israel",
+   "url": "https://www.ynetnews.com/article/s1ztthjk7g",
+   "paywalled": false
+  },
+  {
+   "title": "Cross-check: Israel",
+   "url": "https://www.timesofisrael.com/liveblog_entry/knesset-approves-in-1st-reading-repealing-politicization-of-judicial-selection-committee/",
+   "paywalled": false
+  },
+  {
+   "title": "The National: Iran / Israel / United States",
+   "url": "https://thenationalnews.com/news/us/2026/11/30/trump-netanyahu-iran-strikes",
+   "paywalled": false
+  },
+  {
+   "title": "Cross-check: Iran / Israel / United States",
+   "url": "https://english.aawsat.com/world/5347281-report-trump-says-israel-should-not-attack-iran-new-govt-forms",
+   "paywalled": false
+  },
+  {
+   "title": "Gulf News: Iran / United States",
+   "url": "https://gulfnews.com/world/mena/irans-stark-warning-to-us-ai-data-centres-could-be-targeted-if-war-resumes-1.500765748",
+   "paywalled": false
+  },
+  {
+   "title": "Cross-check: Iran / United States",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-november-30-2026-6b0e1545016be",
+   "paywalled": false
+  },
+  {
+   "title": "INSS: Iran / United States",
+   "url": "https://www.inss.org.il/publication/us-forces-november-22-28/",
+   "paywalled": false
+  },
+  {
+   "title": "Cross-check: Iran / United States",
+   "url": "https://www.kpler.com/blog/ais-suggests-a-breach-of-the-us-blockade-satellite-evidence-says-otherwise",
+   "paywalled": false
+  },
+  {
+   "title": "The National: Iran",
+   "url": "https://www.thenationalnews.com/news/gulf/2026/11/30/plunging-rial-deepens-irans-economic-crisis-as-us-blockade-and-sanctions-bite/",
+   "paywalled": false
+  },
+  {
+   "title": "Cross-check: Iran",
+   "url": "https://www.hra-news.org/2026/hranews/a-58457/",
+   "paywalled": false
+  },
+  {
+   "title": "Al Jazeera: Saudi Arabia / Pakistan",
+   "url": "https://www.aljazeera.com/news-analysis/2026/11/30/will-pakistans-troops-be-drawn-into-saudi-arabias-conflict-in-yemen",
+   "paywalled": false
+  },
+  {
+   "title": "Cross-check: Saudi Arabia / Pakistan",
+   "url": "https://tribune.com.pk/story/2642946/pakistani-troops-depart-for-saudi-arabia-after-send-off-ceremony-to-strengthen-kingdoms-defence-ispr",
+   "paywalled": false
+  },
+  {
+   "title": "Al Jazeera: Yemen / Saudi Arabia / Oman",
+   "url": "https://www.aljazeera.com/news/2026/11/30/houthis-say-peace-proposal-sent-to-oman-for-mediation-with-saudis",
+   "paywalled": false
+  },
+  {
+   "title": "Cross-check: Yemen / Saudi Arabia / Oman",
+   "url": "https://gulfnews.com/world/gulf/middle-east-conflict-us-strikes-iranian-vessel-in-hormuz-as-yemen-peace-push-and-netanyahu-crisis-unfold-1.500765596",
+   "paywalled": false
+  },
+  {
+   "title": "Al Jazeera: Yemen",
+   "url": "https://www.aljazeera.com/news/2026/11/28/yemen-governmen-forces-hit-houthi-positions-as-un-warns-of-hunger-crisis",
+   "paywalled": false
+  },
+  {
+   "title": "Cross-check: Yemen",
+   "url": "https://www.arabnews.com/middle-east/yemens-presidential-council-leader-vows-to-break-houthi-siege-of-taiz-3014521",
+   "paywalled": false
+  },
+  {
+   "title": "The National: Gaza / UN",
+   "url": "https://www.thenationalnews.com/news/2026/11/30/gaza-isf-morocco-albania-kosovo/",
+   "paywalled": false
+  },
+  {
+   "title": "Cross-check: Gaza / UN",
+   "url": "https://www.aljazeera.com/news/2026/11/30/kosovo-albania-and-morocco-sign-onto-board-of-peace-gaza-force",
+   "paywalled": false
+  },
+  {
+   "title": "Asharq Al-Awsat: Lebanon / UN",
+   "url": "https://english.aawsat.com/arab-world/5346467-french-plan-post-unifil-lebanon-calls-phased-withdrawal-int%E2%80%99l-forces",
+   "paywalled": false
+  },
+  {
+   "title": "Cross-check: Lebanon / UN",
+   "url": "https://www.turkiyetoday.com/region/lebanons-salam-says-france-drafting-resolution-to-keep-unifil-tasks-past-dec-31-3233380",
+   "paywalled": false
+  },
+  {
+   "title": "Euronews Türkçe: Turkey",
+   "url": "https://tr.euronews.com/2026/11/26/aym-imamoglunun-tutukluluk-basvurusunda-hak-ihlali-bulmadi",
+   "paywalled": false
+  },
+  {
+   "title": "Cross-check: Turkey",
+   "url": "https://bianet.org/haber/high-courts-uphold-imamoglus-diploma-annulment-find-no-rights-violation-in-detention-325808",
+   "paywalled": false
+  },
+  {
+   "title": "Turkish Minute: Turkey",
+   "url": "https://turkishminute.com/2026/11/27/two-turkish-news-anchors-among-9-detained-weeks-after-state-takeover-of-halk-tv/",
+   "paywalled": false
+  },
+  {
+   "title": "Cross-check: Turkey",
+   "url": "https://www.newarab.com/news/turkey-detains-two-former-anchors-seized-halk-tv",
+   "paywalled": false
+  },
+  {
+   "title": "Anadolu Agency: Iraq / Kurdistan Region",
+   "url": "https://www.aa.com.tr/en/politics/iraq-to-hold-national-dialogue-on-constitutional-dispute-with-kurdish-regional-government/4138066",
+   "paywalled": false
+  },
+  {
+   "title": "Cross-check: Iraq / Kurdistan Region",
+   "url": "https://en.964media.com/56547/",
+   "paywalled": false
+  },
+  {
+   "title": "Sveriges riksdag: Sweden",
+   "url": "https://www.riksdagen.se/sv/aktuellt/aktuelltnotiser/2026/nov/30/ulf-kristersson-m-godkandes-som-statsminister_cmsf4457cab-d100-459b-a560-e21975e5b7e2sv/",
+   "paywalled": false
+  },
+  {
+   "title": "Cross-check: Sweden",
+   "url": "https://www.hungarianconservative.com/articles/current/kristersson-sweden-centre-right-moderates-minority-government/",
+   "paywalled": false
+  },
+  {
+   "title": "The Korea Times: North Korea / China",
+   "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261201/kim-xi-hold-talks-in-beijing-on-1st-state-visit",
+   "paywalled": false
+  },
+  {
+   "title": "Cross-check: North Korea / China",
+   "url": "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit",
+   "paywalled": false
+  },
+  {
+   "title": "Latin Times: Ecuador",
+   "url": "https://www.latintimes.com/ecuador-local-elections-guayaquil-race-undecided-601986",
+   "paywalled": false
+  },
+  {
+   "title": "Cross-check: Ecuador",
+   "url": "https://www.riotimesonline.com/ecuador-noboa-split-local-vote-guayaquil-quito",
+   "paywalled": false
+  },
+  {
+   "title": "India TV News: India",
+   "url": "https://www.indiatvnews.com/news/india/constitution-amendment-bill-linked-to-delimitation-women-reservation-tabled-in-lok-sabha-amid-opposition-sloganeering-latest-updates-2026-11-30-1060727",
+   "paywalled": false
+  },
+  {
+   "title": "Cross-check: India",
+   "url": "https://theprint.in/india/bills-to-implement-women-quota-law-delimitation-introduced-in-ls/3112923/",
+   "paywalled": false
+  },
+  {
+   "title": "AP: DR Congo / Burundi",
+   "url": "https://abcnews.com/International/wireStory/rebels-advance-key-city-eastern-congo-sending-residents-138543417",
+   "paywalled": false
+  },
+  {
+   "title": "Cross-check: DR Congo / Burundi",
+   "url": "https://nilepost.co.ug/news/391972/rebels-capture-key-town-in-eastern-dr-congo-in-renewed-push",
+   "paywalled": false
+  },
+  {
+   "title": "Kyiv Post: Ukraine / Russia / Europe",
+   "url": "https://www.kyivpost.com/post/91664",
+   "paywalled": false
+  },
+  {
+   "title": "The National: UN",
+   "url": "https://www.thenationalnews.com/news/2026/11/30/un-secretary-general-race-grynspan-stays-ahead-in-10th-straw-poll-and-nusseibeh-gains-veto-power-backing/",
+   "paywalled": false
+  },
+  {
+   "title": "Cross-check: UN",
+   "url": "https://tafs.uz/en/2026/12/01/grynspan-keeps-her-lead-in-the-tenth-un-secretary-general-straw-poll-nusseibeh-strengthens-her-position",
+   "paywalled": false
+  }
+ ]
+}
