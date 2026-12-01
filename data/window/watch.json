@@ -3244,6 +3244,28 @@
    "checkDate": "2026-12-03",
    "happened": "",
    "eventId": "E-261201-32"
+  },
+  {
+   "id": "W-261201-11",
+   "dateAdded": "2026-12-01",
+   "place": "India",
+   "domain": "Economy, business & markets",
+   "what": "Tata Sons EGM date on Chandrasekaran's third term and its IPO steps; whether the Tata Trusts go to court against the Nov 30 resolutions; the RBI direction deadline of Dec 11",
+   "expected": "Board resolutions of Nov 30 (UNI); RBI deadline per court filings (BW Businessworld)",
+   "checkDate": "2026-12-12",
+   "happened": "",
+   "eventId": "E-261201-54"
+  },
+  {
+   "id": "W-261201-12",
+   "dateAdded": "2026-12-01",
+   "place": "India",
+   "domain": "Politics & government",
+   "what": "Rajya Sabha vote on the 132nd Amendment package (if it clears the Lok Sabha), and ratification by half the states",
+   "expected": "Rajya Sabha sits Dec 2–3 (Pioneer live blog); Revoi estimates the NDA at about 151 against 162 needed",
+   "checkDate": "2026-12-03",
+   "happened": "",
+   "eventId": "E-261201-46"
   }
  ]
 }

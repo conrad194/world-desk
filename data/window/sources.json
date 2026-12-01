@@ -3095,6 +3095,30 @@
    "lean": "unclear",
    "status": "Watch",
    "dateAdded": "2026-12-01"
+  },
+  {
+   "id": "onmanorama",
+   "name": "Onmanorama",
+   "type": "Outlet",
+   "place": "India",
+   "focus": "National politics, Kerala",
+   "language": "English",
+   "url": "https://www.onmanorama.com/",
+   "lean": "centrist (Malayala Manorama group)",
+   "status": "Watch",
+   "dateAdded": "2026-12-01"
+  },
+  {
+   "id": "himbumail",
+   "name": "HimbuMail",
+   "type": "Outlet",
+   "place": "India",
+   "focus": "Himalayan border regions, Ladakh",
+   "language": "English",
+   "url": "https://himbumail.com/",
+   "lean": "unclear; regional",
+   "status": "Watch",
+   "dateAdded": "2026-12-01"
   }
  ]
 }
