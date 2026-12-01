@@ -3211,6 +3211,39 @@
    "checkDate": "2026-12-15",
    "happened": "",
    "eventId": "E-261201-17"
+  },
+  {
+   "id": "W-261201-08",
+   "dateAdded": "2026-12-01",
+   "place": "Kraków",
+   "domain": "Defense, security & crime",
+   "what": "Whether the CBA or prosecutors open proceedings on the KNHP / ARG Kraków-Wschód property deals",
+   "expected": "City notifications announced by Deputy Mayor Wałachowski on 30 Nov (Puls Krakowa)",
+   "checkDate": "2026-12-15",
+   "happened": "",
+   "eventId": "E-261201-30"
+  },
+  {
+   "id": "W-261201-09",
+   "dateAdded": "2026-12-01",
+   "place": "Kraków",
+   "domain": "Politics & government",
+   "what": "Choice of an auditor, timetable and funding for the independent audits the council asked for on 30 Nov",
+   "expected": "Wałachowski: search for an auditor and funds under way; no date",
+   "checkDate": "2027-01-15",
+   "happened": "",
+   "eventId": "E-261201-29"
+  },
+  {
+   "id": "W-261201-10",
+   "dateAdded": "2026-12-01",
+   "place": "Kraków",
+   "domain": "Environment, energy & disasters",
+   "what": "Outcome of the 2 Dec Climate Ministry talks with Morskie Oko carters, and whether Tatra county starts its own cart service to Włosienica",
+   "expected": "Meeting Wed 2 Dec in Warsaw (M jak Małopolska)",
+   "checkDate": "2026-12-03",
+   "happened": "",
+   "eventId": "E-261201-32"
   }
  ]
 }

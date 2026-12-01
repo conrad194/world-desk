@@ -3083,6 +3083,18 @@
    "lean": "official",
    "status": "Watch",
    "dateAdded": "2026-12-01"
+  },
+  {
+   "id": "tylkomalopolska",
+   "name": "tylkoMałopolska",
+   "type": "Outlet",
+   "place": "Kraków",
+   "focus": "regional news",
+   "language": "Polish",
+   "url": "https://tylkomalopolska.pl/",
+   "lean": "unclear",
+   "status": "Watch",
+   "dateAdded": "2026-12-01"
   }
  ]
 }
