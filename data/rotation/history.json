@@ -2413,6 +2413,107 @@
    "prevAnswer": "Landlocked Hungary and Slovakia, along with Czechia, relied on Russian crude through the Druzhba pipeline and had no quick alternative supply. The exemption was the price of getting unanimity for the sixth package in June 2022.",
    "recallQ": "Why did a war in Korea in 1950 lead the United States to send large numbers of troops to Europe?",
    "recallA": "North Korea's invasion convinced the Truman administration that the Soviet bloc was willing to use force and might try the same in divided Europe. Truman sent four more divisions, Eisenhower became NATO's first supreme commander, and the treaty became an alliance with a standing army."
+  },
+  {
+   "id": "2026-12-01",
+   "date": "2026-12-01",
+   "segment": "East & Southeast Asia",
+   "title": "Lips and teeth: how China and North Korea became allies who don't trust each other",
+   "thread": "Korean peninsula tensions",
+   "eventIds": [
+    "E-261201-02"
+   ],
+   "minutes": 4,
+   "hook": "[[p:Kim Jong Un]] arrived in Beijing by train on 1 December for talks with [[p:Xi Jinping]], on what is described as the first state visit to China by a North Korean leader since 1982. The visit closes a long, uneasy chapter in an alliance sealed in blood in 1950 and strained almost ever since.",
+   "body": "Chinese officials like to say that China and North Korea are as close as lips and teeth: if the lips are gone, the teeth feel the cold. The phrase is old, but the alliance it describes was forged in one war. When United Nations forces pushed north towards the Yalu River in the autumn of 1950, [[p:Mao Zedong]] sent hundreds of thousands of troops across the border as the [[p:People's Volunteer Army]] {{note: China's expeditionary force in the Korean War, which entered Korea in October 1950 under the command of Peng Dehuai.}}. Their intervention saved [[p:Kim Il Sung]]'s state from collapse, at a cost of a vast number of Chinese lives, Mao's own son among them.\n\nThe [[e:Korean Armistice Agreement]] of 1953 froze the war, and Chinese troops stayed until 1958. Three years later, in July 1961, the two sides signed the [[e:Treaty of Friendship, Cooperation and Mutual Assistance|Sino-North Korean Mutual Aid and Cooperation Friendship Treaty]] {{note: Signed in Beijing in July 1961 and renewed every 20 years since, most recently in 2021.}}, which commits each to defend the other if attacked. It remains the only mutual defence treaty China has with any country.\n\nGratitude never turned into obedience. Kim Il Sung had purged pro-Chinese and pro-Soviet factions from his party in the 1950s, and during the [[e:Sino-Soviet split]] he played Beijing and Moscow against each other to extract aid from both. His ideology of [[p:Juche|Juche]], or self-reliance, was partly a declaration of independence from his patrons. Relations hit bottom in the late 1960s, when Red Guards of the [[e:Cultural Revolution]] mocked Kim as a revisionist; they recovered in the 1970s, and Kim made a state visit to Beijing in 1982.\n\nThe deeper break came after the Cold War. In August 1992 China established diplomatic relations with South Korea, putting trade with Seoul ahead of Pyongyang's objections. North Korea, having also lost Soviet support, felt abandoned and pressed on with nuclear weapons. After its [[e:first nuclear test|2006 North Korean nuclear test]] in 2006, China voted for UN sanctions, and it backed far tougher ones in 2017. Kim Jong Un's 2013 execution of his uncle [[p:Jang Song-thaek]], Beijing's best-connected contact in Pyongyang, chilled ties further, and Kim did not meet [[p:Xi Jinping]] until 2018.\n\nHistorians argue about how much leverage China really has. Beijing supplies most of North Korea's trade and much of its fuel, yet it has rarely used that weight to the full, because it fears a collapse that could send refugees over the border or bring a US-allied Korea to its frontier more than it fears a nuclear neighbour.\n\nRussia's war in Ukraine gave Kim another option. In 2024 he signed a defence treaty with [[p:Vladimir Putin]], and North Korean troops and shells went to Russia. As in the 1960s, Pyongyang is playing two patrons against each other, and this week's state visit is Beijing's reminder that it means to stay the bigger one.",
+   "timeline": [
+    {
+     "when": "Oct 1950",
+     "text": "Chinese troops enter the [[e:Korean War]] as UN forces near the Yalu River, saving Kim Il Sung's state."
+    },
+    {
+     "when": "1953–1958",
+     "text": "The [[e:Korean Armistice Agreement]] ends the fighting; Chinese forces leave North Korea in 1958."
+    },
+    {
+     "when": "Jul 1961",
+     "text": "China and North Korea sign a mutual defence treaty, China's only such alliance, later renewed in 1981, 2001 and 2021."
+    },
+    {
+     "when": "Late 1960s",
+     "text": "Red Guards of the [[e:Cultural Revolution]] denounce Kim Il Sung; ties freeze before recovering in the 1970s."
+    },
+    {
+     "when": "Aug 1992",
+     "text": "China establishes diplomatic relations with South Korea, to Pyongyang's dismay."
+    },
+    {
+     "when": "2006–2017",
+     "text": "North Korea tests nuclear weapons; China backs successive UN sanctions, toughest in 2017."
+    },
+    {
+     "when": "2018–2024",
+     "text": "Kim meets Xi for the first time in 2018, then tilts to Moscow, signing the [[e:2024 defence treaty with Russia|North Korean–Russian Treaty on Comprehensive Strategic Partnership]]."
+    },
+    {
+     "when": "1 Dec 2026",
+     "text": "Kim begins a state visit to Beijing and holds talks with Xi, two weeks before Xi meets Trump at the G20."
+    }
+   ],
+   "perspectives": [
+    {
+     "side": "China",
+     "view": "Beijing calls the Korean War the War to Resist America and Aid Korea, a defensive fight that kept hostile forces off its border. It presents the alliance as friendship sealed in blood and its policy as working for peace, stability and denuclearisation on the peninsula."
+    },
+    {
+     "side": "North Korea",
+     "view": "Pyongyang calls the war the Fatherland Liberation War, won under Kim Il Sung's leadership, and tends to downplay China's role. It frames its weapons and its independence from every patron as self-reliance, the core of Juche."
+    },
+    {
+     "side": "South Korea, the US and Japan",
+     "view": "They see China as the north's indispensable lifeline, which has shielded Pyongyang from the full weight of sanctions and could do more to restrain its nuclear programme."
+    }
+   ],
+   "keyTerms": [
+    {
+     "term": "Lips and teeth",
+     "meaning": "Chinese idiom for two parties whose security depends on each other; Beijing has long used it for its ties with North Korea."
+    },
+    {
+     "term": "1961 Treaty of Friendship",
+     "meaning": "The [[e:mutual defence treaty|Sino-North Korean Mutual Aid and Cooperation Friendship Treaty]] obliging China and North Korea to aid each other if either is attacked; it renews automatically every 20 years."
+    },
+    {
+     "term": "Juche",
+     "meaning": "North Korea's official ideology of self-reliance, developed under Kim Il Sung partly to assert independence from China and the Soviet Union."
+    },
+    {
+     "term": "Buffer state",
+     "meaning": "A country between rival powers; many Chinese strategists value North Korea as a buffer keeping US-allied forces away from China's border."
+    }
+   ],
+   "whyItMatters": "China wants North Korea stable and on its side, not collapsing and not wholly in Russia's orbit, which is why a state visit now carries weight. Watch for a joint statement on day two, any talk of economic aid or the nuclear issue, and whether Xi brings a Korea message to his G20 meeting with [[p:Donald Trump]].",
+   "readMore": [
+    {
+     "title": "China–North Korea relations (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/China%E2%80%93North_Korea_relations",
+     "why": "Broad overview of the relationship from 1949 to the present, with links to the treaty and key visits."
+    },
+    {
+     "title": "The China–North Korea Relationship (Council on Foreign Relations)",
+     "url": "https://www.cfr.org/backgrounder/china-north-korea-relationship",
+     "why": "Concise backgrounder on trade, aid, sanctions and China's strategic calculations."
+    },
+    {
+     "title": "Chinese–North Korean Relations: Drawing the Right Historical Lessons (Wilson Center)",
+     "url": "https://wilsoncenter.org/article/chinese-north-korean-relations-drawing-the-right-historical-lessons",
+     "why": "Historians' view, drawing on Cold War archives, of how much influence Beijing has really had over Pyongyang."
+    }
+   ],
+   "recallQ": "Why does China value North Korea even though Pyongyang has often defied it?",
+   "recallA": "Many Chinese strategists see North Korea as a buffer that keeps US-allied forces away from China's border, and Beijing fears a collapse that could send refugees across the frontier. So it has tended to keep the regime afloat rather than use its full economic leverage, even after nuclear tests it opposed.",
+   "prevQuestion": "Why did a war in Korea in 1950 lead the United States to send large numbers of troops to Europe?",
+   "prevAnswer": "North Korea's invasion convinced the Truman administration that the Soviet bloc was willing to use force and might try the same in divided Europe. Truman sent four more divisions, Eisenhower became NATO's first supreme commander, and the treaty became an alliance with a standing army."
   }
  ]
 }
