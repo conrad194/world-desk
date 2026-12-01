@@ -1567,6 +1567,34 @@
    "trackRecord": "Defence correspondent. His report on the Palantir 'Saturn' contract included the contract figures and the minister on record.",
    "dateAdded": "2026-11-30",
    "status": "Watch"
+  },
+  {
+   "id": "amir-ettinger",
+   "name": "Amir Ettinger",
+   "segment": "Middle East",
+   "countries": "Israel",
+   "languages": "Hebrew",
+   "outlets": "Ynet / Yedioth Ahronoth",
+   "basedIn": "Jerusalem (Knesset)",
+   "slant": "Centrist mainstream",
+   "url": "https://www.ynetnews.com/article/s1ztthjk7g",
+   "trackRecord": "Knesset correspondent; detailed vote counts and procedure on the judicial repeal readings and minority-government scenarios.",
+   "dateAdded": "2026-12-01",
+   "status": "Watch"
+  },
+  {
+   "id": "mustafa-saadoun",
+   "name": "Mustafa Saadoun",
+   "segment": "Middle East",
+   "countries": "Iraq",
+   "languages": "Arabic, English",
+   "outlets": "Alhurra",
+   "basedIn": "Iraq",
+   "slant": "US-funded broadcaster",
+   "url": "https://alhurra.com/58482",
+   "trackRecord": "Iraqi reporter; broke detail of Macron's Baghdad–Erbil mediation, partly confirmed by the PM's office.",
+   "dateAdded": "2026-12-01",
+   "status": "Watch"
   }
  ]
 }

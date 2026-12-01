@@ -1276,7 +1276,7 @@
    "segment": "Middle East",
    "what": "Israel: whether [[p:Gadi Eisenkot]] brings a minority 'national emergency government' to a Knesset vote if Likud talks fail.",
    "expected": "Eisenkot said so on 20 Nov (AFP); Kan reports he may call the vote at short notice.",
-   "checkDate": "2026-12-01",
+   "checkDate": "2026-12-07",
    "happened": "",
    "eventId": "E-261124-13"
   },
@@ -1446,7 +1446,7 @@
    "segment": "Middle East",
    "what": "Baghdad–Erbil meeting under the head of the Supreme Judicial Council on federal control of the Kurdistan Region's border crossings and oilfields",
    "expected": "Scheduled for 1 Dec in Baghdad, per Al Jazeera (AFP/Reuters)",
-   "checkDate": "2026-12-01",
+   "checkDate": "2026-12-02",
    "happened": "",
    "eventId": ""
   },
@@ -1707,6 +1707,166 @@
    "what": "Moldova's 30-day energy-sector state of alert expires or is renewed.",
    "expected": "Government decision of 25 Nov sets 30 days.",
    "checkDate": "2026-12-23",
+   "happened": "",
+   "eventId": ""
+  },
+  {
+   "id": "W-261201-01",
+   "dateAdded": "2026-12-01",
+   "segment": "Middle East",
+   "what": "Israel: Knesset confidence vote on [[p:Gadi Eisenkot]]'s change-bloc government, after Bennett signed and talks with [[p:United Torah Judaism]] continue.",
+   "expected": "Ynet and N12 report the bloc aims for a vote around 7 Dec.",
+   "checkDate": "2026-12-07",
+   "happened": "",
+   "eventId": ""
+  },
+  {
+   "id": "W-261201-02",
+   "dateAdded": "2026-12-01",
+   "segment": "Middle East",
+   "what": "Saudi or Omani response to the [[p:Houthis]]' ceasefire proposal sent through Muscat.",
+   "expected": "Houthi leader Mahdi al-Mashat (Al Jazeera, 30 Nov).",
+   "checkDate": "2026-12-07",
+   "happened": "",
+   "eventId": ""
+  },
+  {
+   "id": "W-261201-03",
+   "dateAdded": "2026-12-01",
+   "segment": "Middle East",
+   "what": "ECO summit in Tehran, with a planned Pakistan–Iran foreign ministers' meeting and possible Pakistani mediation with Washington.",
+   "expected": "Iranian and Pakistani foreign ministries (Gulf News, 30 Nov).",
+   "checkDate": "2026-12-04",
+   "happened": "",
+   "eventId": ""
+  },
+  {
+   "id": "W-261201-04",
+   "dateAdded": "2026-12-01",
+   "segment": "Middle East",
+   "what": "Whether Iran answers [[p:JD Vance]]'s letter on resuming talks, or attempts to break the US blockade.",
+   "expected": "[[p:Mohsen Rezaei]] (CNN, 30 Nov); Iran's navy commander.",
+   "checkDate": "2026-12-08",
+   "happened": "",
+   "eventId": ""
+  },
+  {
+   "id": "W-261201-05",
+   "dateAdded": "2026-12-01",
+   "segment": "Middle East",
+   "what": "Russia–GCC foreign ministers' meeting in Moscow on Russia's Gulf security concept.",
+   "expected": "Russian Deputy FM Andrey Borisenko; Iran's foreign ministry.",
+   "checkDate": "2026-12-15",
+   "happened": "",
+   "eventId": ""
+  },
+  {
+   "id": "W-261201-06",
+   "dateAdded": "2026-12-01",
+   "segment": "Middle East",
+   "what": "France unveils its Security Council draft on post-UNIFIL arrangements in Lebanon.",
+   "expected": "Asharq Al-Awsat; PM [[p:Nawaf Salam]] via AP.",
+   "checkDate": "2026-12-08",
+   "happened": "",
+   "eventId": ""
+  },
+  {
+   "id": "W-261201-07",
+   "dateAdded": "2026-12-01",
+   "segment": "Middle East",
+   "what": "Second and third Knesset readings of the repeals of the judicial-selection and attorney-general laws.",
+   "expected": "Ynet.",
+   "checkDate": "2026-12-10",
+   "happened": "",
+   "eventId": ""
+  },
+  {
+   "id": "W-261201-08",
+   "dateAdded": "2026-12-01",
+   "segment": "Middle East",
+   "what": "Start date for the first [[p:International Stabilization Force]] contingent entering Gaza at Rafah.",
+   "expected": "[[p:Board of Peace]] envoy Mladenov gave no date (UNSC, 30 Nov).",
+   "checkDate": "2026-12-14",
+   "happened": "",
+   "eventId": ""
+  },
+  {
+   "id": "W-261201-09",
+   "dateAdded": "2026-12-01",
+   "segment": "East & Southeast Asia",
+   "what": "Kim Jong Un's China visit, day two: any joint statement or agreements with Xi.",
+   "expected": "Xinhua and KCNA; visit runs to 2 Dec.",
+   "checkDate": "2026-12-02",
+   "happened": "",
+   "eventId": ""
+  },
+  {
+   "id": "W-261201-10",
+   "dateAdded": "2026-12-01",
+   "segment": "The Americas",
+   "what": "Ecuador: Guayaquil mayoral recount (Viteri vs Ycaza) and CNE proclamation of local results.",
+   "expected": "Ecuador's CNE.",
+   "checkDate": "2026-12-06",
+   "happened": "",
+   "eventId": ""
+  },
+  {
+   "id": "W-261201-11",
+   "dateAdded": "2026-12-01",
+   "segment": "The Americas",
+   "what": "Canada–US trade talks resume between LeBlanc and Greer.",
+   "expected": "Dominic LeBlanc, 'beginning of next week'.",
+   "checkDate": "2026-12-08",
+   "happened": "",
+   "eventId": ""
+  },
+  {
+   "id": "W-261201-12",
+   "dateAdded": "2026-12-01",
+   "segment": "EU politics + cross-cutting",
+   "what": "Sweden: Kristersson presents his cabinet and the government takes office.",
+   "expected": "Riksdag procedure.",
+   "checkDate": "2026-12-04",
+   "happened": "",
+   "eventId": ""
+  },
+  {
+   "id": "W-261201-13",
+   "dateAdded": "2026-12-01",
+   "segment": "EU politics + cross-cutting",
+   "what": "Spain: PP–Vox talks on Feijóo's investiture and whether Vox enters government.",
+   "expected": "PP wants a quick investiture; Cortes convene 23 Dec.",
+   "checkDate": "2026-12-10",
+   "happened": "",
+   "eventId": ""
+  },
+  {
+   "id": "W-261201-14",
+   "dateAdded": "2026-12-01",
+   "segment": "Africa",
+   "what": "DR Congo: FRN advance on Uvira after the fall of Luvungi.",
+   "expected": "AP and Reuters reporting.",
+   "checkDate": "2026-12-04",
+   "happened": "",
+   "eventId": ""
+  },
+  {
+   "id": "W-261201-15",
+   "dateAdded": "2026-12-01",
+   "segment": "South & Central Asia",
+   "what": "Sri Lanka: public-sector unions' threatened major strike over the 2027 budget.",
+   "expected": "CTU and other unions, before 15 Dec.",
+   "checkDate": "2026-12-14",
+   "happened": "",
+   "eventId": ""
+  },
+  {
+   "id": "W-261201-16",
+   "dateAdded": "2026-12-01",
+   "segment": "South & Central Asia",
+   "what": "Maldives: committee report on the Ras Malé real-estate bill, then a floor vote.",
+   "expected": "National Development and Heritage Committee deadline, 7 Dec.",
+   "checkDate": "2026-12-07",
    "happened": "",
    "eventId": ""
   }
