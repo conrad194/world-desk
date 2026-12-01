@@ -1151,6 +1151,54 @@
    "newsLink": "https://www.airnews.in/articles/5511e45062-home-ministry-shifts-citizenship-certificates-to-digital-format-under-amended-2009-rules?feed=india",
    "eventId": "E-261128-44",
    "lastChecked": "2026-11-28"
+  },
+  {
+   "id": "R-261201-01",
+   "dateLogged": "2026-12-01",
+   "place": "Poland",
+   "body": "Sejm / President",
+   "name": "Special act to help victims of dishonest contractors in the 'Czyste Powietrze' programme",
+   "changes": "Allows debts of defrauded homeowners to be suspended or written off, and lets environmental funds pursue the fraudsters.",
+   "affects": "Households cheated by contractors while replacing heating or insulating homes under Czyste Powietrze.",
+   "stage": "Signed / published",
+   "commentDeadline": "",
+   "effectiveDate": "",
+   "officialLink": "",
+   "newsLink": "https://www.bankier.pl/wiadomosc/Poszkodowani-w-Czystym-powietrzu-dostana-pomoc-Nawrocki-podpisal-ustawe-9237596.html",
+   "eventId": "E-261201-19",
+   "lastChecked": "2026-12-01"
+  },
+  {
+   "id": "R-261201-02",
+   "dateLogged": "2026-12-01",
+   "place": "Poland",
+   "body": "Sejm / President",
+   "name": "Amendment extending the hospital network (585 hospitals) to June 2029",
+   "changes": "Keeps the current network of 585 hospitals with NFZ funding until June 2029.",
+   "affects": "Hospitals and patients; funding stays stable.",
+   "stage": "Signed / published",
+   "commentDeadline": "",
+   "effectiveDate": "",
+   "officialLink": "",
+   "newsLink": "https://www.rmf24.pl/fakty/polska/news-16-ustaw-z-podpisem-prezydenta-nawrockiego,nIdn,1028317",
+   "eventId": "E-261201-19",
+   "lastChecked": "2026-12-01"
+  },
+  {
+   "id": "R-261201-03",
+   "dateLogged": "2026-12-01",
+   "place": "Poland",
+   "body": "Sejm / President",
+   "name": "Amendment widening electronic monitoring for sentences under 3 years",
+   "changes": "More convicts with sentences under three years can serve them under electronic supervision.",
+   "affects": "Convicts, the prison service and courts.",
+   "stage": "Signed / published",
+   "commentDeadline": "",
+   "effectiveDate": "",
+   "officialLink": "",
+   "newsLink": "https://www.rmf24.pl/fakty/polska/news-16-ustaw-z-podpisem-prezydenta-nawrockiego,nIdn,1028317",
+   "eventId": "E-261201-19",
+   "lastChecked": "2026-12-01"
   }
  ]
 }

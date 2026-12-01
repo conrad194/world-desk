@@ -3071,6 +3071,18 @@
    "lean": "specialist, neutral",
    "status": "Watch",
    "dateAdded": "2026-12-01"
+  },
+  {
+   "id": "polsa-polska-agencja-kosmiczna",
+   "name": "POLSA – Polska Agencja Kosmiczna",
+   "type": "Official source",
+   "place": "Poland",
+   "focus": "space debris re-entry communiqués",
+   "language": "Polish",
+   "url": "https://polsa.gov.pl/",
+   "lean": "official",
+   "status": "Watch",
+   "dateAdded": "2026-12-01"
   }
  ]
 }

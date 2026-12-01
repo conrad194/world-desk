@@ -3167,6 +3167,50 @@
    "checkDate": "2026-12-03",
    "happened": "",
    "eventId": "E-261201-03"
+  },
+  {
+   "id": "W-261201-04",
+   "dateAdded": "2026-12-01",
+   "place": "Poland",
+   "domain": "Law, courts & regulation",
+   "what": "Czarzasty's/Kotula's motion to the Constitutional Tribunal on Art. 152 (helping with abortion) is filed, and how the Tribunal responds",
+   "expected": "Czarzasty (details Dec 1, 12:00); Kotula (filed on Tuesday Dec 1)",
+   "checkDate": "2026-12-03",
+   "happened": "",
+   "eventId": "E-261201-18"
+  },
+  {
+   "id": "W-261201-05",
+   "dateAdded": "2026-12-01",
+   "place": "Poland",
+   "domain": "Health, medicine & food safety",
+   "what": "Tusk meets Kotula and the health and justice ministers; new hospital guidelines on legal abortion",
+   "expected": "Kotula, Rzeczpospolita sources (no date)",
+   "checkDate": "2026-12-11",
+   "happened": "",
+   "eventId": "E-261201-18"
+  },
+  {
+   "id": "W-261201-06",
+   "dateAdded": "2026-12-01",
+   "place": "Poland",
+   "domain": "Defense, security & crime",
+   "what": "Large Russian 'saturation' strike on western Ukraine and Poland's air-defence response",
+   "expected": "DORSZ spokesman Lt. Col. Goryszewski (Nov 30): within the next few days",
+   "checkDate": "2026-12-07",
+   "happened": "",
+   "eventId": "E-261201-22"
+  },
+  {
+   "id": "W-261201-07",
+   "dateAdded": "2026-12-01",
+   "place": "Poland",
+   "domain": "Law, courts & regulation",
+   "what": "Whether the Sejm attempts to override the veto of the judges' 'rule of law' act, or the government pursues another route",
+   "expected": "Implied by the veto; 3/5 majority needed (WP/PAP)",
+   "checkDate": "2026-12-15",
+   "happened": "",
+   "eventId": "E-261201-17"
   }
  ]
 }
