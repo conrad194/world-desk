@@ -1,0 +1,1044 @@
+{
+ "date": "2026-12-01",
+ "top5": [
+  {
+   "text": "Nawrocki vetoed both abortion bills and the judges' act. The coalition turns to the Tribunal.",
+   "place": "Poland",
+   "links": [
+    {
+     "label": "Rzeczpospolita",
+     "url": "https://www.rp.pl/prawo-w-polsce/art45561441-nawrocki-zawetowal-ustawy-aborcyjne-mowi-o-obowiazku-cywilizowanego-panstwa"
+    }
+   ]
+  },
+  {
+   "text": "Lok Sabha votes at 4 pm IST on the 850-seat delimitation amendment. The two-thirds margin is tight.",
+   "place": "India",
+   "links": [
+    {
+     "label": "Aaj Tak",
+     "url": "https://www.aajtak.in/india/news/story/delimitation-bill-voting-live-updates-lok-sabha-women-reservation-parliament-session-ntc-pvp-drmt-2711056-2026-12-01"
+    }
+   ]
+  },
+  {
+   "text": "India's Q2 GDP grew 7.9%, beating forecasts, ahead of an expected RBI hike on Dec 4.",
+   "place": "India",
+   "links": [
+    {
+     "label": "MoSPI",
+     "url": "https://www.mospi.gov.in/uploads/latestReleases/latest_release_1796034726977_7aa38d5e-44ef-4eda-9a1c-43e6f4666502_Press_Note_on_GDP_Estimates_for_Q2_2026-27.pdf"
+    }
+   ]
+  },
+  {
+   "text": "Senate Democrats choose between Schumer and Van Hollen today. A judge halted Nidal Hasan's execution.",
+   "place": "US",
+   "links": [
+    {
+     "label": "CBS News",
+     "url": "https://www.cbsnews.com/news/senate-democrats-schumer-van-hollen-leadership-election/"
+    }
+   ]
+  },
+  {
+   "text": "Kraków council backs outside audits. The city reports two companies' property deals to the CBA.",
+   "place": "Kraków",
+   "links": [
+    {
+     "label": "Puls Krakowa",
+     "url": "https://pulskrakowa.pl/podejrzenie-nieprawidlowosci-w-miejskich-spolkach-miasto-zawiadamia-cba-i-prokurature/"
+    }
+   ]
+  }
+ ],
+ "places": {
+  "US": [
+   {
+    "id": "E-261201-01",
+    "domain": "Law, courts & regulation",
+    "text": "A federal judge in Kansas stayed Nidal Hasan's Dec 3 firing-squad execution and gave him until June 1, 2027 to file a habeas petition. It would have been the first US military execution in about 65 years.",
+    "tier": 1,
+    "verification": "Confirmed",
+    "thread": "",
+    "links": [
+     {
+      "label": "Killeen Daily Herald",
+      "url": "https://kdhnews.com/military/federal-judge-grants-fort-hood-shooter-s-request-to-halt-death-by-firing-squad/article_5f8c5c5b-8787-47ce-aa6b-e54a249cd616.html"
+     },
+     {
+      "label": "Second source",
+      "url": "https://www.thedailybeast.com/plot-twist-as-judge-halts-execution-days-before-firing-squad"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261201-02",
+    "domain": "Politics & government",
+    "text": "Senate Democrats pick their leader today by secret ballot (28 votes needed). Schumer has 16 public backers; Van Hollen claims about 15. No result yet.",
+    "tier": 1,
+    "verification": "Confirmed",
+    "thread": "2026 US midterms",
+    "links": [
+     {
+      "label": "CBS News",
+      "url": "https://www.cbsnews.com/news/senate-democrats-schumer-van-hollen-leadership-election/"
+     },
+     {
+      "label": "Second source",
+      "url": "https://www.local10.com/news/politics/2026/12/01/schumer-and-van-hollen-are-facing-off-in-a-vote-to-become-senate-democratic-leader/"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261201-03",
+    "domain": "Technology, AI & cyber",
+    "text": "Huang's closed-door interview today is with Foreign Affairs and the China Select Committee only, after Intelligence chair Crawford pulled out. Democrats object. The public Senate Banking hearing is Thursday.",
+    "tier": 1,
+    "verification": "Confirmed",
+    "thread": "Nvidia leadership crisis",
+    "links": [
+     {
+      "label": "CBS News",
+      "url": "https://www.cbsnews.com/news/nvidia-jensen-huang-closed-door-testimony-house-committees/"
+     },
+     {
+      "label": "Second source",
+      "url": "https://www.news4jax.com/business/2026/12/01/nvidias-jensen-huang-to-appear-for-questioning-on-capitol-hill-as-probes-begin/"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261201-04",
+    "domain": "Politics & government",
+    "text": "Ten days to the Dec 11 funding deadline. Senate Democrats want an Iran war authorisation in exchange for votes; Thune is open to a deal that pays for munitions. The White House wants extra money in any stopgap.",
+    "tier": 1,
+    "verification": "Reported",
+    "thread": "US–Iran war and negotiations",
+    "links": [
+     {
+      "label": "HNGN",
+      "url": "https://www.hngn.com/articles/273999/20261130/congress-returns-dec-11-shutdown-deadline-iran-war-fight.htm"
+     },
+     {
+      "label": "Second source",
+      "url": "https://npr.org/2026/11/30/nx-s1-6055616/rep-glenn-ivey-d-md-on-whats-at-stake-for-congressional-budget-negotiations"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261201-05",
+    "domain": "Health, medicine & food safety",
+    "text": "RFK Jr. named Sara Brenner acting FDA commissioner from Dec 4, when Kyle Diamantas leaves. There is still no permanent nominee.",
+    "tier": 1,
+    "verification": "Confirmed",
+    "thread": "FDA leadership vacuum",
+    "links": [
+     {
+      "label": "STAT",
+      "url": "https://www.statnews.com/2026/11/30/sara-brenner-new-acting-commissioner-fda-kyle-diamantas-resigns/"
+     },
+     {
+      "label": "Second source",
+      "url": "https://www.cbsnews.com/news/rfk-jr-names-ally-sara-brenner-fda/"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261201-06",
+    "domain": "Defense, security & crime",
+    "text": "CENTCOM says it destroyed an IRGC sea drone that was trying to lay mines in Hormuz on Nov 29. It says the shipping lanes are clear.",
+    "tier": 1,
+    "verification": "Confirmed",
+    "thread": "US–Iran war and negotiations",
+    "links": [
+     {
+      "label": "Arab News (AFP/AP/Reuters)",
+      "url": "https://www.arabnews.com/middle-east/us-says-it-destroyed-iranian-sea-drone-attempting-to-lay-mines-in-strait-of-hormuz-3014544"
+     },
+     {
+      "label": "Second source",
+      "url": "https://www.jpost.com/middle-east/iran-news/article-916548"
+     }
+    ],
+    "paywalled": false
+   }
+  ],
+  "Poland": [
+   {
+    "id": "E-261201-16",
+    "domain": "Law, courts & regulation",
+    "text": "**Vetoed:** Nawrocki rejected both abortion bills, saying the state must protect life. The current near-total ban stays in place.",
+    "tier": 1,
+    "verification": "Confirmed",
+    "thread": "Poland abortion law",
+    "links": [
+     {
+      "label": "Rzeczpospolita",
+      "url": "https://www.rp.pl/prawo-w-polsce/art45561441-nawrocki-zawetowal-ustawy-aborcyjne-mowi-o-obowiazku-cywilizowanego-panstwa"
+     },
+     {
+      "label": "Second source",
+      "url": "https://niezalezna.pl/polityka/prezydent-zawetowal-dwie-ustawy-aborcyjne-powolal-sie-na-konstytucyjne-prawo-do-zycia/585331"
+     }
+    ],
+    "paywalled": true
+   },
+   {
+    "id": "E-261201-17",
+    "domain": "Law, courts & regulation",
+    "text": "He also vetoed the act on the status of judges appointed from 2018 to 2026. Żurek called him a 'veto machine'. An override needs 3/5, and the act passed only 231–200.",
+    "tier": 1,
+    "verification": "Confirmed",
+    "thread": "President–government conflict in Poland",
+    "links": [
+     {
+      "label": "WP Wiadomości (PAP)",
+      "url": "https://wiadomosci.wp.pl/prezydent-zawetowal-ustawe-o-statusie-sedziow-co-dalej-7356635060901984a"
+     },
+     {
+      "label": "Second source",
+      "url": "https://wydarzenia.interia.pl/kraj/news-nawrocki-z-wetem-w-sprawie-sedziow-zurek-komentuje-smieje-si,nId,23581380"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261201-18",
+    "domain": "Politics & government",
+    "text": "The coalition's answer: Czarzasty says a Tribunal motion against the ban on helping with an abortion (Art. 152) is ready, with details at noon today. Tusk says the government will 'look for another way'.",
+    "tier": 1,
+    "verification": "Reported",
+    "thread": "Poland abortion law",
+    "links": [
+     {
+      "label": "TVN24",
+      "url": "https://tvn24.pl/polska/weto-prezydenta-wobec-prawa-aborcyjnego-marszalek-sejmu-wlodzimierz-czarzasty-zapowiada-wniosek-do-trybunalu-konstytucyjnego-st9365328"
+     },
+     {
+      "label": "Second source",
+      "url": "https://rp.pl/polityka/art45564761-rzad-ma-plan-jak-poradzic-sobie-z-wetem-karola-nawrockiego-ws-liberalizacji-prawa-aborcyjnego"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261201-20",
+    "domain": "Defense, security & crime",
+    "text": "Operation Horyzont is extended to Feb 28, 2027, with up to 10,000 soldiers guarding infrastructure.",
+    "tier": 1,
+    "verification": "Confirmed",
+    "thread": "",
+    "links": [
+     {
+      "label": "Polsat News",
+      "url": "https://www.polsatnews.pl/wiadomosc/2026-11-30/wsparcie-wojska-dla-policji-przedluzone-nowe-decyzje-ws-operacji-horyzont/"
+     },
+     {
+      "label": "Second source",
+      "url": "https://zero.pl/news/operacja-horyzont-przedluzona-do-konca-lutego-2027-r-decyzja-prezydenta"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261201-21",
+    "domain": "Defense, security & crime",
+    "text": "Poland won't apply for more SAFE defence loans and will spend the €43.7bn it already has.",
+    "tier": 1,
+    "verification": "Confirmed",
+    "thread": "",
+    "links": [
+     {
+      "label": "Polsat News",
+      "url": "https://www.polsatnews.pl/wiadomosc/2026-11-30/druga-runda-safe-nie-dla-polski-sobkowiak-czarnecka-o-decyzji-mon/"
+     },
+     {
+      "label": "Second source",
+      "url": "https://natemat.pl/677506,polska-odpuszcza-dodatkowe-miliardy-z-safe-decyzja-zaskakuje-tylko-z-pozoru"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261201-22",
+    "domain": "Defense, security & crime",
+    "text": "A Russian drone struck 7 km from the Dorohusk crossing overnight, the closest yet. F-16s were scrambled and Rzeszów airport paused. DORSZ warns of a large attack within days.",
+    "tier": 1,
+    "verification": "Confirmed",
+    "thread": "Russian missiles and drones over Poland",
+    "links": [
+     {
+      "label": "TVN24",
+      "url": "https://tvn24.pl/polska/alerty-rcb-dla-lubelszczyzny-i-podkarpacia-duzy-rosyjski-atak-moze-nadejsc-w-kilka-dni-st9363944"
+     },
+     {
+      "label": "Second source",
+      "url": "https://tvp.info/96785585/rosyjski-dron-uderzyl-7-km-od-dorohuska-nocne-alerty-rcb-na-lubelszczyznie-i-podkarpaciu"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261201-24",
+    "domain": "Economy, business & markets",
+    "text": "November flash CPI was 3.1% y/y, below the 3.3% forecast. Q3 GDP growth is confirmed at 3.5%.",
+    "tier": 1,
+    "verification": "Confirmed",
+    "thread": "Poland monetary policy and NBP",
+    "links": [
+     {
+      "label": "Trybuna Polska",
+      "url": "https://trybunapolska.pl/gospodarka/inflacja-w-polsce-listopad-2026-gus-3-1"
+     },
+     {
+      "label": "Second source",
+      "url": "https://warszawawpigulce.pl/inflacja-w-listopadzie-2026-szybki-szacunek-gus-zaskoczyl-rynek-pko-bp-ocenia-wzrost-pkb/"
+     }
+    ],
+    "paywalled": false
+   }
+  ],
+  "Kraków": [
+   {
+    "id": "E-261201-29",
+    "domain": "Politics & government",
+    "text": "The council unanimously backed independent outside audits of City Hall and city companies. The city is now looking for an auditor and the money to pay one.",
+    "tier": 1,
+    "verification": "Confirmed",
+    "thread": "Gibała's first months as Kraków mayor",
+    "links": [
+     {
+      "label": "Kurier Krakowski",
+      "url": "https://kk24.info/gdzie-krakow-moze-zaoszczedzic-radni-jednoglosnie-poparli-niezalezne-audyty-magistratu-i-miejskich-spolek/"
+     },
+     {
+      "label": "Second source",
+      "url": "https://lovekrakow.pl/radni-tu-nie-chodzi-o-polowanie-na-czarownice"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261201-30",
+    "domain": "Defense, security & crime",
+    "text": "Deputy Mayor Wałachowski says the city is reporting property deals at two city companies to the CBA and prosecutors. He stressed that no one's liability has been established.",
+    "tier": 1,
+    "verification": "Reported",
+    "thread": "Gibała's first months as Kraków mayor",
+    "links": [
+     {
+      "label": "Puls Krakowa",
+      "url": "https://pulskrakowa.pl/podejrzenie-nieprawidlowosci-w-miejskich-spolkach-miasto-zawiadamia-cba-i-prokurature/"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261201-34",
+    "domain": "Infrastructure, transport & housing",
+    "text": "Trams return to Karmelicka only in the second half of March 2027, delayed by frost and a forgotten sewer under Garbarska.",
+    "tier": 1,
+    "verification": "Confirmed",
+    "thread": "Kraków transit and fares",
+    "links": [
+     {
+      "label": "Puls Krakowa",
+      "url": "https://pulskrakowa.pl/mroz-i-odkrycia-archeologiczne-komplikuja-remonty-torowisk-w-centrum/"
+     },
+     {
+      "label": "Second source",
+      "url": "https://lovekrakow.pl/tradycja-podtrzymana-remont-przy-bagateli-sie-przedluza-tramwaje-wroca-pozniej"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261201-32",
+    "domain": "Environment, energy & disasters",
+    "text": "No Morskie Oko horse carts from today. Talks at the Climate Ministry are set for Wednesday.",
+    "tier": 1,
+    "verification": "Reported",
+    "thread": "",
+    "links": [
+     {
+      "label": "M jak Małopolska",
+      "url": "https://www.mjakmalopolska.pl/artykul/10603,konie-z-morskiego-oka-nie-wyjada-na-trase-przed-przewoznikami-rozmowy-o-przyszlosci"
+     },
+     {
+      "label": "Second source",
+      "url": "https://gazetakrakowska.pl/konie-z-morskiego-oka-jutro-maja-wolne-potem-rozmowy-ostatniej-szansy-w-warszawie-co-przyniosa/ar/c1p2-29569961"
+     }
+    ],
+    "paywalled": false
+   }
+  ],
+  "India": [
+   {
+    "id": "E-261201-46",
+    "domain": "Politics & government",
+    "text": "**Delimitation:** all three bills were introduced on Nov 30 and debated until about 1 am. Shah promised 'zero bulldozing'. The vote is set for 4 pm IST today.",
+    "tier": 1,
+    "verification": "Confirmed",
+    "thread": "Delimitation and women's reservation amendment",
+    "links": [
+     {
+      "label": "All India Radio / Business Standard (PTI)",
+      "url": "https://newsonair.gov.in/govt-to-introduce-constitution-amendment-delimitation-claims-support-of-over-two-thirds-majority-in-parliament/"
+     },
+     {
+      "label": "Second source",
+      "url": "https://business-standard.com/amp/india-news/parliament-day-1-recap-delimitation-debate-shah-s-defence-and-dmk-s-shift-126120100197_1.html"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261201-47",
+    "domain": "Politics & government",
+    "text": "The numbers are tight: the two-thirds bar is about 357–360. The TMC whipped against, Owaisi will walk out, and the YSRCP and DMK back the bills.",
+    "tier": 1,
+    "verification": "Reported",
+    "thread": "Delimitation and women's reservation amendment",
+    "links": [
+     {
+      "label": "Aaj Tak",
+      "url": "https://www.aajtak.in/india/news/story/delimitation-bill-voting-live-updates-lok-sabha-women-reservation-parliament-session-ntc-pvp-drmt-2711056-2026-12-01"
+     },
+     {
+      "label": "Second source",
+      "url": "https://www.onmanorama.com/news/india/2026/12/01/delimitation-bill-stage-set-for-high-stakes-showdown-in-lok-sabha-at-4-pm.html"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261201-48",
+    "domain": "Politics & government",
+    "text": "BJP MP Abhijit Gangopadhyay died early today after falling ill during the debate.",
+    "tier": 2,
+    "verification": "Confirmed",
+    "thread": "Delimitation and women's reservation amendment",
+    "links": [
+     {
+      "label": "The Tribune",
+      "url": "https://www.tribuneindia.com/news/india/bjp-mp-and-former-calcutta-hc-judge-abhijit-gangopadhyay-dies-after-falling-ill-in-parliament/"
+     },
+     {
+      "label": "Second source",
+      "url": "https://m.thewire.in/article/politics/bjp-mp-abhijit-gangopadhyay-who-quit-as-judge-to-contest-polls-passes-away"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261201-49",
+    "domain": "Economy, business & markets",
+    "text": "Q2 GDP grew 7.9%, beating the 7.6% consensus. Farming grew only 2.1%.",
+    "tier": 1,
+    "verification": "Confirmed",
+    "thread": "",
+    "links": [
+     {
+      "label": "MoSPI",
+      "url": "https://www.mospi.gov.in/uploads/latestReleases/latest_release_1796034726977_7aa38d5e-44ef-4eda-9a1c-43e6f4666502_Press_Note_on_GDP_Estimates_for_Q2_2026-27.pdf"
+     },
+     {
+      "label": "Second source",
+      "url": "https://www.tribuneindia.com/news/economic-progress/india-remains-a-global-bright-spot-pm-modi-hails-7-9-gdp-growth-in-q2-fy27"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261201-50",
+    "domain": "Economy, business & markets",
+    "text": "November gross GST rose 27.2% to about ₹2.16 lakh crore, against a weak base. Net collections rose 16.8%.",
+    "tier": 1,
+    "verification": "Confirmed",
+    "thread": "",
+    "links": [
+     {
+      "label": "Punjab Kesari (PTI) / Business Standard (Reuters)",
+      "url": "https://english.punjabkesari.com/business/indias-gross-gst-collections-rise-27-2-to-rs-2-16-lakh-crore-in-november-net-revenue-up-16-8"
+     },
+     {
+      "label": "Second source",
+      "url": "https://www.business-standard.com/finance/news/gst-collection-rises-27-2-year-on-year-to-2-17-trillion-in-november-126120100218_1.html"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261201-54",
+    "domain": "Economy, business & markets",
+    "text": "The Tata Sons board backed an IPO and a third term for Chandrasekaran, with Noel Tata dissenting.",
+    "tier": 2,
+    "verification": "Confirmed",
+    "thread": "",
+    "links": [
+     {
+      "label": "UNI / BW Businessworld",
+      "url": "https://www.uniindia.com/west-india/business-tata-sons-noel-rptg-in-by-file/262176"
+     },
+     {
+      "label": "Second source",
+      "url": "https://www.tradingview.com/news/moodys:e96dd8be06d9b:0-tata-sons-board-clears-ipo-resolutions-noel-tata-votes-against-proposals-report/"
+     }
+    ],
+    "paywalled": true
+   }
+  ]
+ },
+ "city": [
+  {
+   "kind": "Weather",
+   "text": "Frost: about -12°C this morning, -3°C at best by day. Thaw and possible freezing rain from Thursday–Friday.",
+   "link": "https://krknews.pl/mrozy-nie-odpuszcza-zima-w-krakowie-rozgoscila-sie-na-dobre-prognoza/"
+  },
+  {
+   "kind": "Air quality",
+   "text": "Last reading (IQAir, 20:00 Mon): AQI 95, moderate; PM2.5 32.8 µg/m³. GIOŚ Bujaka was over the PM10 limit on Monday. No smog alert found.",
+   "link": "https://www.iqair.com/pl/air-quality/poland/lesser-poland-voivodeship/krakow"
+  },
+  {
+   "kind": "Transit",
+   "text": "No trams on Karmelicka until the second half of March; buses 704, 708 and 714 serve Bronowice. INTER and UniBus coaches to Katowice stop from today.",
+   "link": "https://lovekrakow.pl/tradycja-podtrzymana-remont-przy-bagateli-sie-przedluza-tramwaje-wroca-pozniej"
+  },
+  {
+   "kind": "Closure",
+   "text": "Zakopianka (S7) tunnel towards Nowy Targ closed tonight 22:00–06:00 (both tubes 01:30–02:00); detour via Mszana Dolna.",
+   "link": "https://kk24.info/uwaga-kierowcy-tunel-na-zakopiance-bedzie-zamykany-w-obu-kierunkach-dwie-noce-utrudnien-na-s7/"
+  },
+  {
+   "kind": "Event",
+   "text": "Drone restricted zone over the centre until Dec 4 (DroneTower approval needed).",
+   "link": "https://cowkrakowie.pl/2026/11/specjalna-strefa-nad-krakowem-o-co-chodzi"
+  }
+ ],
+ "relations": {
+  "US–Poland": [
+   {
+    "id": "E-261201-64",
+    "domain": "Defense, security & crime",
+    "text": "Deputy Defence Minister Sobkowiak-Czarnecka is in the US for talks with Lockheed Martin (Patriot service centre), the State Department (loans) and the NSC (base). She says the base decision now rests with Trump.",
+    "tier": 1,
+    "verification": "Reported",
+    "thread": "Permanent US base in Poland",
+    "links": [
+     {
+      "label": "TVN24",
+      "url": "https://tvn24.pl/polska/wladyslaw-kosiniak-kamysz-o-stalej-bazie-usa-w-polsce-i-wizycie-magdaleny-sobkowiak-czarneckiej-w-stanach-zjednoczonych-st9364683"
+     },
+     {
+      "label": "Second source",
+      "url": "https://wiadomosci.com/wiceszefowa-mon-w-usa-rozmowy-o-stalej-bazie-i-pac-3/"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261201-65",
+    "domain": "Defense, security & crime",
+    "text": "The last of 250 new Abrams tanks arrived, completing the $4.75bn deal. WZM Poznań signed a 5bn zł deal to service all 366.",
+    "tier": 2,
+    "verification": "Confirmed",
+    "thread": "",
+    "links": [
+     {
+      "label": "Portal Obronny (Super Express)",
+      "url": "https://portalobronny.se.pl/polityka-obronna/komplet-czolgow-abrams-m1a2-w-polsce-ostatnia-dostawa-zamyka-kontrakt-aa-ZZ1w-ckWK-yL9k.html"
+     },
+     {
+      "label": "Second source",
+      "url": "https://milmag.pl/czolgi-abrams-z-polskim-zapleczem-serwisowym-w-poznaniu-5-miliardow-zlotych-do-2035-roku/"
+     }
+    ],
+    "paywalled": false
+   }
+  ],
+  "US–India": [
+   {
+    "id": "E-261201-63",
+    "domain": "Trade & tariffs",
+    "text": "US chief negotiators are in Delhi for trade talks (Nov 30–Dec 2), with GM crops and dairy among the open issues, under the threat of the Section 301 tariff.",
+    "tier": 1,
+    "verification": "Confirmed",
+    "thread": "India–US trade deal",
+    "links": [
+     {
+      "label": "Business Today",
+      "url": "https://www.businesstoday.in/latest/economy/story/us-chief-negotiators-in-delhi-for-fresh-round-of-india-us-trade-talks-discussions-to-continue-till-dec-2-570227-2026-11-30"
+     },
+     {
+      "label": "Second source",
+      "url": "https://www.outlookindia.com/international/india-us-trade-talks-17-percent-tariff-proposal"
+     }
+    ],
+    "paywalled": false
+   }
+  ],
+  "Poland–India": [],
+  "US–Poland–India": []
+ },
+ "rules": [
+  {
+   "id": "R-261026-06",
+   "name": "Bill restoring abortion for severe foetal defects; Criminal Code amendment partially decriminalising abortion assistance",
+   "place": "Poland",
+   "body": "Sejm / Senate / President",
+   "stage": "Struck down / withdrawn",
+   "changes": "On Nov 6 the Senate passed both bills without amendments (58–33–3 and 56–34–0). They now await President Nawrocki's signature or veto.",
+   "affects": "Pregnant women, doctors, nurses and midwives, and anyone helping a woman obtain an abortion.",
+   "effectiveDate": "",
+   "commentDeadline": "",
+   "officialLink": "",
+   "newsLink": "https://www.rynekzdrowia.pl/Polityka-zdrowotna/Przerwanie-ciazy-ze-wzgledu-na-wady-plodu-Teraz-wszystko-w-rekach-prezydenta,290971,14.html"
+  },
+  {
+   "id": "R-261106-03",
+   "name": "'Rule of law' act on the status of judges appointed on KRS recommendations from 2018 to 2026",
+   "place": "Poland",
+   "body": "Sejm / Senate / President",
+   "stage": "Struck down / withdrawn",
+   "changes": "Voids KRS resolutions from March 2018 to May 2026 that recommended judicial appointments, except those concerning junior judges. The affected posts become vacant and are re-advertised, and the judges concerned return to their earlier posts or professions. The Sejm passed it on Oct 22 and the Senate without amendments on Nov 6 (63–32). It awaits the President.",
+   "affects": "Judges appointed since 2018 on the recommendation of the reformed KRS, courts and litigants.",
+   "effectiveDate": "",
+   "commentDeadline": "",
+   "officialLink": "",
+   "newsLink": "https://wydarzenia.interia.pl/kraj/news-senat-zdecydowal-ws-ustawy-praworzadnosciowej-chodzi-o-tzw-n,nId,23570104"
+  },
+  {
+   "id": "R-261127-01",
+   "name": "Constitution (132nd Amendment) Bill and Delimitation (Second) Bill, 2026 (revised women's reservation package)",
+   "place": "India",
+   "body": "Union Government / Parliament",
+   "stage": "Proposed",
+   "changes": "Raises the Lok Sabha to 850 seats (815 from states, 35 from UTs) by raising every state's and UT's seats by 50%, freezes seat shares until 2051, lets state assemblies grow to 650 seats, and starts the one-third women's quota after the first delimitation.",
+   "affects": "All voters and states; shifts seats between states; brings women's reservation into the 2029 Lok Sabha election.",
+   "effectiveDate": "",
+   "commentDeadline": "",
+   "officialLink": "",
+   "newsLink": "https://www.businesstoday.in/india/story/parliament-reconvenes-for-special-sitting-today-centre-seeks-numbers-for-delimitation-other-bills-570167-2026-11-30"
+  }
+ ],
+ "deepDive": {
+  "domain": "Economy, business & markets",
+  "title": "One data day, three economies",
+  "body": "**India is running hot.** MoSPI puts July–September growth at 7.9%, above the roughly 7.6% consensus ([MoSPI](https://www.mospi.gov.in/uploads/latestReleases/latest_release_1796034726977_7aa38d5e-44ef-4eda-9a1c-43e6f4666502_Press_Note_on_GDP_Estimates_for_Q2_2026-27.pdf)). Manufacturing grew 9.3% and investment 10.4%, but farming grew just 2.1% after a weak monsoon. November GST receipts rose 27% (flattered by a weak base), and the manufacturing PMI hit 55.7, its highest since February. The catch is inflation: October CPI was 6.09%, and the RBI, which already raised rates in October, announces its next decision on Dec 4. Most economists expect another 25 bp; some argue for 50 bp ([Outlook Money](https://www.outlookmoney.com/invest/rbi-december-mpc-meeting-25-or-50-bps-repo-rate-hike-expectations)). Strong growth makes a hike easier to justify.\n\n**Poland is cooling in the right way.** Flash CPI eased to 3.1% in November, below forecasts, helped by cheaper fuel month on month. Q3 growth was confirmed at 3.5%, driven by investment (+8.3%) ([money.pl](https://www.money.pl/gospodarka/pkb-polski-solidny-wzrost-w-trzecim-kwartale-7356526682192032a.html)). Inflation is still above NBP's 2.5% target, and the Monetary Policy Council is widely expected to hold at 3.75% on Wednesday. The fiscal side is messier: the PIT/CIT veto and the Nov 30 publication rule leave 2027 tax changes in doubt.\n\n**The US mood is fragile.** The S&P 500 had its worst November since 2008, even after a Nov 30 rebound led by AI shares. Cyber Monday is on track for a record online spend, but Mastercard and the NRF say about half of this season's growth is higher prices.\n\n**Trade ties them together.** USTR's proposed Section 301 tariffs on 14 economies (comments due Jan 5) hang over the India–US round in Delhi this week. They would mean up to 25% on Indian goods, or 17% with a deal. Canada, left off the list, is still negotiating separately.",
+  "links": [
+   {
+    "label": "MoSPI GDP press note",
+    "url": "https://www.mospi.gov.in/uploads/latestReleases/latest_release_1796034726977_7aa38d5e-44ef-4eda-9a1c-43e6f4666502_Press_Note_on_GDP_Estimates_for_Q2_2026-27.pdf"
+   },
+   {
+    "label": "money.pl on Polish GDP",
+    "url": "https://www.money.pl/gospodarka/pkb-polski-solidny-wzrost-w-trzecim-kwartale-7356526682192032a.html"
+   },
+   {
+    "label": "Business Today on India–US talks",
+    "url": "https://www.businesstoday.in/latest/economy/story/us-chief-negotiators-in-delhi-for-fresh-round-of-india-us-trade-talks-discussions-to-continue-till-dec-2-570227-2026-11-30"
+   }
+  ]
+ },
+ "readInFull": [
+  {
+   "readingId": "RL-261201-03",
+   "title": "Mróz i odkrycia archeologiczne komplikują remonty torowisk w centrum",
+   "reporter": "",
+   "outlet": "Puls Krakowa",
+   "url": "https://pulskrakowa.pl/mroz-i-odkrycia-archeologiczne-komplikuja-remonty-torowisk-w-centrum/",
+   "why": "A clear overview of why the Karmelicka, Gertrudy and Garbarska tram works are slipping, including a forgotten stone sewer and an undocumented concrete structure.",
+   "place": "Kraków",
+   "domain": "Infrastructure, transport & housing",
+   "language": "Polish"
+  }
+ ],
+ "comingUp": [
+  {
+   "date": "2026-12-01",
+   "text": "Lok Sabha delimitation vote (4 pm IST). Senate Democratic leader vote; Huang's House interview; possible House votes on BAAJA and Epstein files. Czarzasty details the Tribunal motion (noon). Poland PMI.",
+   "place": "US"
+  },
+  {
+   "date": "2026-12-02",
+   "text": "Kraków City Council: 2027 budget first reading and fare vote (druk 1587). Morskie Oko talks in Warsaw.",
+   "place": "Kraków"
+  },
+  {
+   "date": "2026-12-02",
+   "text": "MPC rate decision (hold at 3.75% expected).",
+   "place": "Poland"
+  },
+  {
+   "date": "2026-12-02",
+   "text": "Supreme Court hears the AR-15 ban cases. Nvidia's general counsel meets House panels.",
+   "place": "US"
+  },
+  {
+   "date": "2026-12-02",
+   "text": "India–US trade round ends in Delhi. Poznań mayor meets Zalewski on a US base site.",
+   "place": "US–Poland"
+  },
+  {
+   "date": "2026-12-02",
+   "text": "Rajya Sabha takes up delimitation; RBI MPC meeting begins.",
+   "place": "India"
+  },
+  {
+   "date": "2026-12-03",
+   "text": "Huang at Senate Banking. Chutkan's memorial-arch order expires.",
+   "place": "US"
+  },
+  {
+   "date": "2026-12-03",
+   "text": "Tripura civic results; Parliament's special sitting ends.",
+   "place": "India"
+  },
+  {
+   "date": "2026-12-04",
+   "text": "RBI decision (10:00 IST); Ladakh hill-council polls.",
+   "place": "India"
+  },
+  {
+   "date": "2026-12-04",
+   "text": "US jobs report; Brenner becomes acting FDA chief. Trump at the Reagan Forum.",
+   "place": "US"
+  },
+  {
+   "date": "2026-12-04",
+   "text": "Sejm expected to pass the 2027 budget.",
+   "place": "Poland"
+  },
+  {
+   "date": "2026-12-05",
+   "text": "More frequent weekend trams 1, 3, 12 and 78.",
+   "place": "Kraków"
+  },
+  {
+   "date": "2026-12-06",
+   "text": "Ladakh poll counting.",
+   "place": "India"
+  },
+  {
+   "date": "2026-12-07",
+   "text": "Kraków budget amendments due. Delhi SIR form deadline.",
+   "place": "Kraków"
+  },
+  {
+   "date": "2026-12-08",
+   "text": "FOMC meeting begins (decision Dec 9).",
+   "place": "US"
+  }
+ ],
+ "gaps": [
+  {
+   "place": "US",
+   "domain": "Science & space",
+   "status": "quiet"
+  },
+  {
+   "place": "US",
+   "domain": "Foreign relations",
+   "status": "quiet"
+  },
+  {
+   "place": "US",
+   "domain": "Infrastructure, transport & housing",
+   "status": "quiet"
+  },
+  {
+   "place": "US",
+   "domain": "Culture, media & sport",
+   "status": "quiet"
+  },
+  {
+   "place": "Poland",
+   "domain": "Trade & tariffs",
+   "status": "quiet"
+  },
+  {
+   "place": "Poland",
+   "domain": "Health, medicine & food safety",
+   "status": "quiet"
+  },
+  {
+   "place": "Poland",
+   "domain": "Technology, AI & cyber",
+   "status": "quiet"
+  },
+  {
+   "place": "Poland",
+   "domain": "Foreign relations",
+   "status": "quiet"
+  },
+  {
+   "place": "Poland",
+   "domain": "Society: education, labor, immigration",
+   "status": "quiet"
+  },
+  {
+   "place": "Poland",
+   "domain": "Infrastructure, transport & housing",
+   "status": "quiet"
+  },
+  {
+   "place": "Poland",
+   "domain": "Culture, media & sport",
+   "status": "quiet"
+  },
+  {
+   "place": "Kraków",
+   "domain": "Law, courts & regulation",
+   "status": "quiet"
+  },
+  {
+   "place": "Kraków",
+   "domain": "Trade & tariffs",
+   "status": "quiet"
+  },
+  {
+   "place": "Kraków",
+   "domain": "Science & space",
+   "status": "quiet"
+  },
+  {
+   "place": "Kraków",
+   "domain": "Technology, AI & cyber",
+   "status": "quiet"
+  },
+  {
+   "place": "India",
+   "domain": "Health, medicine & food safety",
+   "status": "quiet"
+  },
+  {
+   "place": "India",
+   "domain": "Science & space",
+   "status": "quiet"
+  },
+  {
+   "place": "India",
+   "domain": "Technology, AI & cyber",
+   "status": "quiet"
+  },
+  {
+   "place": "India",
+   "domain": "Defense, security & crime",
+   "status": "quiet"
+  },
+  {
+   "place": "India",
+   "domain": "Foreign relations",
+   "status": "quiet"
+  },
+  {
+   "place": "US–Poland",
+   "domain": "Foreign relations",
+   "status": "quiet"
+  },
+  {
+   "place": "US–Poland",
+   "domain": "Trade & tariffs",
+   "status": "quiet"
+  },
+  {
+   "place": "US–Poland",
+   "domain": "Economy, business & markets",
+   "status": "quiet"
+  },
+  {
+   "place": "US–India",
+   "domain": "Foreign relations",
+   "status": "quiet"
+  },
+  {
+   "place": "US–India",
+   "domain": "Defense, security & crime",
+   "status": "quiet"
+  },
+  {
+   "place": "US–India",
+   "domain": "Economy, business & markets",
+   "status": "quiet"
+  },
+  {
+   "place": "Poland–India",
+   "domain": "Foreign relations",
+   "status": "quiet"
+  },
+  {
+   "place": "Poland–India",
+   "domain": "Defense, security & crime",
+   "status": "quiet"
+  },
+  {
+   "place": "Poland–India",
+   "domain": "Trade & tariffs",
+   "status": "quiet"
+  },
+  {
+   "place": "Poland–India",
+   "domain": "Economy, business & markets",
+   "status": "quiet"
+  },
+  {
+   "place": "US–Poland–India",
+   "domain": "Foreign relations",
+   "status": "no sources found"
+  },
+  {
+   "place": "US–Poland–India",
+   "domain": "Defense, security & crime",
+   "status": "no sources found"
+  },
+  {
+   "place": "US–Poland–India",
+   "domain": "Trade & tariffs",
+   "status": "no sources found"
+  },
+  {
+   "place": "US–Poland–India",
+   "domain": "Economy, business & markets",
+   "status": "no sources found"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Killeen Daily Herald",
+   "url": "https://kdhnews.com/military/federal-judge-grants-fort-hood-shooter-s-request-to-halt-death-by-firing-squad/article_5f8c5c5b-8787-47ce-aa6b-e54a249cd616.html",
+   "paywalled": false
+  },
+  {
+   "title": "CBS News",
+   "url": "https://www.cbsnews.com/news/senate-democrats-schumer-van-hollen-leadership-election/",
+   "paywalled": false
+  },
+  {
+   "title": "CBS News",
+   "url": "https://www.cbsnews.com/news/nvidia-jensen-huang-closed-door-testimony-house-committees/",
+   "paywalled": false
+  },
+  {
+   "title": "HNGN",
+   "url": "https://www.hngn.com/articles/273999/20261130/congress-returns-dec-11-shutdown-deadline-iran-war-fight.htm",
+   "paywalled": false
+  },
+  {
+   "title": "STAT",
+   "url": "https://www.statnews.com/2026/11/30/sara-brenner-new-acting-commissioner-fda-kyle-diamantas-resigns/",
+   "paywalled": false
+  },
+  {
+   "title": "Arab News (AFP/AP/Reuters)",
+   "url": "https://www.arabnews.com/middle-east/us-says-it-destroyed-iranian-sea-drone-attempting-to-lay-mines-in-strait-of-hormuz-3014544",
+   "paywalled": false
+  },
+  {
+   "title": "Rzeczpospolita",
+   "url": "https://www.rp.pl/prawo-w-polsce/art45561441-nawrocki-zawetowal-ustawy-aborcyjne-mowi-o-obowiazku-cywilizowanego-panstwa",
+   "paywalled": true
+  },
+  {
+   "title": "WP Wiadomości (PAP)",
+   "url": "https://wiadomosci.wp.pl/prezydent-zawetowal-ustawe-o-statusie-sedziow-co-dalej-7356635060901984a",
+   "paywalled": false
+  },
+  {
+   "title": "TVN24",
+   "url": "https://tvn24.pl/polska/weto-prezydenta-wobec-prawa-aborcyjnego-marszalek-sejmu-wlodzimierz-czarzasty-zapowiada-wniosek-do-trybunalu-konstytucyjnego-st9365328",
+   "paywalled": false
+  },
+  {
+   "title": "Polsat News",
+   "url": "https://www.polsatnews.pl/wiadomosc/2026-11-30/wsparcie-wojska-dla-policji-przedluzone-nowe-decyzje-ws-operacji-horyzont/",
+   "paywalled": false
+  },
+  {
+   "title": "Polsat News",
+   "url": "https://www.polsatnews.pl/wiadomosc/2026-11-30/druga-runda-safe-nie-dla-polski-sobkowiak-czarnecka-o-decyzji-mon/",
+   "paywalled": false
+  },
+  {
+   "title": "TVN24",
+   "url": "https://tvn24.pl/polska/alerty-rcb-dla-lubelszczyzny-i-podkarpacia-duzy-rosyjski-atak-moze-nadejsc-w-kilka-dni-st9363944",
+   "paywalled": false
+  },
+  {
+   "title": "Trybuna Polska",
+   "url": "https://trybunapolska.pl/gospodarka/inflacja-w-polsce-listopad-2026-gus-3-1",
+   "paywalled": false
+  },
+  {
+   "title": "Kurier Krakowski",
+   "url": "https://kk24.info/gdzie-krakow-moze-zaoszczedzic-radni-jednoglosnie-poparli-niezalezne-audyty-magistratu-i-miejskich-spolek/",
+   "paywalled": false
+  },
+  {
+   "title": "Puls Krakowa",
+   "url": "https://pulskrakowa.pl/podejrzenie-nieprawidlowosci-w-miejskich-spolkach-miasto-zawiadamia-cba-i-prokurature/",
+   "paywalled": false
+  },
+  {
+   "title": "Puls Krakowa",
+   "url": "https://pulskrakowa.pl/mroz-i-odkrycia-archeologiczne-komplikuja-remonty-torowisk-w-centrum/",
+   "paywalled": false
+  },
+  {
+   "title": "M jak Małopolska",
+   "url": "https://www.mjakmalopolska.pl/artykul/10603,konie-z-morskiego-oka-nie-wyjada-na-trase-przed-przewoznikami-rozmowy-o-przyszlosci",
+   "paywalled": false
+  },
+  {
+   "title": "All India Radio / Business Standard (PTI)",
+   "url": "https://newsonair.gov.in/govt-to-introduce-constitution-amendment-delimitation-claims-support-of-over-two-thirds-majority-in-parliament/",
+   "paywalled": false
+  },
+  {
+   "title": "Aaj Tak",
+   "url": "https://www.aajtak.in/india/news/story/delimitation-bill-voting-live-updates-lok-sabha-women-reservation-parliament-session-ntc-pvp-drmt-2711056-2026-12-01",
+   "paywalled": false
+  },
+  {
+   "title": "The Tribune",
+   "url": "https://www.tribuneindia.com/news/india/bjp-mp-and-former-calcutta-hc-judge-abhijit-gangopadhyay-dies-after-falling-ill-in-parliament/",
+   "paywalled": false
+  },
+  {
+   "title": "MoSPI",
+   "url": "https://www.mospi.gov.in/uploads/latestReleases/latest_release_1796034726977_7aa38d5e-44ef-4eda-9a1c-43e6f4666502_Press_Note_on_GDP_Estimates_for_Q2_2026-27.pdf",
+   "paywalled": false
+  },
+  {
+   "title": "Punjab Kesari (PTI) / Business Standard (Reuters)",
+   "url": "https://english.punjabkesari.com/business/indias-gross-gst-collections-rise-27-2-to-rs-2-16-lakh-crore-in-november-net-revenue-up-16-8",
+   "paywalled": false
+  },
+  {
+   "title": "UNI / BW Businessworld",
+   "url": "https://www.uniindia.com/west-india/business-tata-sons-noel-rptg-in-by-file/262176",
+   "paywalled": true
+  },
+  {
+   "title": "TVN24",
+   "url": "https://tvn24.pl/polska/wladyslaw-kosiniak-kamysz-o-stalej-bazie-usa-w-polsce-i-wizycie-magdaleny-sobkowiak-czarneckiej-w-stanach-zjednoczonych-st9364683",
+   "paywalled": false
+  },
+  {
+   "title": "Portal Obronny (Super Express)",
+   "url": "https://portalobronny.se.pl/polityka-obronna/komplet-czolgow-abrams-m1a2-w-polsce-ostatnia-dostawa-zamyka-kontrakt-aa-ZZ1w-ckWK-yL9k.html",
+   "paywalled": false
+  },
+  {
+   "title": "Business Today",
+   "url": "https://www.businesstoday.in/latest/economy/story/us-chief-negotiators-in-delhi-for-fresh-round-of-india-us-trade-talks-discussions-to-continue-till-dec-2-570227-2026-11-30",
+   "paywalled": false
+  }
+ ]
+}
