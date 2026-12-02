@@ -2514,6 +2514,107 @@
    "recallA": "Many Chinese strategists see North Korea as a buffer that keeps US-allied forces away from China's border, and Beijing fears a collapse that could send refugees across the frontier. So it has tended to keep the regime afloat rather than use its full economic leverage, even after nuclear tests it opposed.",
    "prevQuestion": "Why did a war in Korea in 1950 lead the United States to send large numbers of troops to Europe?",
    "prevAnswer": "North Korea's invasion convinced the Truman administration that the Soviet bloc was willing to use force and might try the same in divided Europe. Truman sent four more divisions, Eisenhower became NATO's first supreme commander, and the treaty became an alliance with a standing army."
+  },
+  {
+   "id": "2026-12-02",
+   "date": "2026-12-02",
+   "segment": "Middle East",
+   "title": "How Russian missiles cost Türkiye its place in the F-35 programme",
+   "thread": "",
+   "eventIds": [
+    "E-261202-01"
+   ],
+   "minutes": 4,
+   "hook": "[[p:Donald Trump]] says Türkiye has agreed to give up its Russian [[p:S-400 missile system|S-400]] air defences so the US can sell it F-35 jets. Ankara has not confirmed it, but the claim reopens a quarrel rooted in decades of Turkish doubts about relying on American arms.",
+   "body": "When [[p:Donald Trump]] said on 1 December that Türkiye would give up its Russian air-defence missiles in return for American stealth jets, he was offering to close a dispute that has soured relations inside NATO for almost a decade. Its roots run deeper than one weapons deal. They lie in Ankara's long-held belief that its Western allies will not always be there when it needs them.\n\nTürkiye joined [[p:NATO]] in 1952 and spent the Cold War guarding the alliance's south-eastern flank, but its trust was shaken early. In 1963, after the [[e:Cuban Missile Crisis]], Washington removed the [[p:PGM-19 Jupiter|Jupiter]] nuclear missiles it had based in Türkiye, part of an understanding with Moscow reached without Ankara. After the [[e:Turkish invasion of Cyprus]] in 1974, Congress imposed an arms embargo that ran from 1975 to 1978. Turkish officials drew a lesson they still repeat: depending on American weapons means depending on American politics.\n\nAir defence became the test case. Ankara had been trying since 2009 to buy a long-range system with technology transfer and co-production, terms Washington would not offer with the Patriot. When the Syrian war reached its border, NATO allies sent Patriot batteries in 2013, but the US and Germany withdrew theirs in 2015. Türkiye picked China's [[p:HQ-9]] in 2013, then dropped it in 2015 under allied pressure.\n\nTwo shocks then pushed Ankara towards Moscow. In November 2015 Turkish F-16s downed a Russian bomber near the Syrian border in the [[e:2015 Russian Sukhoi Su-24 shootdown]], and Russia answered with sanctions. Then came the [[e:2016 Turkish coup attempt]] {{note: On 15–16 July 2016 a faction of the Turkish armed forces tried to seize power; about 250 people were killed resisting it.}}. [[p:Recep Tayyip Erdoğan]] blamed followers of the US-based cleric [[p:Fethullah Gülen]], and resented what he saw as tepid Western sympathy and Washington's refusal to extradite Gülen. [[p:Vladimir Putin]] offered support at once; within weeks the two leaders had reconciled in St Petersburg, and in 2017 Türkiye signed a deal worth about $2.5 billion for the [[p:S-400 missile system|S-400]] {{note: A Russian long-range surface-to-air missile system made by Almaz-Antey, in service with Russia's forces since 2007.}}.\n\nWashington warned that a Russian-built radar network operating near the [[p:Lockheed Martin F-35 Lightning II|F-35]] could expose the jet's stealth secrets. Türkiye had planned to buy more than 100 F-35s, and Turkish firms made hundreds of its parts. When the first S-400 components landed near Ankara in July 2019, the Pentagon removed Türkiye from the programme within days. Congress then barred F-35 transfers until Türkiye no longer possesses the system, and in December 2020 the US imposed sanctions under the [[e:Countering America's Adversaries Through Sanctions Act]] {{note: A US law signed in August 2017 requiring sanctions on anyone doing significant business with Russia's defence or intelligence sectors.}} on Türkiye's defence procurement agency, the first use of the law against a NATO ally.\n\nAnkara tested the S-400 but has mostly kept it out of sight, while building its own Kaan fighter and turning to European suppliers. The second Trump administration has wanted a deal: in July 2026 Trump said the sanctions would come off. What has always stood in the way still does. Someone has to take the missiles, and Congress has to believe they are gone.",
+   "timeline": [
+    {
+     "when": "1952",
+     "text": "Türkiye joins [[p:NATO]], becoming the alliance's south-eastern anchor."
+    },
+    {
+     "when": "1963",
+     "text": "After the [[e:Cuban Missile Crisis]], the US withdraws its Jupiter missiles from Türkiye under an understanding with Moscow."
+    },
+    {
+     "when": "1975–1978",
+     "text": "Congress embargoes arms to Türkiye after the [[e:Turkish invasion of Cyprus]]."
+    },
+    {
+     "when": "2013–2015",
+     "text": "Türkiye picks China's HQ-9 air defence system, then drops it; US and German Patriot batteries leave its Syrian border."
+    },
+    {
+     "when": "Nov 2015 – Jul 2016",
+     "text": "Türkiye shoots down a Russian Su-24; after the [[e:2016 Turkish coup attempt]], Erdoğan reconciles with Putin."
+    },
+    {
+     "when": "2017",
+     "text": "Türkiye signs a deal worth about $2.5 billion for two Russian S-400 systems."
+    },
+    {
+     "when": "Jul 2019 – Dec 2020",
+     "text": "S-400 parts arrive; the US removes Türkiye from the F-35 programme and later sanctions its defence procurement agency under [[e:Countering America's Adversaries Through Sanctions Act|CAATSA]]."
+    },
+    {
+     "when": "1 Dec 2026",
+     "text": "Trump says Türkiye will give up the S-400s for F-35s; Ankara has not confirmed, and Congress must agree to lift the sanctions."
+    }
+   ],
+   "perspectives": [
+    {
+     "side": "Türkiye",
+     "view": "Ankara says it bought the S-400 only after allies refused to sell it air defences on fair terms and pulled their Patriots from its border. It calls its removal from the F-35 programme, which it had paid into, unjust and the sanctions an attack on its sovereignty."
+    },
+    {
+     "side": "United States",
+     "view": "Washington says it warned Ankara for years that a Russian system could not operate alongside the F-35 without risking its stealth secrets, and that the law requires sanctions. It says Türkiye can return only by fully giving up the S-400."
+    },
+    {
+     "side": "Critics of a deal",
+     "view": "Some members of Congress, together with Greece and Israel, argue that F-35s for Türkiye would reward its tilt to Moscow and shift regional military balances, and want strict, verified removal of the S-400 first."
+    }
+   ],
+   "keyTerms": [
+    {
+     "term": "S-400",
+     "meaning": "A Russian long-range surface-to-air missile system, sold abroad to China, India and Türkiye."
+    },
+    {
+     "term": "F-35 Lightning II",
+     "meaning": "A US stealth fighter built by an international partnership of allied countries and suppliers, which Türkiye belonged to until 2019."
+    },
+    {
+     "term": "CAATSA",
+     "meaning": "The [[e:Countering America's Adversaries Through Sanctions Act]] of 2017, under which the US must sanction significant purchases of Russian arms."
+    },
+    {
+     "term": "SSB",
+     "meaning": "Türkiye's defence procurement agency, the [[p:Defence Industry Agency]], sanctioned by the US in December 2020."
+    }
+   ],
+   "whyItMatters": "Lifting the F-35 ban needs proof that Türkiye no longer has the S-400, and easing the CAATSA sanctions gives Congress a review, so a deal announced at the White House still has to pass Capitol Hill, which Democrats take over in January. Watch whether Ankara confirms the deal, which country takes the missiles, and how Greece and Israel lobby against it.",
+   "readMore": [
+    {
+     "title": "The Great Unwinding: The U.S.-Turkey Arms Sales Dispute (CSIS)",
+     "url": "https://www.csis.org/analysis/great-unwinding-us-turkey-arms-sales-dispute",
+     "why": "Explains the Patriot talks, the S-400 deal and the F-35 removal step by step."
+    },
+    {
+     "title": "Turkey (Türkiye): Possible F-35 Sale and Sanctions Relief (Congressional Research Service, July 2026)",
+     "url": "https://www.everycrsreport.com/files/2026-07-14_IN12710_2941521227c8368b55f7997741b2e31df2fe95a7.html",
+     "why": "Sets out the legal conditions Congress has attached to F-35s and sanctions relief."
+    },
+    {
+     "title": "Cypriot S-300 crisis (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Cypriot_S-300_crisis",
+     "why": "A 1990s precedent: how Russian missiles bound for Cyprus were sent to a third place, Crete."
+    }
+   ],
+   "prevQuestion": "Why does China value North Korea even though Pyongyang has often defied it?",
+   "prevAnswer": "Many Chinese strategists see North Korea as a buffer that keeps US-allied forces away from China's border, and Beijing fears a collapse that could send refugees across the frontier. So it has tended to keep the regime afloat rather than use its full economic leverage, even after nuclear tests it opposed.",
+   "recallQ": "Why did Türkiye buy Russia's S-400 instead of the American Patriot system?",
+   "recallA": "Ankara wanted technology transfer and co-production that Washington would not offer with the Patriot, and it doubted allies would protect it after Patriot batteries left its Syrian border in 2015. After the 2016 coup attempt, its ties with the West worsened while it reconciled with Russia, which offered the S-400 on terms it liked."
   }
  ]
 }
