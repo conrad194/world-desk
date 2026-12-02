@@ -1337,8 +1337,8 @@
    "what": "Japan: upper-house censure motion against Education Minister Seki Yoshihiro, and whether the opposition boycott stalls the food consumption-tax cut.",
    "expected": "CDP upper-house figures, per Kyodo.",
    "checkDate": "2026-12-02",
-   "happened": "",
-   "eventId": "E-261125-22"
+   "happened": "The House of Councillors rejected the censure motion 124–120 on 27 Nov; Takaichi kept Seki and the tax-cut bill remains slowed. [nippon.com](https://www.nippon.com/en/articles/-/58121)",
+   "eventId": "E-261202-09"
   },
   {
    "id": "W-261125-07",
@@ -1857,6 +1857,46 @@
    "what": "Maldives: committee report on the Ras Malé real-estate bill, then a floor vote.",
    "expected": "National Development and Heritage Committee deadline, 7 Dec.",
    "checkDate": "2026-12-07",
+   "happened": "",
+   "eventId": ""
+  },
+  {
+   "id": "W-261202-01",
+   "dateAdded": "2026-12-02",
+   "segment": "East & Southeast Asia",
+   "what": "Malaysia: Sarawak state election, with 53 of 82 seats contested after [[p:Gabungan Parti Sarawak]] won 29 unopposed.",
+   "expected": "Election Commission sets polling for 12 Dec.",
+   "checkDate": "2026-12-13",
+   "happened": "",
+   "eventId": ""
+  },
+  {
+   "id": "W-261202-02",
+   "dateAdded": "2026-12-02",
+   "segment": "East & Southeast Asia",
+   "what": "Japan: whether the upper house passes the food consumption-tax cut before the Diet session ends, or the session is extended.",
+   "expected": "Session scheduled to end 12 Dec; CDP's Mizuoka Shunichi says an extension may be needed.",
+   "checkDate": "2026-12-13",
+   "happened": "",
+   "eventId": ""
+  },
+  {
+   "id": "W-261202-03",
+   "dateAdded": "2026-12-02",
+   "segment": "East & Southeast Asia",
+   "what": "Philippines: Vice President [[p:Sara Duterte]] testifies in her own Senate impeachment trial.",
+   "expected": "Her lawyers' manifestation says she takes the stand on 4 Dec.",
+   "checkDate": "2026-12-05",
+   "happened": "",
+   "eventId": ""
+  },
+  {
+   "id": "W-261202-04",
+   "dateAdded": "2026-12-02",
+   "segment": "East & Southeast Asia",
+   "what": "Trump–Xi meeting at the G20 summit in Miami, and whether Xi carries messages from Kim Jong Un.",
+   "expected": "RTÉ and Korea Herald report Trump is due to host Xi in mid-December.",
+   "checkDate": "2026-12-16",
    "happened": "",
    "eventId": ""
   }

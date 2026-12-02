@@ -1595,6 +1595,34 @@
    "trackRecord": "Iraqi reporter; broke detail of Macron's Baghdad–Erbil mediation, partly confirmed by the PM's office.",
    "dateAdded": "2026-12-01",
    "status": "Watch"
+  },
+  {
+   "id": "yimou-lee",
+   "name": "Yimou Lee",
+   "segment": "East & Southeast Asia",
+   "countries": "Taiwan, China",
+   "languages": "Mandarin, English",
+   "outlets": "Reuters",
+   "basedIn": "Taipei",
+   "slant": "Wire service",
+   "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/11/28/2003868536",
+   "trackRecord": "Reuters Taipei correspondent covering cross-strait military affairs; co-wrote the satellite-imagery report on PLA landing drills in Dacheng Bay.",
+   "dateAdded": "2026-12-02",
+   "status": "Watch"
+  },
+  {
+   "id": "kristine-daguno-bersamina",
+   "name": "Kristine Daguno-Bersamina",
+   "segment": "East & Southeast Asia",
+   "countries": "Philippines",
+   "languages": "Filipino, English",
+   "outlets": "Philstar",
+   "basedIn": "Manila",
+   "slant": "Mainstream daily",
+   "url": "https://www.philstar.com/headlines/2026/11/29/2573508/vp-sara-duterte-take-witness-stand-impeachment-trial-dec-4",
+   "trackRecord": "Covers the Senate and the Sara Duterte impeachment trial day to day; first to report her 4 Dec testimony filing.",
+   "dateAdded": "2026-12-02",
+   "status": "Watch"
   }
  ]
 }
