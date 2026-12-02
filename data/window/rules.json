@@ -1247,6 +1247,38 @@
    "newsLink": "https://www.business-standard.com/economy/news/govt-cuts-windfall-tax-on-diesel-atf-exports-effective-from-december-1-126113001476_1.html",
    "eventId": "E-261201-55",
    "lastChecked": "2026-12-01"
+  },
+  {
+   "id": "R-261202-01",
+   "dateLogged": "2026-12-02",
+   "place": "US",
+   "body": "Congress (Senate and House)",
+   "name": "Bipartisan American Affordability and Jobs Act (BAAJA) permitting and transmission overhaul",
+   "changes": "Speeds federal permitting, changes NEPA review and judicial challenges, adds transmission provisions and data-centre cost contributions; limits future presidents' ability to revoke permits.",
+   "affects": "Energy, transmission and data-centre developers; tribes and environmental groups; ratepayers.",
+   "stage": "Passed / final",
+   "commentDeadline": "",
+   "effectiveDate": "",
+   "officialLink": "https://www.whitehouse.gov/releases/2026/12/most-significant-bipartisan-victory-in-decades-congress-sends-landmark-permitting-reform-to-president-trumps-desk/",
+   "newsLink": "https://www.ksl.com/article/news/utah/politics/house-approves-sweeping-permitting-reform-package-sends-bipartisan-bill-to-trumps-desk/51649266",
+   "eventId": "E-261202-05",
+   "lastChecked": "2026-12-02"
+  },
+  {
+   "id": "R-261202-02",
+   "dateLogged": "2026-12-02",
+   "place": "US",
+   "body": "DEA",
+   "name": "Special registrations for telemedicine prescribing of controlled substances (final)",
+   "changes": "Creates special registrations allowing telemedicine prescribing of controlled substances; effective Jan 1, 2027 per a law-firm newsletter.",
+   "affects": "Telehealth prescribers, patients, pharmacies.",
+   "stage": "Signed / published",
+   "commentDeadline": "",
+   "effectiveDate": "2027-01-01",
+   "officialLink": "",
+   "newsLink": "https://www.hklaw.com/en/insights/publications/2026/12/holland-and-knight-health-dose-december-1-2026",
+   "eventId": "E-261202-17",
+   "lastChecked": "2026-12-02"
   }
  ]
 }
