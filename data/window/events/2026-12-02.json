@@ -360,6 +360,26 @@
    "thread": "",
    "followsUp": "",
    "notes": "Headlines only; I did not open the individual articles or FDA notices."
+  },
+  {
+   "id": "E-261202-19",
+   "dateLogged": "2026-12-02",
+   "eventDate": "2026-12-01",
+   "place": "US",
+   "domain": "Economy, business & markets",
+   "text": "Berkshire Hathaway announced that Warren Buffett, its chairman emeritus and one of the most successful investors in history, has died at 96. He stepped down as CEO at the end of 2025; Greg Abel runs the company. Buffett had pledged to give away 99% of his wealth.",
+   "tier": 1,
+   "verification": "Confirmed",
+   "reporter": "Aimee Picchi",
+   "outlet": "CBS News",
+   "language": "English",
+   "link1": "https://www.cbsnews.com/news/warren-buffett-berkshire-hathaway-dies-age-96/",
+   "link2": "https://www.businesswire.com/news/home/20261201817704/en/Berkshire-Hathaway-Announces-the-Passing-of-Warren-E.-Buffett-its-Chairman-Emeritus",
+   "archive": "",
+   "paywalled": "N",
+   "thread": "US economy and markets",
+   "followsUp": "",
+   "notes": "Also CNBC, Fox Business, ABC7."
   }
  ]
 }
