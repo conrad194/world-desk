@@ -3289,6 +3289,137 @@
      "why": "A clear encyclopedia overview of the programmes, the court fight and the legacy."
     }
    ]
+  },
+  {
+   "id": "L23",
+   "num": 23,
+   "unit": "US history",
+   "title": "The Cold War superpower",
+   "dateTaught": "2026-12-02",
+   "minutes": 12,
+   "pulledForward": false,
+   "prevQuestion": "Why does a US shutdown stop some federal work but not Social Security payments, and how does that trace back to the New Deal?",
+   "prevAnswer": "The New Deal made Social Security a contribution-funded programme paid under permanent law, so it is mandatory spending that does not need a yearly vote. Most agencies, many of them created or enlarged in the 1930s, run on discretionary appropriations, and when those lapse the agencies must stop non-essential work.",
+   "body": "Lesson 22 showed Washington taking charge of the economy in the 1930s. This lesson shows the same government taking charge of a global military alliance after 1945, and it explains why today's arguments about NATO airspace and about who may send US forces to war sound the way they do.\n\n**From ally to rival.** The United States and the Soviet Union fought on the same side in World War II, but by 1947 they had split over the future of Europe. The [#Cold War](https://en.wikipedia.org/wiki/Cold_War) that followed was never a direct war between them. It was a long contest of alliances, arms, money and ideas, fought hot only in other people's countries.\n\n**The new tools.** In March 1947 President [@Harry S. Truman](https://en.wikipedia.org/wiki/Harry_S._Truman) announced the [#Truman Doctrine](https://en.wikipedia.org/wiki/Truman_Doctrine): the US would support countries resisting communist pressure, starting with Greece and Turkey. The [#Marshall Plan](https://en.wikipedia.org/wiki/Marshall_Plan) then sent about 13 billion dollars to rebuild Western Europe. Poland's government first showed interest, then turned the offer down under pressure from [@Joseph Stalin](https://en.wikipedia.org/wiki/Joseph_Stalin). At home, the [#National Security Act of 1947](https://en.wikipedia.org/wiki/National_Security_Act_of_1947) built the permanent machinery of a superpower: a unified defence department, the CIA and the National Security Council. Like the New Deal agencies, these were created by ordinary law, not by changing the Constitution.\n\n**The alliance.** In April 1949 twelve countries signed the [#North Atlantic Treaty](https://en.wikipedia.org/wiki/North_Atlantic_Treaty) in Washington. Its Article 5 says an armed attack on one member counts as an attack on all; Article 4 lets any member call for consultations when it feels threatened. For the first time in its history, the US had tied itself to defending Europe in peacetime.\n\n> NATO's treaty was signed on 4 April 1949 in Washington, D.C. Its first Secretary General was the British general [@Lord Ismay](https://en.wikipedia.org/wiki/Hastings_Ismay,_1st_Baron_Ismay).\n\n**War without declarations.** The Constitution gives Congress the power to declare war, but the US fought the [#Korean War](https://en.wikipedia.org/wiki/Korean_War) and the [#Vietnam War](https://en.wikipedia.org/wiki/Vietnam_War) without one. Presidents leaned on their role as commander-in-chief and on broad resolutions such as the [#Gulf of Tonkin Resolution](https://en.wikipedia.org/wiki/Gulf_of_Tonkin_Resolution) of 1964. After Vietnam, Congress tried to take power back with the [#War Powers Resolution](https://en.wikipedia.org/wiki/War_Powers_Resolution) of 1973, passed over President [@Richard Nixon](https://en.wikipedia.org/wiki/Richard_Nixon)'s veto (the override from Lesson 7). It requires the president to report to Congress and to withdraw forces within 60 days unless Congress approves. Presidents of both parties have argued it is partly unconstitutional, and its force is still disputed.\n\n**Poland on the other side.** Poland ended the war inside the Soviet sphere, ruled by a communist party with Soviet troops on its soil. In 1955 the Soviet bloc's answer to NATO was signed in Poland's own capital: the [#Warsaw Pact](https://en.wikipedia.org/wiki/Warsaw_Pact). Polish soldiers trained to fight the very alliance Poland would join in 1999. Lessons 30 to 32 tell how that changed.\n\n> The Warsaw Pact was signed in Warsaw on 14 May 1955 and formally dissolved in July 1991.\n\n**India refusing to choose.** India became independent just as the Cold War began, and [@Jawaharlal Nehru](https://en.wikipedia.org/wiki/Jawaharlal_Nehru) refused to join either bloc. He helped lead the [#Bandung Conference](https://en.wikipedia.org/wiki/Bandung_Conference) of Asian and African states in 1955 and then the [#Non-Aligned Movement](https://en.wikipedia.org/wiki/Non-Aligned_Movement). Washington, meanwhile, armed India's rival Pakistan as a Cold War ally. That pushed India towards Moscow, which became its main arms supplier, and in 1971 the two signed the [#Indo-Soviet Treaty of Friendship and Cooperation](https://en.wikipedia.org/wiki/Indo-Soviet_Treaty_of_Friendship_and_Cooperation). Indian governments call this non-alignment; many Western historians see a tilt towards Moscow. Both readings appear in the literature.\n\n> The Non-Aligned Movement was founded at a summit in Belgrade in September 1961, hosted by Yugoslavia's [@Josip Broz Tito](https://en.wikipedia.org/wiki/Josip_Broz_Tito).\n\n**How it ended.** The [#Revolutions of 1989](https://en.wikipedia.org/wiki/Revolutions_of_1989), which began with Poland's partly free election that June, broke the Soviet bloc, and the [#Dissolution of the Soviet Union](https://en.wikipedia.org/wiki/Dissolution_of_the_Soviet_Union) in 1991 left the US as the only superpower. The tools it built after 1947, from NATO's Article 5 to the fight over war powers, are still the ones in use.",
+   "comparison": [
+    {
+     "aspect": "Cold War alignment",
+     "US": "Led the Western bloc through NATO (1949)",
+     "Poland": "Soviet satellite in the [#Warsaw Pact](https://en.wikipedia.org/wiki/Warsaw_Pact)",
+     "India": "Non-aligned; leaned towards Moscow after the [#Indo-Soviet Treaty of Friendship and Cooperation](https://en.wikipedia.org/wiki/Indo-Soviet_Treaty_of_Friendship_and_Cooperation)"
+    },
+    {
+     "aspect": "Alliance founded",
+     "US": "[#North Atlantic Treaty](https://en.wikipedia.org/wiki/North_Atlantic_Treaty), Washington, 1949",
+     "Poland": "Warsaw Pact, signed in Warsaw, 1955",
+     "India": "[#Non-Aligned Movement](https://en.wikipedia.org/wiki/Non-Aligned_Movement), Belgrade, 1961"
+    },
+    {
+     "aspect": "Main patron or rival",
+     "US": "Rival: the Soviet Union",
+     "Poland": "Patron: the Soviet Union, with Soviet troops in Poland until 1993",
+     "India": "Soviet arms supplier; US backed rival Pakistan"
+    },
+    {
+     "aspect": "Who decides on using force",
+     "US": "Congress declares war; president commands; [#War Powers Resolution](https://en.wikipedia.org/wiki/War_Powers_Resolution) (1973)",
+     "Poland": "In practice set by the Soviet-led bloc; today the Sejm and president decide",
+     "India": "Union cabinet decides; Parliament has no formal war vote"
+    },
+    {
+     "aspect": "Where it turned hot",
+     "US": "[#Korean War](https://en.wikipedia.org/wiki/Korean_War) and [#Vietnam War](https://en.wikipedia.org/wiki/Vietnam_War)",
+     "Poland": "Polish troops took part in the [#Warsaw Pact invasion of Czechoslovakia](https://en.wikipedia.org/wiki/Warsaw_Pact_invasion_of_Czechoslovakia) (1968)",
+     "India": "[#India–Pakistan war of 1971](https://en.wikipedia.org/wiki/India–Pakistan_war_of_1971)"
+    }
+   ],
+   "keyTerms": [
+    {
+     "term": "Containment",
+     "meaning": "The US strategy of stopping Soviet expansion, announced in the [#Truman Doctrine](https://en.wikipedia.org/wiki/Truman_Doctrine) of 1947."
+    },
+    {
+     "term": "Article 5",
+     "meaning": "The NATO treaty clause that treats an armed attack on one member as an attack on all. It has been invoked once, after the [#September 11 attacks](https://en.wikipedia.org/wiki/September_11_attacks) in 2001."
+    },
+    {
+     "term": "Article 4",
+     "meaning": "The NATO clause letting any member request consultations when its territory, independence or security is threatened."
+    },
+    {
+     "term": "Układ Warszawski (Warsaw Pact)",
+     "meaning": "The Soviet-led military alliance of 1955–1991; Poland was a member."
+    },
+    {
+     "term": "Gutnirpekshata (non-alignment)",
+     "meaning": "India's policy, under [@Jawaharlal Nehru](https://en.wikipedia.org/wiki/Jawaharlal_Nehru), of joining neither Cold War bloc."
+    },
+    {
+     "term": "War powers",
+     "meaning": "The split between Congress's power to declare war and the president's role as commander-in-chief, regulated since 1973 by the War Powers Resolution."
+    }
+   ],
+   "example": "**The fleet in the Bay of Bengal, 1971.** When India went to war with Pakistan in December 1971 over East Pakistan, which became Bangladesh, President [@Richard Nixon](https://en.wikipedia.org/wiki/Richard_Nixon) and his adviser [@Henry Kissinger](https://en.wikipedia.org/wiki/Henry_Kissinger) sided with Pakistan, a Cold War ally and their secret channel to China. Months earlier, Prime Minister [@Indira Gandhi](https://en.wikipedia.org/wiki/Indira_Gandhi) had signed a friendship treaty with Moscow. On 15 December a US naval group led by the carrier USS Enterprise entered the Bay of Bengal. Washington said it was there to help evacuate people; India read it as pressure. Soviet warships followed the US ships into the Indian Ocean. Pakistan's forces in the east surrendered on 16 December. The episode, during the [#India–Pakistan war of 1971](https://en.wikipedia.org/wiki/India–Pakistan_war_of_1971), shaped Indian distrust of Washington for a generation and is still cited in Delhi today.",
+   "inTheNews": "Before the NATO foreign ministers' meeting, [@Marco Rubio](https://en.wikipedia.org/wiki/Marco_Rubio) said any country may shoot down threats in its airspace, while [@Donald Tusk](https://en.wikipedia.org/wiki/Donald_Tusk) told Polish commanders to do so: that is the NATO frame built in 1949, with Poland now on the Western side. In Washington, Democrats want the Dec 11 funding bill to bar offensive force against Iran without authorisation, the same war-powers fight Congress began in 1973.",
+   "newsEvents": [
+    "E-261202-39",
+    "E-261202-21",
+    "E-261202-07"
+   ],
+   "check": [
+    {
+     "q": "Why can Congress's Dec 11 funding bill be used to limit a war, even though the president is commander-in-chief?",
+     "options": [
+      "Because the War Powers Resolution lets Congress fire generals",
+      "Because Congress controls both the power to declare war and the money, and can attach conditions to spending",
+      "Because NATO requires a congressional vote for any US action",
+      "Because the Supreme Court must approve all military funding"
+     ],
+     "answer": 1,
+     "explain": "Since Korea and Vietnam showed presidents could fight without declarations, Congress's strongest remaining lever is the purse, backed by the 1973 War Powers Resolution."
+    },
+    {
+     "q": "Which statement best describes Poland's Cold War position compared with today?",
+     "options": [
+      "Neutral then, NATO member now",
+      "Warsaw Pact member then, NATO member since 1999",
+      "NATO founding member then and now",
+      "Non-aligned like India throughout"
+     ],
+     "answer": 1,
+     "explain": "Poland was a Soviet satellite and the Warsaw Pact was even signed in Warsaw; it joined NATO in 1999, so its soldiers now defend the alliance they once trained to fight."
+    },
+    {
+     "q": "Why did non-aligned India end up close to the Soviet Union by 1971?",
+     "options": [
+      "It joined the Warsaw Pact in 1955",
+      "The US armed Pakistan, so India turned to Moscow for weapons and diplomatic backing",
+      "Nehru was a member of the Soviet Communist Party",
+      "The Marshall Plan excluded Asia"
+     ],
+     "answer": 1,
+     "explain": "US support for Pakistan pushed India towards Moscow, which became its main arms supplier and signed a friendship treaty with it in 1971, although India never formally joined a bloc."
+    }
+   ],
+   "recallQ": "What do NATO's Article 4 and Article 5 each allow, and which one fits a missile crossing into Polish airspace without causing an attack?",
+   "recallA": "Article 4 lets any member call for consultations when it feels threatened; Article 5 treats an armed attack on one member as an attack on all. A stray missile or drone that threatens but does not clearly attack usually leads to Article 4 consultations, as Poland's past requests have shown, while Article 5 has been invoked only once, after 9/11.",
+   "readMore": [
+    {
+     "title": "North Atlantic Treaty Organization (NATO), 1949",
+     "url": "https://history.state.gov/milestones/1945-1952/nato",
+     "why": "The US State Department historian's account of why and how the alliance was founded."
+    },
+    {
+     "title": "Cold War",
+     "url": "https://www.britannica.com/event/Cold-War",
+     "why": "An encyclopedia overview of the whole conflict from 1945 to 1991."
+    },
+    {
+     "title": "Task Force 74",
+     "url": "https://en.wikipedia.org/wiki/Task_Force_74",
+     "why": "Detail on the 1971 Bay of Bengal episode in the example."
+    }
+   ]
   }
  ]
 }
