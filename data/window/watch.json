@@ -2854,9 +2854,9 @@
    "dateAdded": "2026-11-27",
    "place": "Poland",
    "domain": "Politics & government",
-   "what": "If the abortion bill is vetoed, Sejm Marshal Czarzasty asks the Constitutional Tribunal for an interpretation Update (Nov 28): the abortion bills are still undecided; a decision is expected by Mon Nov 30 (Łoboda, TVN24). Update (Nov 29): no veto yet, so Czarzasty's Tribunal request has not been triggered; the President's decision is expected by about Nov 30 (https://www.rmf24.pl/regiony/warszawa/news-marsz-kobiet-w-warszawie-nie-mamy-prawa-do-decydowania-o-sob,nIdn,1028120). Update (Dec 1): The veto happened on Nov 30. Czarzasty says a 'first motion' to the Tribunal (Art. 191, on Art. 152 of the Criminal Code) is ready, with details on Dec 1 at 12:00. Kotula says it will be sent on Tuesday. Filing is not yet confirmed (TVN24: https://tvn24.pl/polska/weto-prezydenta-wobec-prawa-aborcyjnego-marszalek-sejmu-wlodzimierz-czarzasty-zapowiada-wniosek-do-trybunalu-konstytucyjnego-st9365328).",
+   "what": "If the abortion bill is vetoed, Sejm Marshal Czarzasty asks the Constitutional Tribunal for an interpretation Update (Nov 28): the abortion bills are still undecided; a decision is expected by Mon Nov 30 (Łoboda, TVN24). Update (Nov 29): no veto yet, so Czarzasty's Tribunal request has not been triggered; the President's decision is expected by about Nov 30 (https://www.rmf24.pl/regiony/warszawa/news-marsz-kobiet-w-warszawie-nie-mamy-prawa-do-decydowania-o-sob,nIdn,1028120). Update (Dec 1): The veto happened on Nov 30. Czarzasty says a 'first motion' to the Tribunal (Art. 191, on Art. 152 of the Criminal Code) is ready, with details on Dec 1 at 12:00. Kotula says it will be sent on Tuesday. Filing is not yet confirmed (TVN24: https://tvn24.pl/polska/weto-prezydenta-wobec-prawa-aborcyjnego-marszalek-sejmu-wlodzimierz-czarzasty-zapowiada-wniosek-do-trybunalu-konstytucyjnego-st9365328). Update (Dec 2): Czarzasty announced two Art. 191 motions to be filed 'in December'; Tusk is preparing a separate government motion (RMF24, naTemat). None filed yet.",
    "expected": "Czarzasty (Nov 26)",
-   "checkDate": "2026-12-02",
+   "checkDate": "2026-12-31",
    "happened": "",
    "eventId": "E-261127-14"
   },
@@ -3121,7 +3121,7 @@
    "what": "Uncontrolled re-entry of the Chinese ZQ-2E upper stage (window Nov 30 14:17 to Dec 1 11:09 Polish time): whether its track crosses Poland and whether any debris is found Update (Dec 1): POLSA's Nov 30 update set the window at Nov 30 18:33 to Dec 1 00:15, with the nominal point over the Arctic and a pass over Poland around 18:37. No confirmed re-entry location or debris report found by Dec 1 morning (TVN24 Meteo).",
    "expected": "POLSA communiqué, Nov 29",
    "checkDate": "2026-12-02",
-   "happened": "",
+   "happened": "POLSA predicted the stage would pass over Poland at about 18:37 on Nov 30, at the start of the re-entry window, with the nominal re-entry over the Arctic; a later TVN24 headline says it re-entered over Siberia. No debris in Poland has been reported ([TVN24](https://tvn24.pl/tvnmeteo/nauka/zhuque-2e-okno-sie-zaweza-kiedy-chinska-rakieta-wejdzie-w-atmosfere-st9361398)).",
    "eventId": "E-261130-18"
   },
   {
@@ -3332,6 +3332,17 @@
    "checkDate": "2026-12-10",
    "happened": "",
    "eventId": "E-261202-04"
+  },
+  {
+   "id": "W-261202-05",
+   "dateAdded": "2026-12-02",
+   "place": "Poland",
+   "domain": "Economy, business & markets",
+   "what": "MPC rate decision on Dec 2 (sitting with two vacant seats) and Glapiński's press conference on Dec 3",
+   "expected": "All 20 economists surveyed by Parkiet/Rzeczpospolita expect a hold at 3.75%",
+   "checkDate": "2026-12-03",
+   "happened": "",
+   "eventId": "E-261202-22"
   }
  ]
 }
