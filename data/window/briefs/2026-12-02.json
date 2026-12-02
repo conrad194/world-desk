@@ -1,0 +1,1014 @@
+{
+ "date": "2026-12-02",
+ "top5": [
+  {
+   "text": "India's Lok Sabha passed the 850-seat delimitation and women's quota amendment 363–166. The Rajya Sabha debates it today.",
+   "place": "India",
+   "links": [
+    {
+     "label": "The News Minute",
+     "url": "https://www.thenewsminute.com/news/delimitation-bills-clear-lok-sabha-hurdle-head-to-rajya-sabha"
+    }
+   ]
+  },
+  {
+   "text": "Tusk and Czarzasty will take the abortion fight to the Constitutional Tribunal after Nawrocki's vetoes.",
+   "place": "Poland",
+   "links": [
+    {
+     "label": "RMF24",
+     "url": "https://www.rmf24.pl/fakty/polityka/news-aborcja-w-polsce-czarzasty-sklada-wnioski-do-tk-po-wetach-pr,nIdn,1028376"
+    }
+   ]
+  },
+  {
+   "text": "Rubio says any country may shoot down threats in its airspace; Tusk told Polish commanders to do just that.",
+   "place": "US–Poland",
+   "links": [
+    {
+     "label": "Reuters via The Star",
+     "url": "https://www.thestar.com.my/news/world/2026/12/02/any-country-with-a-threat-in-its-airspace-has-a-right-to-knock-it-down-says-rubio"
+    }
+   ]
+  },
+  {
+   "text": "Congress cleared the BAAJA permitting overhaul; Schumer kept the Democratic leadership. Warren Buffett died at 96.",
+   "place": "US",
+   "links": [
+    {
+     "label": "KSL",
+     "url": "https://www.ksl.com/article/news/utah/politics/house-approves-sweeping-permitting-reform-package-sends-bipartisan-bill-to-trumps-desk/51649266"
+    }
+   ]
+  },
+  {
+   "text": "Smog is back in frozen Kraków: air quality 'unhealthy' this morning, with no free-transit day announced.",
+   "place": "Kraków",
+   "links": [
+    {
+     "label": "WAQI",
+     "url": "https://aqicn.org/city/krakow/"
+    }
+   ]
+  }
+ ],
+ "places": {
+  "US": [
+   {
+    "id": "E-261202-19",
+    "domain": "Economy, business & markets",
+    "text": "**Warren Buffett has died at 96**, Berkshire Hathaway announced. Greg Abel has run the company since he stepped down at the end of 2025.",
+    "tier": 1,
+    "verification": "Confirmed",
+    "thread": "US economy and markets",
+    "links": [
+     {
+      "label": "CBS News",
+      "url": "https://www.cbsnews.com/news/warren-buffett-berkshire-hathaway-dies-age-96/"
+     },
+     {
+      "label": "Second source",
+      "url": "https://www.businesswire.com/news/home/20261201817704/en/Berkshire-Hathaway-Announces-the-Passing-of-Warren-E.-Buffett-its-Chairman-Emeritus"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261202-05",
+    "domain": "Environment, energy & disasters",
+    "text": "**House passed the BAAJA permitting overhaul 249-176**, clearing it for Trump's signature; most Democrats opposed.",
+    "tier": 1,
+    "verification": "Confirmed",
+    "thread": "Federal permitting overhaul",
+    "links": [
+     {
+      "label": "KSL (vote count); White House release",
+      "url": "https://www.ksl.com/article/news/utah/politics/house-approves-sweeping-permitting-reform-package-sends-bipartisan-bill-to-trumps-desk/51649266"
+     },
+     {
+      "label": "Second source",
+      "url": "https://www.whitehouse.gov/releases/2026/12/most-significant-bipartisan-victory-in-decades-congress-sends-landmark-permitting-reform-to-president-trumps-desk/"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261202-01",
+    "domain": "Politics & government",
+    "text": "**Schumer beat Van Hollen 38-12** (reported tally) in the Senate Democrats' secret-ballot leadership vote and will lead the new majority in January.",
+    "tier": 1,
+    "verification": "Confirmed",
+    "thread": "2026 US midterms",
+    "links": [
+     {
+      "label": "ABC News",
+      "url": "https://abcnews.com/Politics/senate-majority-leader-election-schumer-van-hollen-test/story?id=138536604"
+     },
+     {
+      "label": "Second source",
+      "url": "https://www.foxnews.com/politics/battle-lines-form-among-senate-democrats-after-rare-contested-leadership-vote"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261202-02",
+    "domain": "Technology, AI & cyber",
+    "text": "**Huang's 12-hour House interview** left Republican chairs Mast and Moolenaar critical; Huang denied knowing of chip diversion by Megaspeed.",
+    "tier": 1,
+    "verification": "Confirmed",
+    "thread": "Nvidia leadership crisis",
+    "links": [
+     {
+      "label": "Sentinel Colorado (AP)",
+      "url": "https://sentinelcolorado.com/nation-world/nation/nvidias-jensen-huang-wraps-marathon-12-hour-interview-but-leaves-lawmakers-frustrated/"
+     },
+     {
+      "label": "Second source",
+      "url": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261202-07",
+    "domain": "Politics & government",
+    "text": "**Dec 11 funding fight centres on Iran war limits**: Democrats offer Pentagon restocking money if offensive force needs authorisation; Cole opposes, Thune open.",
+    "tier": 1,
+    "verification": "Reported",
+    "thread": "US–Iran war and negotiations",
+    "links": [
+     {
+      "label": "The Fiscal Times",
+      "url": "https://www.thefiscaltimes.com/2026/12/01/Dems-Prepare-Government-Funding-Plan-Restricts-Iran-War"
+     },
+     {
+      "label": "Second source",
+      "url": "https://www.ibtimes.co.uk/congress-shutdown-deadline-iran-war-funding-dispute-1836057"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261202-06",
+    "domain": "Politics & government",
+    "text": "**House passed Epstein Files Transparency Act II, 419-4**; it now goes to the Senate, where one objection could stall it.",
+    "tier": 1,
+    "verification": "Confirmed",
+    "thread": "",
+    "links": [
+     {
+      "label": "LA Times Now / ABC News",
+      "url": "https://latimesnow.com/2026/12/01/house-overwhelmingly-passes-new-bill-on-epstein-files/"
+     },
+     {
+      "label": "Second source",
+      "url": "https://abcnews.com/US/house-vote-2nd-epstein-files-transparency-bill-seeking/story?id=138559138"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261202-12",
+    "domain": "Defense, security & crime",
+    "text": "**IRGC claims a third tanker hit a mine in Hormuz** and says it will break the US blockade; CENTCOM reports 4,000+ ships escorted through.",
+    "tier": 1,
+    "verification": "Claimed",
+    "thread": "US–Iran war and negotiations",
+    "links": [
+     {
+      "label": "ABC News live updates / Yahoo News",
+      "url": "https://abcnews.com/International/live-updates/iran-live-updates-centcom-claims-strike-iranian-minelaying/?id=138525913&entryId=138527111"
+     },
+     {
+      "label": "Second source",
+      "url": "https://www.yahoo.com/news/world/articles/iran-carry-plan-break-u-143258320.html"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261202-04",
+    "domain": "Politics & government",
+    "text": "**Senate Banking chair Tim Scott threatens to subpoena Lutnick** over Nvidia chip exports; Huang's Senate hearing is now reported for Dec 10.",
+    "tier": 2,
+    "verification": "Confirmed",
+    "thread": "Nvidia leadership crisis",
+    "links": [
+     {
+      "label": "WSLS (AP)",
+      "url": "https://www.wsls.com/business/2026/12/02/gop-senate-chair-floats-subpoena-after-lutnick-backs-out-of-appearance-on-nvidia-china-chip-exports/"
+     },
+     {
+      "label": "Second source",
+      "url": "https://www.ksat.com/business/2026/12/02/gop-senate-chair-floats-subpoena-after-lutnick-backs-out-of-appearance-on-nvidia-china-chip-exports/"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261202-08",
+    "domain": "Law, courts & regulation",
+    "text": "**DOJ appealed the stay of Nidal Hasan's execution** to the Tenth Circuit; his lawyers oppose. The Dec 3 date stands only if the court vacates the stay.",
+    "tier": 2,
+    "verification": "Confirmed",
+    "thread": "",
+    "links": [
+     {
+      "label": "JNS / Yahoo News",
+      "url": "https://www.jns.org/news/u-s-news/trump-admin-appeals-decision-of-federal-court-temporarily-halting-execution-of-fort-hood-shooter"
+     },
+     {
+      "label": "Second source",
+      "url": "https://www.yahoo.com/news/us/articles/fort-hood-shooter-nidal-hasan-003402057.html"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261202-09",
+    "domain": "Health, medicine & food safety",
+    "text": "**CDC now counts 12 measles deaths in 2026** (states count at least 15) on 6,039 cases.",
+    "tier": 2,
+    "verification": "Reported",
+    "thread": "US measles resurgence",
+    "links": [
+     {
+      "label": "WSAU (wire)",
+      "url": "https://wsau.com/2026/12/01/us-cdc-reports-12-measles-related-deaths-in-2026/"
+     }
+    ],
+    "paywalled": false
+   }
+  ],
+  "Poland": [
+   {
+    "id": "E-261202-20",
+    "domain": "Law, courts & regulation",
+    "text": "**Two routes to the Tribunal:** Czarzasty will file two abortion motions in December; Tusk ordered a separate government motion to restore the pre-2020 'compromise'. Neither is filed yet.",
+    "tier": 1,
+    "verification": "Confirmed",
+    "thread": "Poland abortion law",
+    "links": [
+     {
+      "label": "RMF24",
+      "url": "https://www.rmf24.pl/fakty/polityka/news-aborcja-w-polsce-czarzasty-sklada-wnioski-do-tk-po-wetach-pr,nIdn,1028376"
+     },
+     {
+      "label": "Second source",
+      "url": "https://natemat.pl/677602,tusk-nie-sklada-broni-po-wecie-ws-ustawy-aborcyjnej-mam-prawo-i-obowiazek"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261202-21",
+    "domain": "Defense, security & crime",
+    "text": "Tusk told commanders not to hesitate to **shoot down objects violating Polish airspace** after Russia's strike on Kyiv; the army saw no violation.",
+    "tier": 1,
+    "verification": "Confirmed",
+    "thread": "Russian missiles and drones over Poland",
+    "links": [
+     {
+      "label": "Interia",
+      "url": "https://wydarzenia.interia.pl/kraj/news-ukraincy-mnie-uprzedzali-tusk-wydal-polecenie-wicepremierowi,nId,23581752"
+     },
+     {
+      "label": "Second source",
+      "url": "https://radomsko24.pl/wojsko-obrona-powietrzna-w-standardowej-dzialalnosci-nie-zaobserwowano-naruszenia-przestrzeni-52127"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261202-22",
+    "domain": "Economy, business & markets",
+    "text": "The MPC decides today **with two seats empty**; all 20 economists polled by Parkiet expect a hold at 3.75%.",
+    "tier": 2,
+    "verification": "Reported",
+    "thread": "Poland monetary policy and NBP",
+    "links": [
+     {
+      "label": "Parkiet",
+      "url": "https://www.parkiet.com/gospodarka-krajowa/art45569301-okrojona-rpp-zdecyduje-o-stopach-procentowych-na-jakiej-decyzji-sie-skonczy"
+     },
+     {
+      "label": "Second source",
+      "url": "https://finwire.pl/artykuly/decyzja-rpp-2-grudnia-2026-prognoza"
+     }
+    ],
+    "paywalled": true
+   },
+   {
+    "id": "E-261202-24",
+    "domain": "Politics & government",
+    "text": "The Sejm debated the **Pegasus report behind closed doors**; PiS walked out.",
+    "tier": 2,
+    "verification": "Single-source",
+    "thread": "President–government conflict in Poland",
+    "links": [
+     {
+      "label": "TVN24",
+      "url": "https://tvn24.pl/polska/szesc-rzeczy-ktore-warto-dzis-wiedziec-najwazniejsze-informacje-2-grudnia-2026-roku-st9367422"
+     }
+    ],
+    "paywalled": false
+   }
+  ],
+  "Kraków": [
+   {
+    "id": "E-261202-29",
+    "domain": "Environment, energy & disasters",
+    "text": "**Smog is back:** Kraków's air hit 'unhealthy' (AQI 186, PM2.5) early today. No free-transit day announced yet.",
+    "tier": 1,
+    "verification": "Single-source",
+    "thread": "",
+    "links": [
+     {
+      "label": "WAQI (aqicn.org)",
+      "url": "https://aqicn.org/city/krakow/"
+     },
+     {
+      "label": "Second source",
+      "url": "https://cowkrakowie.pl/2026/12/smog-w-krakowie-kiedy-mieszkancy-moga-jezdzic-komunikacja-miejska-za-darmo"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261202-30",
+    "domain": "Health, medicine & food safety",
+    "text": "Narutowicz Hospital asks the city for **61m zł in 2027** plus cover for an 18.6m zł loss; City Hall makes no promise.",
+    "tier": 2,
+    "verification": "Reported",
+    "thread": "Kraków city finances and the 2027 budget",
+    "links": [
+     {
+      "label": "LoveKraków",
+      "url": "https://lovekrakow.pl/szpital-narutowicza-liczy-na-miliony-z-miejskiej-kasy-jest-odpowiedz-magistratu"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261202-34",
+    "domain": "Defense, security & crime",
+    "text": "Main Square attack probe: partial access to the attacker's phone, ~250 witnesses heard; **possible foreign inspiration** is being examined.",
+    "tier": 2,
+    "verification": "Single-source",
+    "thread": "Kraków Main Square shooting",
+    "links": [
+     {
+      "label": "TVN24",
+      "url": "https://tvn24.pl/polska/szesc-rzeczy-ktore-warto-dzis-wiedziec-najwazniejsze-informacje-2-grudnia-2026-roku-st9367422"
+     }
+    ],
+    "paywalled": false
+   }
+  ],
+  "India": [
+   {
+    "id": "E-261202-35",
+    "domain": "Politics & government",
+    "text": "**Lok Sabha passed the 850-seat delimitation and women's quota amendment, 363–166**, reversing April's defeat. DMK and NCP(SP) votes, cross-voting and absences made the difference.",
+    "tier": 1,
+    "verification": "Confirmed",
+    "thread": "Delimitation and women's reservation amendment",
+    "links": [
+     {
+      "label": "The News Minute",
+      "url": "https://www.thenewsminute.com/news/delimitation-bills-clear-lok-sabha-hurdle-head-to-rajya-sabha"
+     },
+     {
+      "label": "Second source",
+      "url": "https://www.prabhatkhabar.com/national/delimitation-bill-dmk-sharad-pawar-support-despite-number-crunch-how-passed-lok-sabha"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261202-36",
+    "domain": "Politics & government",
+    "text": "Opposition leaders **allege threats and bribes** around the vote; Sule denied Rahul Gandhi's account. No claim has been substantiated.",
+    "tier": 2,
+    "verification": "Claimed",
+    "thread": "Delimitation and women's reservation amendment",
+    "links": [
+     {
+      "label": "The Wire",
+      "url": "https://m.thewire.in/article/politics/modi-govts-delimitation-bill-clears-lok-sabha-under-cloud-of-threatened-purchased-mps"
+     },
+     {
+      "label": "Second source",
+      "url": "https://www.aajtak.in/india/news/story/delimitation-bill-2026-live-updates-parliament-special-session-india-rajya-sabha-ntc-pvp-aktw-2711908-2026-12-02"
+     }
+    ],
+    "paywalled": false
+   }
+  ]
+ },
+ "city": [
+  {
+   "kind": "Air quality",
+   "text": "Unhealthy: AQI 186 (PM2.5) at 04:00 today per WAQI, unvalidated. No free-transit day announced; limit time outdoors.",
+   "link": "https://aqicn.org/city/krakow/"
+  },
+  {
+   "kind": "Weather",
+   "text": "IMGW level-1 frost warning for Małopolska until 09:00 Thu; lows near -20°C locally overnight. Expect icy pavements.",
+   "link": "https://www.rmf24.pl/fakty/pogoda/news-mroz-do-minus-20-st-c-imgw-wydal-ostrzezenia,nIdn,1028548"
+  },
+  {
+   "kind": "Transit",
+   "text": "From Sat Dec 5, more trams on weekends and public holidays, with 10-minute intervals on some lines and new lines added (city announcement; check MPK for line numbers).",
+   "link": "https://krakow.pl/aktualnosci/347632,1912,komunikat,wiecej_tramwajow_w_weekendy_i_swieta__zmiany_od_5_grudnia.html"
+  },
+  {
+   "kind": "Transit",
+   "text": "Trams are not yet back on ul. Karmelicka; the city now says they return in the second half of March 2027.",
+   "link": "https://krakow.pl/aktualnosci/348085,1912,komunikat,na_przebudowana_ul__karmelicka_tramwaje_wroca_w_drugiej_polowie_marca.html"
+  },
+  {
+   "kind": "Closure",
+   "text": "Ul. Kozienicka (Dębniki): resurfacing works until Dec 11.",
+   "link": "https://krakow.pl/dzielnica_viii_debniki/347692,2322,komunikat,remont_nawierzchni_na_ul__kozienickiej__prace_potrwaja_do_11_grudnia.html"
+  },
+  {
+   "kind": "Closure",
+   "text": "Ul. Imielna (Bieżanów-Prokocim): repairs, with the road closed to traffic during the day.",
+   "link": "https://krakow.pl/dzielnica_xii_biezanow-prokocim/347689,2326,komunikat,remont_ul__imielnej__w_ciagu_dnia_droga_bedzie_zamykana_dla_ruchu.html"
+  }
+ ],
+ "relations": {
+  "US–Poland": [
+   {
+    "id": "E-261202-39",
+    "domain": "Foreign relations",
+    "text": "**Rubio backs shoot-downs:** any country may down threats in its airspace, he said; the US Europe posture review, key to a permanent base in Poland, is due 'soon'.",
+    "tier": 1,
+    "verification": "Confirmed",
+    "thread": "Permanent US base in Poland",
+    "links": [
+     {
+      "label": "Reuters (via The Star)",
+      "url": "https://www.thestar.com.my/news/world/2026/12/02/any-country-with-a-threat-in-its-airspace-has-a-right-to-knock-it-down-says-rubio"
+     },
+     {
+      "label": "Second source",
+      "url": "https://tvn24.pl/polska/szesc-rzeczy-ktore-warto-dzis-wiedziec-najwazniejsze-informacje-2-grudnia-2026-roku-st9367422"
+     }
+    ],
+    "paywalled": false
+   }
+  ],
+  "US–India": [
+   {
+    "id": "E-261202-41",
+    "domain": "Trade & tariffs",
+    "text": "MEA says the **India–US trade deal is 'at an advanced stage'**; a lobby group's adviser floats an announcement around the Dec 14–15 G20. No date confirmed.",
+    "tier": 2,
+    "verification": "Confirmed",
+    "thread": "India–US trade deal",
+    "links": [
+     {
+      "label": "Nation Press (IANS)",
+      "url": "https://www.nationpress.com/national/india-us-trade-deal-nears-finish-line-mea"
+     },
+     {
+      "label": "Second source",
+      "url": "https://telanganatoday.com/india-us-trade-deal-announcement-likely-during-g20-summit"
+     }
+    ],
+    "paywalled": false
+   }
+  ],
+  "Poland–India": [],
+  "US–Poland–India": []
+ },
+ "rules": [
+  {
+   "id": "R-261127-01",
+   "name": "Constitution (132nd Amendment) Bill and Delimitation (Second) Bill, 2026 (revised women's reservation package)",
+   "place": "India",
+   "body": "Union Government / Parliament",
+   "stage": "Proposed",
+   "changes": "Raises the Lok Sabha to 850 seats (815 from states, 35 from UTs) by raising every state's and UT's seats by 50%, freezes seat shares until 2051, lets state assemblies grow to 650 seats, and starts the one-third women's quota after the first delimitation.",
+   "affects": "All voters and states; shifts seats between states; brings women's reservation into the 2029 Lok Sabha election.",
+   "effectiveDate": "",
+   "commentDeadline": "",
+   "officialLink": "",
+   "newsLink": "https://www.businesstoday.in/india/story/parliament-reconvenes-for-special-sitting-today-centre-seeks-numbers-for-delimitation-other-bills-570167-2026-11-30"
+  },
+  {
+   "id": "R-261202-01",
+   "name": "Bipartisan American Affordability and Jobs Act (BAAJA) permitting and transmission overhaul",
+   "place": "US",
+   "body": "Congress (Senate and House)",
+   "stage": "Passed / final",
+   "changes": "Speeds federal permitting, changes NEPA review and judicial challenges, adds transmission provisions and data-centre cost contributions; limits future presidents' ability to revoke permits.",
+   "affects": "Energy, transmission and data-centre developers; tribes and environmental groups; ratepayers.",
+   "effectiveDate": "",
+   "commentDeadline": "",
+   "officialLink": "https://www.whitehouse.gov/releases/2026/12/most-significant-bipartisan-victory-in-decades-congress-sends-landmark-permitting-reform-to-president-trumps-desk/",
+   "newsLink": "https://www.ksl.com/article/news/utah/politics/house-approves-sweeping-permitting-reform-package-sends-bipartisan-bill-to-trumps-desk/51649266"
+  },
+  {
+   "id": "R-261202-02",
+   "name": "Special registrations for telemedicine prescribing of controlled substances (final)",
+   "place": "US",
+   "body": "DEA",
+   "stage": "Signed / published",
+   "changes": "Creates special registrations allowing telemedicine prescribing of controlled substances; effective Jan 1, 2027 per a law-firm newsletter.",
+   "affects": "Telehealth prescribers, patients, pharmacies.",
+   "effectiveDate": "2027-01-01",
+   "commentDeadline": "",
+   "officialLink": "",
+   "newsLink": "https://www.hklaw.com/en/insights/publications/2026/12/holland-and-knight-health-dose-december-1-2026"
+  }
+ ],
+ "deepDive": {
+  "domain": "Health, medicine & food safety",
+  "title": "Measles, food labels and hospital money",
+  "body": "**Measles keeps climbing in the US.** CDC's Dec 1 update counts 12 measles deaths this year on 6,039 cases. That figure uses death-certificate data and lags the states' own tallies of at least 15 ([WSAU](https://wsau.com/2026/12/01/us-cdc-reports-12-measles-related-deaths-in-2026/)). Wisconsin reported its fourth death, an infant born with congenital measles, and 1,143 cases ([Wisconsin DHS](https://www.dhs.wisconsin.gov/news/releases/120126.htm)). The FDA, meanwhile, gets its third leader in weeks when Sara Brenner becomes acting commissioner on Dec 4.\n\n**India's top court forces tougher food labels.** The Supreme Court's Nov 26 ruling, now being widely read, orders FSSAI to require a separate warning hexagon for each of high fat, high sugar and high salt. The thresholds must be based on total sugars and saturated fat, not just added amounts. FSSAI has four months to finalise the rules, and industry then gets a year. The bench called multinationals' different standards in India and abroad deeply troubling ([Organiser](https://organiser.org/2026/12/01/430070/bharat/such-double-standards-are-deeply-troubling-supreme-court-on-multinational-food-firms-operating-in-india/), [The Law Communicants](https://thelawcommunicants.com/packaged-foods-must-carry-separate-pictorial-warnings-for-high-fat-sugar-and-salt-rules-supreme-court/)).\n\n**Poland and Kraków: money and transparency.** A newly signed law makes private clinics with NFZ contracts publish their bids and contract rates, as public ones already must ([Rzeczpospolita](https://www.rp.pl/prawo-dla-ciebie/art45568601-koniec-tajemnic-wokol-kontraktow-w-szpitalach-prezydent-podpisal-ustawe)). In Kraków, the city-owned Narutowicz Hospital wants 61m zł for 2027 ([LoveKraków](https://lovekrakow.pl/szpital-narutowicza-liczy-na-miliony-z-miejskiej-kasy-jest-odpowiedz-magistratu)). Zakopane's maternity ward has reopened after four months without doctors.\n\n**Science: the rocket stage that didn't land here.** POLSA expected the 5-tonne Chinese ZQ-2E stage to cross Poland at about 18:37 on Nov 30, at the start of its re-entry window. TVN24 later reported that it came down over Siberia. No debris has been reported in Poland ([TVN24](https://tvn24.pl/tvnmeteo/nauka/zhuque-2e-okno-sie-zaweza-kiedy-chinska-rakieta-wejdzie-w-atmosfere-st9361398)). US science and space news was otherwise quiet.",
+  "links": [
+   {
+    "label": "Wisconsin DHS",
+    "url": "https://www.dhs.wisconsin.gov/news/releases/120126.htm"
+   },
+   {
+    "label": "The Law Communicants",
+    "url": "https://thelawcommunicants.com/packaged-foods-must-carry-separate-pictorial-warnings-for-high-fat-sugar-and-salt-rules-supreme-court/"
+   }
+  ]
+ },
+ "readInFull": [
+  {
+   "readingId": "RL-261202-04",
+   "title": "परिसीमन बिल: 363 वोट कैसे मिले? जानें नंबर गेम",
+   "reporter": "Deepak Kumar Gupta",
+   "outlet": "Prabhat Khabar",
+   "url": "https://www.prabhatkhabar.com/national/delimitation-bill-dmk-sharad-pawar-support-despite-number-crunch-how-passed-lok-sabha",
+   "why": "A clear, MP-by-MP breakdown of how the government reached two-thirds: DMK and NCP(SP) votes, cross-voters, and who was absent and why.",
+   "place": "India",
+   "domain": "Politics & government",
+   "language": "Hindi"
+  },
+  {
+   "readingId": "RL-261202-03",
+   "title": "Szpital Narutowicza liczy na miliony z miejskiej kasy. Jest odpowiedź magistratu",
+   "reporter": "Bartosz Dybała",
+   "outlet": "LoveKraków",
+   "url": "https://lovekrakow.pl/szpital-narutowicza-liczy-na-miliony-z-miejskiej-kasy-jest-odpowiedz-magistratu",
+   "why": "Lays out what the city hospital is asking for, its debts, and what City Hall has and hasn't promised, just as the 2027 budget is debated.",
+   "place": "Kraków",
+   "domain": "Health, medicine & food safety",
+   "language": "Polish"
+  }
+ ],
+ "comingUp": [
+  {
+   "date": "2026-12-02",
+   "text": "Rajya Sabha debates the delimitation package (16 hours); RBI MPC meeting begins.",
+   "place": "India"
+  },
+  {
+   "date": "2026-12-02",
+   "text": "City Council session: druk 1587 fares (item 5), 2027 budget first reading, other items per BIP agenda.",
+   "place": "Kraków"
+  },
+  {
+   "date": "2026-12-02",
+   "text": "MPC rate decision (afternoon); Sejm second reading of the 2027 budget; Sikorski in Brussels for NATO foreign ministers.",
+   "place": "Poland"
+  },
+  {
+   "date": "2026-12-02",
+   "text": "Supreme Court hears the Cook County AR-15 ban case. Nvidia general counsel Tim Teter meets House committees; Huang transcript possible.",
+   "place": "US"
+  },
+  {
+   "date": "2026-12-03",
+   "text": "Tripura civic results; Parliament's special sitting ends.",
+   "place": "India"
+  },
+  {
+   "date": "2026-12-03",
+   "text": "84th szopka contest on the Main Square.",
+   "place": "Kraków"
+  },
+  {
+   "date": "2026-12-03",
+   "text": "Planned Hasan execution date; Tenth Circuit ruling on the stay pending.",
+   "place": "US"
+  },
+  {
+   "date": "2026-12-03",
+   "text": "NATO foreign ministers meet in Brussels (Rubio, Sikorski).",
+   "place": "US–Poland"
+  },
+  {
+   "date": "2026-12-04",
+   "text": "RBI rate decision (10:00 IST); Ladakh hill-council polls.",
+   "place": "India"
+  },
+  {
+   "date": "2026-12-04",
+   "text": "Drone restricted zone DRA-R2914 over central Kraków ends.",
+   "place": "Kraków"
+  },
+  {
+   "date": "2026-12-04",
+   "text": "Sejm expected to pass the 2027 budget.",
+   "place": "Poland"
+  },
+  {
+   "date": "2026-12-04",
+   "text": "Diamantas leaves FDA, Brenner acting commissioner; November jobs report.",
+   "place": "US"
+  },
+  {
+   "date": "2026-12-04",
+   "text": "Trump at the Reagan National Defense Forum; unofficial date floated for the US Europe posture review.",
+   "place": "US–Poland"
+  },
+  {
+   "date": "2026-12-05",
+   "text": "More weekend and holiday trams start.",
+   "place": "Kraków"
+  },
+  {
+   "date": "2026-12-06",
+   "text": "Szopka winners announced.",
+   "place": "Kraków"
+  },
+  {
+   "date": "2026-12-08",
+   "text": "Senate hearings for MPC nominees Leszczyna and Piątkowski.",
+   "place": "Poland"
+  },
+  {
+   "date": "2026-12-08",
+   "text": "Hearing in East Potomac Park appeal (per Wisevoter); FOMC meets Dec 8-9, decision Dec 9.",
+   "place": "US"
+  },
+  {
+   "date": "2026-12-14",
+   "text": "G20 leaders' meeting: possible India–US trade announcement (unconfirmed).",
+   "place": "US–India"
+  }
+ ],
+ "gaps": [
+  {
+   "place": "US",
+   "domain": "Trade & tariffs",
+   "status": "quiet"
+  },
+  {
+   "place": "US",
+   "domain": "Foreign relations",
+   "status": "quiet"
+  },
+  {
+   "place": "US",
+   "domain": "Society: education, labor, immigration",
+   "status": "quiet"
+  },
+  {
+   "place": "US",
+   "domain": "Culture, media & sport",
+   "status": "quiet"
+  },
+  {
+   "place": "US",
+   "domain": "Science & space",
+   "status": "quiet"
+  },
+  {
+   "place": "US",
+   "domain": "Infrastructure, transport & housing",
+   "status": "quiet"
+  },
+  {
+   "place": "Poland",
+   "domain": "Trade & tariffs",
+   "status": "quiet"
+  },
+  {
+   "place": "Poland",
+   "domain": "Science & space",
+   "status": "quiet"
+  },
+  {
+   "place": "Poland",
+   "domain": "Technology, AI & cyber",
+   "status": "quiet"
+  },
+  {
+   "place": "Poland",
+   "domain": "Foreign relations",
+   "status": "quiet"
+  },
+  {
+   "place": "Poland",
+   "domain": "Society: education, labor, immigration",
+   "status": "quiet"
+  },
+  {
+   "place": "Poland",
+   "domain": "Infrastructure, transport & housing",
+   "status": "quiet"
+  },
+  {
+   "place": "Poland",
+   "domain": "Culture, media & sport",
+   "status": "quiet"
+  },
+  {
+   "place": "Kraków",
+   "domain": "Law, courts & regulation",
+   "status": "quiet"
+  },
+  {
+   "place": "Kraków",
+   "domain": "Trade & tariffs",
+   "status": "quiet"
+  },
+  {
+   "place": "Kraków",
+   "domain": "Science & space",
+   "status": "quiet"
+  },
+  {
+   "place": "Kraków",
+   "domain": "Technology, AI & cyber",
+   "status": "quiet"
+  },
+  {
+   "place": "Kraków",
+   "domain": "Society: education, labor, immigration",
+   "status": "quiet"
+  },
+  {
+   "place": "Kraków",
+   "domain": "Politics & government",
+   "status": "no sources found"
+  },
+  {
+   "place": "India",
+   "domain": "Science & space",
+   "status": "quiet"
+  },
+  {
+   "place": "India",
+   "domain": "Defense, security & crime",
+   "status": "quiet"
+  },
+  {
+   "place": "India",
+   "domain": "Foreign relations",
+   "status": "quiet"
+  },
+  {
+   "place": "India",
+   "domain": "Infrastructure, transport & housing",
+   "status": "quiet"
+  },
+  {
+   "place": "India",
+   "domain": "Law, courts & regulation",
+   "status": "no sources found"
+  },
+  {
+   "place": "India",
+   "domain": "Economy, business & markets",
+   "status": "no sources found"
+  },
+  {
+   "place": "India",
+   "domain": "Trade & tariffs",
+   "status": "no sources found"
+  },
+  {
+   "place": "India",
+   "domain": "Health, medicine & food safety",
+   "status": "no sources found"
+  },
+  {
+   "place": "India",
+   "domain": "Society: education, labor, immigration",
+   "status": "no sources found"
+  },
+  {
+   "place": "India",
+   "domain": "Environment, energy & disasters",
+   "status": "no sources found"
+  },
+  {
+   "place": "India",
+   "domain": "Culture, media & sport",
+   "status": "no sources found"
+  },
+  {
+   "place": "Poland–India",
+   "domain": "Foreign relations",
+   "status": "quiet"
+  },
+  {
+   "place": "Poland–India",
+   "domain": "Trade & tariffs",
+   "status": "quiet"
+  },
+  {
+   "place": "Poland–India",
+   "domain": "Defense, security & crime",
+   "status": "quiet"
+  },
+  {
+   "place": "Poland–India",
+   "domain": "Economy, business & markets",
+   "status": "quiet"
+  },
+  {
+   "place": "Poland–India",
+   "domain": "Society: education, labor, immigration",
+   "status": "quiet"
+  },
+  {
+   "place": "US–Poland–India",
+   "domain": "Foreign relations",
+   "status": "quiet"
+  },
+  {
+   "place": "US–Poland–India",
+   "domain": "Trade & tariffs",
+   "status": "quiet"
+  },
+  {
+   "place": "US–Poland–India",
+   "domain": "Defense, security & crime",
+   "status": "quiet"
+  },
+  {
+   "place": "US–Poland",
+   "domain": "Trade & tariffs",
+   "status": "quiet"
+  },
+  {
+   "place": "US–India",
+   "domain": "Defense, security & crime",
+   "status": "quiet"
+  }
+ ],
+ "sources": [
+  {
+   "title": "ABC News: Schumer elected majority leader",
+   "url": "https://abcnews.com/Politics/senate-majority-leader-election-schumer-van-hollen-test/story?id=138536604",
+   "paywalled": false
+  },
+  {
+   "title": "Fox News: Schumer wins leadership vote",
+   "url": "https://www.foxnews.com/politics/battle-lines-form-among-senate-democrats-after-rare-contested-leadership-vote",
+   "paywalled": false
+  },
+  {
+   "title": "NBC New York (AP) pre-vote",
+   "url": "https://www.nbcnewyork.com/news/politics/schumer-van-hollen-senate-democrats-vote-majority-leader/6577743/",
+   "paywalled": false
+  },
+  {
+   "title": "political.org roundup Dec 1",
+   "url": "https://political.org/2026/12/01/schumer-defeats-van-hollen-38-12-in-senate-democratic-leadership-vote-house-passes-permitting-overhaul/",
+   "paywalled": false
+  },
+  {
+   "title": "Sentinel Colorado (AP): Huang 12-hour interview",
+   "url": "https://sentinelcolorado.com/nation-world/nation/nvidias-jensen-huang-wraps-marathon-12-hour-interview-but-leaves-lawmakers-frustrated/",
+   "paywalled": false
+  },
+  {
+   "title": "Telangana Today: Meeks on Huang",
+   "url": "https://telanganatoday.com/nvidia-ceo-jensen-huang-admits-some-chips-were-diverted-to-china-us-lawmaker-says",
+   "paywalled": false
+  },
+  {
+   "title": "CBS live updates Dec 1",
+   "url": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-congress-senate-leadership-elections/",
+   "paywalled": false
+  },
+  {
+   "title": "WSLS (AP): Lutnick subpoena",
+   "url": "https://www.wsls.com/business/2026/12/02/gop-senate-chair-floats-subpoena-after-lutnick-backs-out-of-appearance-on-nvidia-china-chip-exports/",
+   "paywalled": false
+  },
+  {
+   "title": "KSL: House approves BAAJA",
+   "url": "https://www.ksl.com/article/news/utah/politics/house-approves-sweeping-permitting-reform-package-sends-bipartisan-bill-to-trumps-desk/51649266",
+   "paywalled": false
+  },
+  {
+   "title": "White House: BAAJA release",
+   "url": "https://www.whitehouse.gov/releases/2026/12/most-significant-bipartisan-victory-in-decades-congress-sends-landmark-permitting-reform-to-president-trumps-desk/",
+   "paywalled": false
+  },
+  {
+   "title": "CBS News: BAAJA explainer",
+   "url": "https://www.cbsnews.com/news/baaja-bill-vote-permitting-reform-house/",
+   "paywalled": false
+  },
+  {
+   "title": "LA Times Now: Epstein Act II",
+   "url": "https://latimesnow.com/2026/12/01/house-overwhelmingly-passes-new-bill-on-epstein-files/",
+   "paywalled": false
+  },
+  {
+   "title": "ABC News: Epstein Act II preview",
+   "url": "https://abcnews.com/US/house-vote-2nd-epstein-files-transparency-bill-seeking/story?id=138559138",
+   "paywalled": false
+  },
+  {
+   "title": "ZeroHedge: Epstein Act II",
+   "url": "https://www.zerohedge.com/political/house-passes-epstein-files-act-ii-419-4-now-one-senator-could-kill-it",
+   "paywalled": false
+  },
+  {
+   "title": "Fiscal Times: funding plan",
+   "url": "https://www.thefiscaltimes.com/2026/12/01/Dems-Prepare-Government-Funding-Plan-Restricts-Iran-War",
+   "paywalled": false
+  },
+  {
+   "title": "IBTimes UK: Dec 11 deadline",
+   "url": "https://www.ibtimes.co.uk/congress-shutdown-deadline-iran-war-funding-dispute-1836057",
+   "paywalled": false
+  },
+  {
+   "title": "JNS: Hasan appeal",
+   "url": "https://www.jns.org/news/u-s-news/trump-admin-appeals-decision-of-federal-court-temporarily-halting-execution-of-fort-hood-shooter",
+   "paywalled": false
+  },
+  {
+   "title": "Yahoo: Hasan lawyers fight stay",
+   "url": "https://www.yahoo.com/news/us/articles/fort-hood-shooter-nidal-hasan-003402057.html",
+   "paywalled": false
+  },
+  {
+   "title": "Axios: Hasan execution halted",
+   "url": "https://www.axios.com/2026/11/30/fort-hood-shooter-hasan-execution-halted",
+   "paywalled": false
+  },
+  {
+   "title": "CBS Chicago: AR-15 case preview",
+   "url": "https://www.cbsnews.com/chicago/news/u-s-supreme-court-hear-challenge-ban-ar-15-style-rifles-cook-county/",
+   "paywalled": false
+  },
+  {
+   "title": "WSAU: CDC measles deaths",
+   "url": "https://wsau.com/2026/12/01/us-cdc-reports-12-measles-related-deaths-in-2026/",
+   "paywalled": false
+  },
+  {
+   "title": "Wisconsin DHS measles release",
+   "url": "https://www.dhs.wisconsin.gov/news/releases/120126.htm",
+   "paywalled": false
+  },
+  {
+   "title": "Motley Fool market wrap Dec 1",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/",
+   "paywalled": false
+  },
+  {
+   "title": "ABC News Iran live updates",
+   "url": "https://abcnews.com/International/live-updates/iran-live-updates-centcom-claims-strike-iranian-minelaying/?id=138525913&entryId=138527111",
+   "paywalled": false
+  },
+  {
+   "title": "Yahoo: Iran plan to break blockade",
+   "url": "https://www.yahoo.com/news/world/articles/iran-carry-plan-break-u-143258320.html",
+   "paywalled": false
+  },
+  {
+   "title": "Iran International: ISW",
+   "url": "https://www.iranintl.com/en/202612012889",
+   "paywalled": false
+  },
+  {
+   "title": "Military Times: VVA and the arch",
+   "url": "https://militarytimes.com/veterans/2026/12/01/vietnam-veterans-of-america-withdraws-support-for-trumps-proposed-arch",
+   "paywalled": false
+  },
+  {
+   "title": "Wisevoter: East Potomac",
+   "url": "https://wisevoter.com/world/us/dc/washington/2026/12/01/judge-blocks-east-potomac-golf-course-closure",
+   "paywalled": false
+  },
+  {
+   "title": "RAPS: FDA warning letters",
+   "url": "https://www.raps.org/resource/fda-warns-three-drugmakers-for-gmp-issues-device-firm-for-marketing-unapproved-device.html",
+   "paywalled": false
+  },
+  {
+   "title": "Holland & Knight Health Dose Dec 1",
+   "url": "https://www.hklaw.com/en/insights/publications/2026/12/holland-and-knight-health-dose-december-1-2026",
+   "paywalled": false
+  }
+ ]
+}
