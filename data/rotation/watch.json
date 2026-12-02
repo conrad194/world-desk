@@ -1107,7 +1107,7 @@
    "what": "Bangladesh: [[p:Sheikh Hasina]]'s stated plan to return from India in December, India's extradition decision and further Awami League lockdowns.",
    "expected": "Hasina (AFP); Bangladesh's law minister.",
    "checkDate": "2026-12-01",
-   "happened": "",
+   "happened": "Hasina told Reuters she will return on 16 Dec and would not rule out a land crossing; Dhaka says it will not issue a travel document and wants India to extradite her. India has not responded publicly. [Daily Star](https://www.thedailystar.net/news/politics/news/hasina-must-return-through-extradition-not-travel-document-zahed-4337821)",
    "eventId": "E-261121-29"
   },
   {
@@ -1397,8 +1397,8 @@
    "what": "Sweden: third Riksdag prime-minister vote, on [[p:Ulf Kristersson]], 30 Nov; a fourth failure would force a snap election.",
    "expected": "Speaker Andreas Norlén, per Hurbra",
    "checkDate": "2026-12-01",
-   "happened": "",
-   "eventId": ""
+   "happened": "The Riksdag approved Kristersson on 30 Nov (127 for, 158 against, 63 abstaining), so no snap election. [Riksdag](https://www.riksdagen.se/sv/aktuellt/aktuelltnotiser/2026/nov/30/ulf-kristersson-m-godkandes-som-statsminister_cmsf4457cab-d100-459b-a560-e21975e5b7e2sv/)",
+   "eventId": "E-261201-01"
   },
   {
    "id": "W-261127-01",
@@ -1427,7 +1427,7 @@
    "what": "Somalia: electoral commission's 30 Nov deadline for party registration, under the government's timetable of a parliamentary vote on 15 Apr and a presidential vote on 15 May 2027.",
    "expected": "Somalia Today (24 Nov)",
    "checkDate": "2026-12-01",
-   "happened": "",
+   "happened": "The electoral commission had already pushed the deadline from 22 to 30 Nov after parties asked for more time; no count of registered parties has been published yet. [Dawan](https://www.dawan.africa/news/somalias-electoral-commission-extends-political-party-registration-deadline)",
    "eventId": "E-261127-23"
   },
   {
@@ -1567,7 +1567,7 @@
    "what": "UN Secretary-General race: tenth Security Council straw poll, 30 Nov, with colour-coded ballots.",
    "expected": "Security Council Report (25 Nov).",
    "checkDate": "2026-12-01",
-   "happened": "",
+   "happened": "The tenth straw poll on 30 Nov left every candidate with at least one 'discourage' vote; Rebeca Grynspan led. See E-261201-07.",
    "eventId": "E-261129-31"
   },
   {
@@ -1787,7 +1787,7 @@
    "what": "Kim Jong Un's China visit, day two: any joint statement or agreements with Xi.",
    "expected": "Xinhua and KCNA; visit runs to 2 Dec.",
    "checkDate": "2026-12-02",
-   "happened": "",
+   "happened": "Xi and Kim reached a 'satisfactory consensus' on jointly defending sovereignty and security and expanding cooperation; neither side's media mentioned denuclearization and no specific deals were announced. [Korea Herald](https://www.koreaherald.com/article/10957074)",
    "eventId": ""
   },
   {
