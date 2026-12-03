@@ -3343,6 +3343,39 @@
    "checkDate": "2026-12-03",
    "happened": "",
    "eventId": "E-261202-22"
+  },
+  {
+   "id": "W-261203-01",
+   "dateAdded": "2026-12-03",
+   "place": "US",
+   "domain": "Law, courts & regulation",
+   "what": "Supreme Court action on Hasan's expected stay application, and whether the Army carries out the firing-squad execution on Sat Dec 5 at 1 p.m. CT",
+   "expected": "Acting Army Secretary Telle (X post); ACLU says it will appeal to the Supreme Court",
+   "checkDate": "2026-12-05",
+   "happened": "",
+   "eventId": "E-261203-02"
+  },
+  {
+   "id": "W-261203-02",
+   "dateAdded": "2026-12-03",
+   "place": "US",
+   "domain": "Politics & government",
+   "what": "Trump signature or veto of the Epstein Files Transparency Act II (H.R. 9694)",
+   "expected": "Sen. Reed: unclear whether Trump will sign; White House noncommittal",
+   "checkDate": "2026-12-15",
+   "happened": "",
+   "eventId": "E-261203-05"
+  },
+  {
+   "id": "W-261203-03",
+   "dateAdded": "2026-12-03",
+   "place": "US",
+   "domain": "Defense, security & crime",
+   "what": "Whether Trump replaces Defense Secretary Hegseth",
+   "expected": "Washington Post (four sources) says Trump canvassed replacements; White House and Pentagon deny any change",
+   "checkDate": "2027-01-10",
+   "happened": "",
+   "eventId": "E-261203-13"
   }
  ]
 }

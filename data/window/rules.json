@@ -1279,6 +1279,22 @@
    "newsLink": "https://www.hklaw.com/en/insights/publications/2026/12/holland-and-knight-health-dose-december-1-2026",
    "eventId": "E-261202-17",
    "lastChecked": "2026-12-02"
+  },
+  {
+   "id": "R-261203-01",
+   "dateLogged": "2026-12-03",
+   "place": "US",
+   "body": "US Congress",
+   "name": "Epstein Files Transparency Act II (H.R. 9694)",
+   "changes": "Forces the Justice Department to comply with the 2025 Epstein files law and lets members of Congress, victims and states sue to obtain withheld or redacted files.",
+   "affects": "The Justice Department, Epstein victims, state attorneys general, Congress",
+   "stage": "Passed / final",
+   "commentDeadline": "",
+   "effectiveDate": "",
+   "officialLink": "",
+   "newsLink": "https://www.reed.senate.gov/news/releases/to-crack-through-trump-doj-stonewalling-congress-passes-epstein-transparency-act-ii",
+   "eventId": "E-261203-05",
+   "lastChecked": "2026-12-03"
   }
  ]
 }

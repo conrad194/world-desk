@@ -3167,6 +3167,66 @@
    "lean": "Law-firm newsletter",
    "status": "Watch",
    "dateAdded": "2026-12-02"
+  },
+  {
+   "id": "politico",
+   "name": "Politico",
+   "type": "Outlet",
+   "place": "US",
+   "focus": "Congress, courts, legal affairs (Josh Gerstein)",
+   "language": "English",
+   "url": "https://www.politico.com/",
+   "lean": "Centre",
+   "status": "Watch",
+   "dateAdded": "2026-12-03"
+  },
+  {
+   "id": "the-washington-post",
+   "name": "The Washington Post",
+   "type": "Outlet",
+   "place": "US",
+   "focus": "National security, politics",
+   "language": "English",
+   "url": "https://www.washingtonpost.com/",
+   "lean": "Centre-left",
+   "status": "Watch",
+   "dateAdded": "2026-12-03"
+  },
+  {
+   "id": "chicago-sun-times",
+   "name": "Chicago Sun-Times",
+   "type": "Outlet",
+   "place": "US",
+   "focus": "Chicago/Illinois incl. Supreme Court gun case",
+   "language": "English",
+   "url": "https://chicago.suntimes.com/",
+   "lean": "Centre-left",
+   "status": "Watch",
+   "dateAdded": "2026-12-03"
+  },
+  {
+   "id": "fox-weather",
+   "name": "Fox Weather",
+   "type": "Outlet",
+   "place": "US",
+   "focus": "Weather and disasters",
+   "language": "English",
+   "url": "https://www.foxweather.com/",
+   "lean": "Centre (weather desk)",
+   "status": "Watch",
+   "dateAdded": "2026-12-03"
+  },
+  {
+   "id": "defensescoop",
+   "name": "DefenseScoop",
+   "type": "Outlet",
+   "place": "US",
+   "focus": "Pentagon technology and AI",
+   "language": "English",
+   "url": "https://defensescoop.com/",
+   "lean": "Centre / trade",
+   "status": "Watch",
+   "dateAdded": "2026-12-03"
   }
  ]
 }
