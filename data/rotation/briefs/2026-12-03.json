@@ -1,0 +1,775 @@
+{
+ "date": "2026-12-03",
+ "segment": "The Americas",
+ "windowFrom": "2026-11-26",
+ "tier1Summary": "Washington's agenda this week runs through Miami: [[p:Jamieson Greer]] says the [[e:G20 summit|2026 G20 Miami summit]] on 14–15 Dec could seal interim trade deals with Canada and Mexico, while Congress faces an 11 Dec funding deadline with Democrats split over limiting the [[e:Iran war|2026 Iran war]]. A report that the Army has studied an airborne operation against Cuba raised tension with Havana.\n\nIn the region, [[p:Delcy Rodríguez]] promised December pardons in Venezuela, Haitian and foreign forces took a major gang stronghold, Argentina's budget cleared its first chamber, and Bolivia faces a drivers' strike over diesel.\n\nElsewhere, Russian strikes killed at least 24 in Ukraine as NATO split over Poland's missile plan, Trump says he no longer needs an Iran deal, Israel's unity talks collapsed, and the UAE left the Sudan Quad.",
+ "segmentItems": [
+  {
+   "id": "E-261203-09",
+   "segment": "The Americas",
+   "country": "United States / Canada / Mexico",
+   "text": "[[p:Jamieson Greer]] calls the [[e:Miami G20|2026 G20 Miami summit]] a window for interim deals with Canada and Mexico; Ottawa wants the 50% tariffs gone, and car tariffs double in January.",
+   "tier": 2,
+   "verification": "Reported",
+   "reporter": "",
+   "outlet": "BNN Bloomberg",
+   "opinion": "",
+   "thread": "US tariffs and trade deals",
+   "links": [
+    {
+     "label": "BNN Bloomberg",
+     "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/02/canadas-us-ambassador-actually-quite-positive-about-state-of-the-relationship-amid-ongoing-trade-war/"
+    },
+    {
+     "label": "Second source",
+     "url": "https://www.tokenpost.com/news/regulation/67318"
+    }
+   ],
+   "paywalled": false
+  },
+  {
+   "id": "E-261203-13",
+   "segment": "The Americas",
+   "country": "Cuba / United States",
+   "text": "Spain's ABC reports the US Army has studied an airborne operation against Cuba; no order has been given. Trump says he would consider a seven-day offensive; Havana vows to defend itself.",
+   "tier": 2,
+   "verification": "Single-source",
+   "reporter": "",
+   "outlet": "Semana (citing ABC)",
+   "opinion": "",
+   "thread": "US pressure on Cuba",
+   "links": [
+    {
+     "label": "Semana (citing ABC)",
+     "url": "https://www.semana.com/mundo/noticias-estados-unidos/articulo/alerta-en-el-caribe-trump-estudia-desplegar-miles-de-soldados-en-operacion-militar-en-cuba/202641/"
+    },
+    {
+     "label": "Second source",
+     "url": "https://www.infobae.com/america/agencias/2026/12/02/cuba-reitera-que-se-defendera-frente-a-todo-tipo-de-amenazas-y-agresiones-de-eeuu/"
+    }
+   ],
+   "paywalled": false
+  },
+  {
+   "id": "E-261203-07",
+   "segment": "The Americas",
+   "country": "United States",
+   "text": "Before the 11 Dec funding deadline, the White House wants a stopgap to 31 March. Some Democrats demand Iran war limits, but [[p:Rosa DeLauro]] prefers a clean extension; [[p:Donald Trump]] says he is 'OK' without war funding.",
+   "tier": 2,
+   "verification": "Reported",
+   "reporter": "",
+   "outlet": "CBS News",
+   "opinion": "",
+   "thread": "US Congress after the 2026 midterms",
+   "links": [
+    {
+     "label": "CBS News",
+     "url": "https://www.cbsnews.com/news/congress-government-shutdown-deadline/"
+    },
+    {
+     "label": "Second source",
+     "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/"
+    }
+   ],
+   "paywalled": false
+  },
+  {
+   "id": "E-261203-06",
+   "segment": "The Americas",
+   "country": "United States",
+   "text": "[[p:Chuck Schumer]] beat [[p:Chris Van Hollen]] 38–12 to stay Senate Democratic leader; Van Hollen wanted to cut off [[e:Iran war|2026 Iran war]] funding.",
+   "tier": 2,
+   "verification": "Confirmed",
+   "reporter": "",
+   "outlet": "CBS News",
+   "opinion": "",
+   "thread": "US Congress after the 2026 midterms",
+   "links": [
+    {
+     "label": "CBS News",
+     "url": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-congress-senate-leadership-elections/"
+    },
+    {
+     "label": "Second source",
+     "url": "https://www.pbs.org/newshour/politics/schumer-is-reelected-democratic-leader-defeating-an-insurgent-challenge-from-van-hollen"
+    }
+   ],
+   "paywalled": false
+  },
+  {
+   "id": "E-261203-08",
+   "segment": "The Americas",
+   "country": "United States / China",
+   "text": "[[p:Jensen Huang]] testified under oath on a suspected Chinese intelligence link at Megaspeed; he says [[p:Nvidia]] obeyed export controls. Committee chairs called him naive.",
+   "tier": 2,
+   "verification": "Confirmed",
+   "reporter": "",
+   "outlet": "CBS News",
+   "opinion": "",
+   "thread": "",
+   "links": [
+    {
+     "label": "CBS News",
+     "url": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-congress-senate-leadership-elections/"
+    },
+    {
+     "label": "Second source",
+     "url": "https://www.nbcnews.com/politics/politics-news/live-blog/supreme-court-arguments-ar15-ban-trump-nvidia-live-updates-rcna612276"
+    }
+   ],
+   "paywalled": false
+  },
+  {
+   "id": "E-261203-10",
+   "segment": "The Americas",
+   "country": "United States / India",
+   "text": "US–India talks in New Delhi were 'positive'; Greer floated a 17% cap instead of the proposed 25%.",
+   "tier": 2,
+   "verification": "Reported",
+   "reporter": "",
+   "outlet": "Free Malaysia Today (Reuters)",
+   "opinion": "",
+   "thread": "US tariffs and trade deals",
+   "links": [
+    {
+     "label": "Free Malaysia Today (Reuters)",
+     "url": "https://www.freemalaysiatoday.com/category/business/2026/12/03/india-flags-positive-signs-from-us-trade-talks-in-new-delhi"
+    }
+   ],
+   "paywalled": false
+  },
+  {
+   "id": "E-261203-11",
+   "segment": "The Americas",
+   "country": "Mexico / United States",
+   "text": "The [[p:DEA|Drug Enforcement Administration]] opened tip lines on Mexican officials aiding cartels; [[p:Claudia Sheinbaum]] called it interference and Mexico lodged a complaint.",
+   "tier": 2,
+   "verification": "Reported",
+   "reporter": "Leo Zuckermann",
+   "outlet": "Excélsior",
+   "opinion": "facts from a columnist's piece",
+   "thread": "",
+   "links": [
+    {
+     "label": "Excélsior",
+     "url": "https://www.excelsior.com.mx/opinion/leo-zuckermann/marque-1-800-narcopolitico"
+    }
+   ],
+   "paywalled": false
+  },
+  {
+   "id": "E-261203-12",
+   "segment": "The Americas",
+   "country": "Venezuela",
+   "text": "[[p:Delcy Rodríguez]] promised December pardons for 'political violence' (translated) with her 'Venezuela Renace' plan; rights groups count 300–400+ political prisoners.",
+   "tier": 2,
+   "verification": "Reported",
+   "reporter": "Pedro Pablo Peñaloza",
+   "outlet": "Infobae",
+   "opinion": "",
+   "thread": "Venezuela transition",
+   "links": [
+    {
+     "label": "Infobae",
+     "url": "https://www.infobae.com/venezuela/2026/12/02/delcy-rodriguez-anuncio-nuevas-excarcelaciones-de-presos-politicos-ante-la-presion-internacional/"
+    },
+    {
+     "label": "Second source",
+     "url": "https://confirmado.com.ve/delcy-rodriguez-anuncia-indultos-para-diciembre-y-presenta-el-plan-venezuela-renace-ante-la-asamblea-nacional/"
+    }
+   ],
+   "paywalled": false
+  },
+  {
+   "id": "E-261203-14",
+   "segment": "The Americas",
+   "country": "Haiti",
+   "text": "Haitian forces, the [[p:Gang Suppression Force]] and Salvadoran troops retook Maranata, Ti Lapli's stronghold in Port-au-Prince, and launched a new operation.",
+   "tier": 2,
+   "verification": "Reported",
+   "reporter": "",
+   "outlet": "Jamaica Observer (AFP)",
+   "opinion": "",
+   "thread": "Haiti gangs and foreign forces",
+   "links": [
+    {
+     "label": "Jamaica Observer (AFP)",
+     "url": "https://www.jamaicaobserver.com/2026/12/01/haiti-pm-says-security-forces-reclaim-gang-stronghold/"
+    },
+    {
+     "label": "Second source",
+     "url": "https://www.jamaicaobserver.com/2026/12/02/haiti-launches-new-operation-gang-controlled-territory/"
+    }
+   ],
+   "paywalled": false
+  },
+  {
+   "id": "E-261203-16",
+   "segment": "The Americas",
+   "country": "Argentina",
+   "text": "Argentina's Deputies passed [[p:Javier Milei]]'s 2027 budget 137–111 but raised university funding against his wishes; the Senate voted to suspend the PASO primaries.",
+   "tier": 2,
+   "verification": "Confirmed",
+   "reporter": "",
+   "outlet": "Radio Tucumán",
+   "opinion": "",
+   "thread": "",
+   "links": [
+    {
+     "label": "Radio Tucumán",
+     "url": "https://radiotucuman.com.ar/nota/47174/super-jueves-en-el-congreso-el-senado-suspendio-las-paso-y-diputados-dio-media-sancion-al-presupuesto-2027-con-cambios-en-universidades"
+    },
+    {
+     "label": "Second source",
+     "url": "https://www.perfil.com/politica/presupuesto-2027-el-senado-mantendra-los-fondos-universitarios-y-milei-no-descarta-el-veto-ahqou3D7akJT"
+    }
+   ],
+   "paywalled": false
+  },
+  {
+   "id": "E-261203-15",
+   "segment": "The Americas",
+   "country": "Ecuador",
+   "text": "Guayaquil is too close to call: [[p:Daniel Noboa]]'s candidate Cynthia Viteri leads by 3,512 votes; her correísta rival demands a recount. Count deadline 9 Dec.",
+   "tier": 2,
+   "verification": "Reported",
+   "reporter": "",
+   "outlet": "Infobae",
+   "opinion": "",
+   "thread": "",
+   "links": [
+    {
+     "label": "Infobae",
+     "url": "https://www.infobae.com/america/america-latina/2026/12/02/guayaquil-sigue-sin-definir-a-su-nueva-alcaldesa-apenas-3512-votos-separan-a-las-candidatas/"
+    },
+    {
+     "label": "Second source",
+     "url": "https://www.primicias.ec/politica/elecciones/seccionales-adelantadas-2027/resutados-cne-alcaldia-guayaquil-viteri-icaza-voto-ecuador-guayas-pichincha-2diciembre-138466/"
+    }
+   ],
+   "paywalled": false
+  },
+  {
+   "id": "E-261203-17",
+   "segment": "The Americas",
+   "country": "Brazil",
+   "text": "[[p:Lula|Luiz Inácio Lula da Silva]] delayed his [[p:Supreme Federal Court]] pick to 2027 under Senate pressure; his new cabinet is due next week.",
+   "tier": 2,
+   "verification": "Reported",
+   "reporter": "",
+   "outlet": "Diário do Grande ABC",
+   "opinion": "",
+   "thread": "Brazil election 2026",
+   "links": [
+    {
+     "label": "Diário do Grande ABC",
+     "url": "https://www.dgabc.com.br/Noticia/4372023/lula-decide-deixar-indicacao-ao-stf-para-proximo-ano"
+    },
+    {
+     "label": "Second source",
+     "url": "https://paraibaonline.com.br/politica/2026/12/02/lula-devera-anunciar-o-seu-novo-ministerio-na-proxima-semana/"
+    }
+   ],
+   "paywalled": false
+  },
+  {
+   "id": "E-261203-18",
+   "segment": "The Americas",
+   "country": "Chile",
+   "text": "[[p:José Antonio Kast|José Antonio Kast Adriasola]]'s disapproval hit 69% in the CEP poll, the worst since the 2019 unrest.",
+   "tier": 2,
+   "verification": "Confirmed",
+   "reporter": "Samuel Fuentes",
+   "outlet": "BioBioChile",
+   "opinion": "",
+   "thread": "",
+   "links": [
+    {
+     "label": "BioBioChile",
+     "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/01/encuesta-cep-69-desaprueba-el-gobierno-de-jose-antonio-kast-y-21-lo-aprueba.shtml"
+    },
+    {
+     "label": "Second source",
+     "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/02/matthei-emplaza-a-kast-a-dar-un-cambio-de-timon-y-cuestiona-su-interes-en-articular-una-coalicion.shtml"
+    }
+   ],
+   "paywalled": false
+  },
+  {
+   "id": "E-261203-19",
+   "segment": "The Americas",
+   "country": "Bolivia",
+   "text": "Bolivian drivers have been on an indefinite strike since 30 Nov over [[p:Rodrigo Paz]]'s diesel price decree; talks are set for 4 Dec.",
+   "tier": 2,
+   "verification": "Reported",
+   "reporter": "",
+   "outlet": "Radio Paulina",
+   "opinion": "",
+   "thread": "",
+   "links": [
+    {
+     "label": "Radio Paulina",
+     "url": "https://radiopaulina.cl/2026/12/03/choferes-bolivia-reunion-gobierno-paro-diesel"
+    }
+   ],
+   "paywalled": false
+  },
+  {
+   "id": "E-261203-20",
+   "segment": "The Americas",
+   "country": "Bolivia",
+   "text": "[[p:Abelardo de la Espriella]]'s tax reform, seeking about COP 51 trillion and scrapping the wealth tax, reached Congress.",
+   "tier": 3,
+   "verification": "Confirmed",
+   "reporter": "",
+   "outlet": "Infobae",
+   "opinion": "",
+   "thread": "",
+   "links": [
+    {
+     "label": "Infobae",
+     "url": "https://www.infobae.com/america/america-latina/2026/12/03/el-gobierno-de-bolivia-cerrara-seis-empresas-estatales-deficitarias-del-sector-productivo/"
+    }
+   ],
+   "paywalled": false
+  }
+ ],
+ "tier1Check": [
+  {
+   "id": "E-261203-01",
+   "segment": "Russia–Ukraine & European security",
+   "country": "Ukraine / Russia / Germany",
+   "text": "Russian strikes killed at least 24 across Ukraine on 2 Dec and damaged the German embassy in Kyiv; four died in a Kyiv shopping centre on 3 Dec.",
+   "tier": 1,
+   "verification": "Confirmed",
+   "reporter": "",
+   "outlet": "Euronews",
+   "opinion": "",
+   "thread": "Russia–Ukraine front line and long-range strikes",
+   "links": [
+    {
+     "label": "Euronews",
+     "url": "https://www.euronews.com/2026/12/03/at-least-24-killed-in-russian-strikes-across-ukraine-with-four-more-dead-in-kyiv-shopping-"
+    },
+    {
+     "label": "Second source",
+     "url": "https://www.aljazeera.com/news/2026/12/3/as-rubio-warns-ukraine-war-could-spread-how-could-nato-be-drawn-in"
+    }
+   ],
+   "paywalled": false
+  },
+  {
+   "id": "E-261203-02",
+   "segment": "Russia–Ukraine & European security",
+   "country": "NATO / Poland / United States",
+   "text": "NATO ministers found 'no consensus' on Poland's plan to down Russian missiles over Ukraine; [[p:Marco Rubio]] warned the war could spread.",
+   "tier": 1,
+   "verification": "Confirmed",
+   "reporter": "",
+   "outlet": "Euronews",
+   "opinion": "",
+   "thread": "",
+   "links": [
+    {
+     "label": "Euronews",
+     "url": "https://www.euronews.com/2026/12/02/rubio-meets-nato-ministers-amid-deepening-divisions-over-russia"
+    },
+    {
+     "label": "Second source",
+     "url": "https://www.eurointegration.com.ua/eng/news/2026/12/2/7251240/"
+    }
+   ],
+   "paywalled": false
+  },
+  {
+   "id": "E-261203-03",
+   "segment": "Middle East",
+   "country": "Iran / United States",
+   "text": "Trump says the US no longer needs a deal with Iran; the [[p:IRGC|Islamic Revolutionary Guard Corps]] claims four tankers hit mines, and UKMTO reports an LNG tanker struck in Hormuz.",
+   "tier": 1,
+   "verification": "Reported",
+   "reporter": "",
+   "outlet": "CBS News",
+   "opinion": "",
+   "thread": "US–Iran war and Hormuz",
+   "links": [
+    {
+     "label": "CBS News",
+     "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/"
+    },
+    {
+     "label": "Second source",
+     "url": "https://gulfnews.com/world/mena/us-challenges-iran-over-hormuz-blockade-i-like-to-see-them-try-1.500769443"
+    }
+   ],
+   "paywalled": false
+  },
+  {
+   "id": "E-261203-04",
+   "segment": "Middle East",
+   "country": "Israel",
+   "text": "[[p:Gadi Eisenkot]]'s unity talks with [[p:Likud]] collapsed; [[p:Benjamin Netanyahu]] rallied supporters against a government backed by Arab parties.",
+   "tier": 1,
+   "verification": "Reported",
+   "reporter": "",
+   "outlet": "Al Jazeera",
+   "opinion": "",
+   "thread": "Israeli election 2026",
+   "links": [
+    {
+     "label": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/2/whats-behind-netanyahus-call-for-protests-against-eisenkots-coalition"
+    },
+    {
+     "label": "Second source",
+     "url": "https://www.timesofisrael.com/liveblog-december-02-2026/"
+    }
+   ],
+   "paywalled": false
+  },
+  {
+   "id": "E-261203-05",
+   "segment": "Africa",
+   "country": "Sudan / UAE",
+   "text": "The UAE quit the Quad mediating the [[e:Sudan war|Sudanese civil war (2023–present)]], citing no consensus on priorities.",
+   "tier": 1,
+   "verification": "Single-source",
+   "reporter": "",
+   "outlet": "OkayAfrica",
+   "opinion": "",
+   "thread": "Sudan war",
+   "links": [
+    {
+     "label": "OkayAfrica",
+     "url": "https://www.okayafrica.com/today-in-africa-december-2-2026-east-africa-mourns-ugandan-music-legend-jose-chameleone-uae-pulls-out-of-sudan-peace-mediation-group/1442511"
+    }
+   ],
+   "paywalled": false
+  }
+ ],
+ "readInFull": [
+  {
+   "readingId": "RL-261203-01",
+   "title": "Delcy Rodríguez anunció nuevas excarcelaciones de presos políticos ante la presión internacional",
+   "reporter": "Pedro Pablo Peñaloza",
+   "outlet": "Infobae",
+   "url": "https://www.infobae.com/venezuela/2026/12/02/delcy-rodriguez-anuncio-nuevas-excarcelaciones-de-presos-politicos-ante-la-presion-internacional/",
+   "why": "Caracas reporting on what [[p:Delcy Rodríguez]]'s promised pardons mean, set against the amnesty law's record and the rights groups' prisoner counts.",
+   "segment": "The Americas",
+   "language": "Spanish"
+  },
+  {
+   "readingId": "RL-261203-02",
+   "title": "Encuesta CEP: desaprobación del gobierno de Kast llega al 69%",
+   "reporter": "Samuel Fuentes",
+   "outlet": "BioBioChile",
+   "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/01/encuesta-cep-69-desaprueba-el-gobierno-de-jose-antonio-kast-y-21-lo-aprueba.shtml",
+   "why": "The numbers behind the slump of [[p:José Antonio Kast|José Antonio Kast Adriasola]]'s government nine months in, and how Chileans' priorities are shifting towards jobs.",
+   "segment": "The Americas",
+   "language": "Spanish"
+  }
+ ],
+ "watchThisWeek": [
+  {
+   "date": "2026-12-03",
+   "text": "Senegal: 2 Dec is the first day President [[p:Bassirou Diomaye Faye]] can legally dissolve the National Assembly, as [[p:Ousmane Sonko]] demands early elections.",
+   "segment": "Africa",
+   "watchId": "W-261127-01"
+  },
+  {
+   "date": "2026-12-03",
+   "text": "India: special sitting of Parliament (Lok Sabha from 30 Nov, Rajya Sabha from 2 Dec) on the constitutional amendment tying women's reservation to delimitation; it needs a two-thirds majority.",
+   "segment": "South & Central Asia",
+   "watchId": "W-261128-07"
+  },
+  {
+   "date": "2026-12-03",
+   "text": "Armenia–Russia: Eurasian Economic Union board review of Russia's restrictions on Armenian goods (1 Dec), followed by Pashinyan's Moscow visit and meeting with Putin (3 Dec).",
+   "segment": "South & Central Asia",
+   "watchId": "W-261128-10"
+  },
+  {
+   "date": "2026-12-03",
+   "text": "Large Russian missile-and-drone strike on Ukraine's energy grid.",
+   "segment": "Russia–Ukraine & European security",
+   "watchId": "W-261130-01"
+  },
+  {
+   "date": "2026-12-04",
+   "text": "Pentagon recommendation on US force posture in Europe (possible drawdown of 25,000–40,000).",
+   "segment": "Russia–Ukraine & European security",
+   "watchId": "W-261026-05"
+  },
+  {
+   "date": "2026-12-04",
+   "text": "Taiwan Central Election Commission formally announces elected candidates from the 28 Nov local elections",
+   "segment": "East & Southeast Asia",
+   "watchId": "W-261128-03"
+  },
+  {
+   "date": "2026-12-04",
+   "text": "Pakistan: next IHC hearing on Imran Khan's and Bushra Bibi's £190m appeals, and the ruling on live-streaming them.",
+   "segment": "South & Central Asia",
+   "watchId": "W-261128-05"
+  },
+  {
+   "date": "2026-12-04",
+   "text": "Latvia decides whether to follow Estonia and close its road crossings with Russia.",
+   "segment": "Russia–Ukraine & European security",
+   "watchId": "W-261130-03"
+  },
+  {
+   "date": "2026-12-05",
+   "text": "Bolivia: talks between the drivers' confederation and Rodrigo Paz's government on the diesel decree, Santa Cruz, 4 Dec.",
+   "segment": "The Americas",
+   "watchId": "W-261203-02"
+  },
+  {
+   "date": "2026-12-08",
+   "text": "Canada–US trade talks resume between LeBlanc and Greer.",
+   "segment": "The Americas",
+   "watchId": "W-261201-11"
+  },
+  {
+   "date": "2026-12-10",
+   "text": "Ecuador: Guayaquil mayoral recount (Viteri vs Ycaza) and CNE proclamation of local results.",
+   "segment": "The Americas",
+   "watchId": "W-261201-10"
+  },
+  {
+   "date": "2026-12-11",
+   "text": "Venezuela: nominations committee sends its [[p:Supreme Tribunal of Justice]] candidate list to the National Assembly; first step of the US-backed roadmap.",
+   "segment": "The Americas",
+   "watchId": "W-261119-02"
+  },
+  {
+   "date": "2026-12-12",
+   "text": "US government funding deadline; whether Democrats tie a stopgap to limits on the Iran war.",
+   "segment": "The Americas",
+   "watchId": "W-261112-02"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "[[e:G20 summit in Miami|2026 G20 Miami summit]], 14–15 Dec: possible interim US–Canada–Mexico trade deal.",
+   "segment": "The Americas",
+   "watchId": "W-261203-01"
+  }
+ ],
+ "gaps": [
+  {
+   "country": "Canada (domestic)",
+   "status": "quiet"
+  },
+  {
+   "country": "Peru",
+   "status": "quiet"
+  },
+  {
+   "country": "Uruguay",
+   "status": "no sources found"
+  },
+  {
+   "country": "Paraguay",
+   "status": "no sources found"
+  },
+  {
+   "country": "Honduras",
+   "status": "no sources found"
+  },
+  {
+   "country": "Guatemala",
+   "status": "no sources found"
+  },
+  {
+   "country": "Nicaragua",
+   "status": "no sources found"
+  },
+  {
+   "country": "Panama",
+   "status": "no sources found"
+  },
+  {
+   "country": "Costa Rica",
+   "status": "no sources found"
+  },
+  {
+   "country": "El Salvador (domestic)",
+   "status": "no sources found"
+  },
+  {
+   "country": "Dominican Republic",
+   "status": "no sources found"
+  },
+  {
+   "country": "Caribbean states other than Cuba and Haiti",
+   "status": "no sources found"
+  }
+ ],
+ "sources": [
+  {
+   "title": "BNN Bloomberg",
+   "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/02/canadas-us-ambassador-actually-quite-positive-about-state-of-the-relationship-amid-ongoing-trade-war/",
+   "paywalled": false
+  },
+  {
+   "title": "United States / Canada / Mexico (second source)",
+   "url": "https://www.tokenpost.com/news/regulation/67318",
+   "paywalled": false
+  },
+  {
+   "title": "Semana (citing ABC)",
+   "url": "https://www.semana.com/mundo/noticias-estados-unidos/articulo/alerta-en-el-caribe-trump-estudia-desplegar-miles-de-soldados-en-operacion-militar-en-cuba/202641/",
+   "paywalled": false
+  },
+  {
+   "title": "Cuba / United States (second source)",
+   "url": "https://www.infobae.com/america/agencias/2026/12/02/cuba-reitera-que-se-defendera-frente-a-todo-tipo-de-amenazas-y-agresiones-de-eeuu/",
+   "paywalled": false
+  },
+  {
+   "title": "CBS News",
+   "url": "https://www.cbsnews.com/news/congress-government-shutdown-deadline/",
+   "paywalled": false
+  },
+  {
+   "title": "United States (second source)",
+   "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/",
+   "paywalled": false
+  },
+  {
+   "title": "CBS News",
+   "url": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-congress-senate-leadership-elections/",
+   "paywalled": false
+  },
+  {
+   "title": "United States (second source)",
+   "url": "https://www.pbs.org/newshour/politics/schumer-is-reelected-democratic-leader-defeating-an-insurgent-challenge-from-van-hollen",
+   "paywalled": false
+  },
+  {
+   "title": "United States / China (second source)",
+   "url": "https://www.nbcnews.com/politics/politics-news/live-blog/supreme-court-arguments-ar15-ban-trump-nvidia-live-updates-rcna612276",
+   "paywalled": false
+  },
+  {
+   "title": "Free Malaysia Today (Reuters)",
+   "url": "https://www.freemalaysiatoday.com/category/business/2026/12/03/india-flags-positive-signs-from-us-trade-talks-in-new-delhi",
+   "paywalled": false
+  },
+  {
+   "title": "Excélsior",
+   "url": "https://www.excelsior.com.mx/opinion/leo-zuckermann/marque-1-800-narcopolitico",
+   "paywalled": false
+  },
+  {
+   "title": "Infobae",
+   "url": "https://www.infobae.com/venezuela/2026/12/02/delcy-rodriguez-anuncio-nuevas-excarcelaciones-de-presos-politicos-ante-la-presion-internacional/",
+   "paywalled": false
+  },
+  {
+   "title": "Venezuela (second source)",
+   "url": "https://confirmado.com.ve/delcy-rodriguez-anuncia-indultos-para-diciembre-y-presenta-el-plan-venezuela-renace-ante-la-asamblea-nacional/",
+   "paywalled": false
+  },
+  {
+   "title": "Jamaica Observer (AFP)",
+   "url": "https://www.jamaicaobserver.com/2026/12/01/haiti-pm-says-security-forces-reclaim-gang-stronghold/",
+   "paywalled": false
+  },
+  {
+   "title": "Haiti (second source)",
+   "url": "https://www.jamaicaobserver.com/2026/12/02/haiti-launches-new-operation-gang-controlled-territory/",
+   "paywalled": false
+  },
+  {
+   "title": "Radio Tucumán",
+   "url": "https://radiotucuman.com.ar/nota/47174/super-jueves-en-el-congreso-el-senado-suspendio-las-paso-y-diputados-dio-media-sancion-al-presupuesto-2027-con-cambios-en-universidades",
+   "paywalled": false
+  },
+  {
+   "title": "Argentina (second source)",
+   "url": "https://www.perfil.com/politica/presupuesto-2027-el-senado-mantendra-los-fondos-universitarios-y-milei-no-descarta-el-veto-ahqou3D7akJT",
+   "paywalled": false
+  },
+  {
+   "title": "Infobae",
+   "url": "https://www.infobae.com/america/america-latina/2026/12/02/guayaquil-sigue-sin-definir-a-su-nueva-alcaldesa-apenas-3512-votos-separan-a-las-candidatas/",
+   "paywalled": false
+  },
+  {
+   "title": "Ecuador (second source)",
+   "url": "https://www.primicias.ec/politica/elecciones/seccionales-adelantadas-2027/resutados-cne-alcaldia-guayaquil-viteri-icaza-voto-ecuador-guayas-pichincha-2diciembre-138466/",
+   "paywalled": false
+  },
+  {
+   "title": "Diário do Grande ABC",
+   "url": "https://www.dgabc.com.br/Noticia/4372023/lula-decide-deixar-indicacao-ao-stf-para-proximo-ano",
+   "paywalled": false
+  },
+  {
+   "title": "Brazil (second source)",
+   "url": "https://paraibaonline.com.br/politica/2026/12/02/lula-devera-anunciar-o-seu-novo-ministerio-na-proxima-semana/",
+   "paywalled": false
+  },
+  {
+   "title": "BioBioChile",
+   "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/01/encuesta-cep-69-desaprueba-el-gobierno-de-jose-antonio-kast-y-21-lo-aprueba.shtml",
+   "paywalled": false
+  },
+  {
+   "title": "Chile (second source)",
+   "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/02/matthei-emplaza-a-kast-a-dar-un-cambio-de-timon-y-cuestiona-su-interes-en-articular-una-coalicion.shtml",
+   "paywalled": false
+  },
+  {
+   "title": "Radio Paulina",
+   "url": "https://radiopaulina.cl/2026/12/03/choferes-bolivia-reunion-gobierno-paro-diesel",
+   "paywalled": false
+  },
+  {
+   "title": "Infobae",
+   "url": "https://www.infobae.com/america/america-latina/2026/12/03/el-gobierno-de-bolivia-cerrara-seis-empresas-estatales-deficitarias-del-sector-productivo/",
+   "paywalled": false
+  },
+  {
+   "title": "Euronews",
+   "url": "https://www.euronews.com/2026/12/03/at-least-24-killed-in-russian-strikes-across-ukraine-with-four-more-dead-in-kyiv-shopping-",
+   "paywalled": false
+  },
+  {
+   "title": "Ukraine / Russia / Germany (second source)",
+   "url": "https://www.aljazeera.com/news/2026/12/3/as-rubio-warns-ukraine-war-could-spread-how-could-nato-be-drawn-in",
+   "paywalled": false
+  },
+  {
+   "title": "Euronews",
+   "url": "https://www.euronews.com/2026/12/02/rubio-meets-nato-ministers-amid-deepening-divisions-over-russia",
+   "paywalled": false
+  },
+  {
+   "title": "NATO / Poland / United States (second source)",
+   "url": "https://www.eurointegration.com.ua/eng/news/2026/12/2/7251240/",
+   "paywalled": false
+  },
+  {
+   "title": "Iran / United States (second source)",
+   "url": "https://gulfnews.com/world/mena/us-challenges-iran-over-hormuz-blockade-i-like-to-see-them-try-1.500769443",
+   "paywalled": false
+  },
+  {
+   "title": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/2/whats-behind-netanyahus-call-for-protests-against-eisenkots-coalition",
+   "paywalled": false
+  },
+  {
+   "title": "Israel (second source)",
+   "url": "https://www.timesofisrael.com/liveblog-december-02-2026/",
+   "paywalled": false
+  },
+  {
+   "title": "OkayAfrica",
+   "url": "https://www.okayafrica.com/today-in-africa-december-2-2026-east-africa-mourns-ugandan-music-legend-jose-chameleone-uae-pulls-out-of-sudan-peace-mediation-group/1442511",
+   "paywalled": false
+  }
+ ]
+}
