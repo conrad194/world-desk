@@ -3376,6 +3376,50 @@
    "checkDate": "2027-01-10",
    "happened": "",
    "eventId": "E-261203-13"
+  },
+  {
+   "id": "W-261203-04",
+   "dateAdded": "2026-12-03",
+   "place": "Poland",
+   "domain": "Politics & government",
+   "what": "Sejm third reading and final vote on the 2027 budget, including the Left's 100m zł cut to the President's Chancellery",
+   "expected": "Sejm schedule via Prawo.pl / money.pl: vote Dec 4; Senate Dec 8",
+   "checkDate": "2026-12-04",
+   "happened": "",
+   "eventId": "E-261203-19"
+  },
+  {
+   "id": "W-261203-05",
+   "dateAdded": "2026-12-03",
+   "place": "Poland",
+   "domain": "Economy, business & markets",
+   "what": "What Glapiński signals at his Dec 3 press conference on rate hikes in early 2027",
+   "expected": "NBP/Rzeczpospolita: press conference Dec 3, 15:00",
+   "checkDate": "2026-12-04",
+   "happened": "",
+   "eventId": "E-261203-25"
+  },
+  {
+   "id": "W-261203-06",
+   "dateAdded": "2026-12-03",
+   "place": "Poland",
+   "domain": "Law, courts & regulation",
+   "what": "Tribunal assembly (Korwin-Piotrowska camp) votes again on lifting Święczkowski's immunity in the Pegasus case",
+   "expected": "Korwin-Piotrowska order for Dec 17, 09:00 (TVN24/PAP)",
+   "checkDate": "2026-12-17",
+   "happened": "",
+   "eventId": "E-261203-24"
+  },
+  {
+   "id": "W-261203-07",
+   "dateAdded": "2026-12-03",
+   "place": "Poland",
+   "domain": "Health, medicine & food safety",
+   "what": "Sejm accepts the Senate amendments to the SZNUR reimbursement reform, and the President's decision",
+   "expected": "Alert Medyczny: Sejm vote Dec 3, then 21 days for the President",
+   "checkDate": "2026-12-24",
+   "happened": "",
+   "eventId": "E-261203-30"
   }
  ]
 }

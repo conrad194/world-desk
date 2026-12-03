@@ -1295,6 +1295,54 @@
    "newsLink": "https://www.reed.senate.gov/news/releases/to-crack-through-trump-doj-stonewalling-congress-passes-epstein-transparency-act-ii",
    "eventId": "E-261203-05",
    "lastChecked": "2026-12-03"
+  },
+  {
+   "id": "R-261203-02",
+   "dateLogged": "2026-12-03",
+   "place": "EU (applies in Poland)",
+   "body": "European Union (AI Act, as amended by the Digital Omnibus on AI)",
+   "name": "AI Act provisions applying from 2 Dec 2026: Art. 5(1)(ba)-(bb) bans and Art. 50(2) machine-readable marking",
+   "changes": "Bans using AI to make realistic sexual images or video of identifiable people without consent and to generate child sexual abuse material; providers must mark AI-generated content in machine-readable form.",
+   "affects": "AI providers and users in Poland; victims of deepfakes",
+   "stage": "In force",
+   "commentDeadline": "",
+   "effectiveDate": "2026-12-02",
+   "officialLink": "",
+   "newsLink": "https://www.prawo.pl/biznes/ai-act-od-2-grudnia-2026-nowe-zakazy-i-obowiazki,1559158.html",
+   "eventId": "E-261203-31",
+   "lastChecked": "2026-12-03"
+  },
+  {
+   "id": "R-261203-03",
+   "dateLogged": "2026-12-03",
+   "place": "Poland",
+   "body": "Sejm (government bill, print 3267)",
+   "name": "Amendment to the act on state aid in raising children: automatic renewal of 800+",
+   "changes": "ZUS renews 800+ automatically each benefit period if the family's situation is unchanged; no yearly application.",
+   "affects": "About 4.5 million families receiving 800+",
+   "stage": "Proposed",
+   "commentDeadline": "",
+   "effectiveDate": "",
+   "officialLink": "",
+   "newsLink": "https://kaszuby24.pl/800-plus-bez-corocznego-wniosku-od-czerwca-2027-zus-sam-przedluzy-swiadczenie/",
+   "eventId": "E-261203-32",
+   "lastChecked": "2026-12-03"
+  },
+  {
+   "id": "R-261203-04",
+   "dateLogged": "2026-12-03",
+   "place": "Poland",
+   "body": "Sejm / Council of Ministers",
+   "name": "2027 Budget Act (prints 3150, 3387)",
+   "changes": "Sets 2027 state revenue at 696.4bn zł, spending at 977.6bn zł and the deficit at 281.2bn zł; 198.1bn zł for defence.",
+   "affects": "Everyone; public institutions",
+   "stage": "Proposed",
+   "commentDeadline": "",
+   "effectiveDate": "2027-01-01",
+   "officialLink": "",
+   "newsLink": "https://www.prawo.pl/podatki/projekt-budzetu-2027-po-drugim-czytaniu-w-sejmie,1554383.html",
+   "eventId": "E-261203-19",
+   "lastChecked": "2026-12-03"
   }
  ]
 }
