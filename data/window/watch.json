@@ -3475,6 +3475,17 @@
    "checkDate": "2026-12-16",
    "happened": "",
    "eventId": "E-261203-62"
+  },
+  {
+   "id": "W-261203-13",
+   "dateAdded": "2026-12-03",
+   "place": "US–Poland",
+   "domain": "Defense, security & crime",
+   "what": "Signing of a seventh tranche of the US Foreign Military Financing loan for Polish arms purchases (discussed in Washington on Dec 1–2)",
+   "expected": "Sobkowiak-Czarnecka (via WP/PAP) says it was on the agenda with the State Department; no date given",
+   "checkDate": "2027-01-31",
+   "happened": "",
+   "eventId": "E-261203-63"
   }
  ]
 }

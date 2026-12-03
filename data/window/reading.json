@@ -1907,6 +1907,30 @@
    "language": "English",
    "url": "https://www.newslaundry.com/2026/12/02/they-say-they-dont-have-budget-when-50000-workers-marched-in-capital-on-delimitation-vote-day",
    "why": "Ground reporting from the CITU march, with workers' own accounts of wages and the labour codes."
+  },
+  {
+   "id": "RL-261203-09",
+   "dateAdded": "2026-12-03",
+   "place": "US–Poland",
+   "domain": "Defense, security & crime",
+   "title": "Amerykanie przeanalizowali koszt budowy stałej bazy w Polsce. Są znaki zapytania",
+   "reporter": "Maciej Filipek",
+   "outlet": "RMF24",
+   "language": "Polish",
+   "url": "https://www.rmf24.pl/fakty/polska/news-amerykanie-przeanalizowali-koszt-budowy-stalej-bazy-w-polsce,nIdn,1028713",
+   "why": "Clearest Polish account of the EUCOM cost estimate and why it could affect the base decision"
+  },
+  {
+   "id": "RL-261203-10",
+   "dateAdded": "2026-12-03",
+   "place": "US–Poland",
+   "domain": "Foreign relations",
+   "title": "Rubio warns against widening the Ukraine war as Poland seeks missile shootdowns at NATO",
+   "reporter": "Lorne Cook",
+   "outlet": "AP via PBS NewsHour",
+   "language": "English",
+   "url": "https://www.pbs.org/newshour/world/rubio-warns-against-widening-the-ukraine-war-as-poland-seeks-missile-shootdowns-at-nato",
+   "why": "Shows where allies split on Poland's request to intercept threats, and what Washington's position is"
   }
  ]
 }
