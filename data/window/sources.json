@@ -3227,6 +3227,42 @@
    "lean": "Centre / trade",
    "status": "Watch",
    "dateAdded": "2026-12-03"
+  },
+  {
+   "id": "medianama",
+   "name": "MediaNama",
+   "type": "Outlet",
+   "place": "India",
+   "focus": "Tech policy, privacy, platform regulation",
+   "language": "English",
+   "url": "https://www.medianama.com/",
+   "lean": "specialist tech-policy, independent",
+   "status": "Watch",
+   "dateAdded": "2026-12-03"
+  },
+  {
+   "id": "northeast-news-nenews-in",
+   "name": "Northeast News (nenews.in)",
+   "type": "Outlet",
+   "place": "India",
+   "focus": "Northeast India regional news",
+   "language": "English",
+   "url": "https://nenews.in/",
+   "lean": "regional, unclear",
+   "status": "Watch",
+   "dateAdded": "2026-12-03"
+  },
+  {
+   "id": "india-tv-news",
+   "name": "India TV News",
+   "type": "Outlet",
+   "place": "India",
+   "focus": "National news, live results",
+   "language": "English",
+   "url": "https://www.indiatvnews.com/",
+   "lean": "mainstream commercial, centre-right",
+   "status": "Watch",
+   "dateAdded": "2026-12-03"
   }
  ]
 }

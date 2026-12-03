@@ -1343,6 +1343,22 @@
    "newsLink": "https://www.prawo.pl/podatki/projekt-budzetu-2027-po-drugim-czytaniu-w-sejmie,1554383.html",
    "eventId": "E-261203-19",
    "lastChecked": "2026-12-03"
+  },
+  {
+   "id": "R-261203-05",
+   "dateLogged": "2026-12-03",
+   "place": "India",
+   "body": "MeitY (Cyber Laws Division)",
+   "name": "Letter asking intermediaries to notify users of government takedowns under Rule 3(1)(d) IT Rules",
+   "changes": "Platforms are asked to tell users which content or account was acted on, when the government notice came, which authority sent it and under what legal provision",
+   "affects": "Social media users and platforms in India",
+   "stage": "Signed / published",
+   "commentDeadline": "",
+   "effectiveDate": "2026-11-30",
+   "officialLink": "",
+   "newsLink": "https://www.medianama.com/2026/12/223-it-ministry-social-media-intermediaries-users-ovt-content-takedown-orders/",
+   "eventId": "E-261203-55",
+   "lastChecked": "2026-12-03"
   }
  ]
 }

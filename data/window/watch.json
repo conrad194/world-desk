@@ -3442,6 +3442,39 @@
    "checkDate": "2026-12-09",
    "happened": "",
    "eventId": "E-261203-36"
+  },
+  {
+   "id": "W-261203-10",
+   "dateAdded": "2026-12-03",
+   "place": "India",
+   "domain": "Technology, AI & cyber",
+   "what": "Delhi HC hearing in ANI v. OpenAI, including OpenAI's argument that Indian copyright law does not reach training on overseas servers",
+   "expected": "MediaNama: next hearing Dec 5",
+   "checkDate": "2026-12-05",
+   "happened": "",
+   "eventId": ""
+  },
+  {
+   "id": "W-261203-11",
+   "dateAdded": "2026-12-03",
+   "place": "India",
+   "domain": "Technology, AI & cyber",
+   "what": "Delhi HC Division Bench on whether the RBI must require express consent for NBFC facial-recognition data (Bajaj Finance case)",
+   "expected": "Justice Jasmeet Singh's Nov 27 order: listed before DB-I on Dec 4 (MediaNama)",
+   "checkDate": "2026-12-04",
+   "happened": "",
+   "eventId": ""
+  },
+  {
+   "id": "W-261203-12",
+   "dateAdded": "2026-12-03",
+   "place": "US–India",
+   "domain": "Trade & tariffs",
+   "what": "Announcement or signing of the first tranche of the India–US BTA, and the final Section 301 tariff rates",
+   "expected": "MEA: 'advanced stage'; a possible G20 announcement Dec 14–15 is mentioned only in a related headline; USTR hearings end by late January",
+   "checkDate": "2026-12-16",
+   "happened": "",
+   "eventId": "E-261203-62"
   }
  ]
 }
