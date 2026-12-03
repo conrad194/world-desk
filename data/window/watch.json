@@ -3420,6 +3420,28 @@
    "checkDate": "2026-12-24",
    "happened": "",
    "eventId": "E-261203-30"
+  },
+  {
+   "id": "W-261203-08",
+   "dateAdded": "2026-12-03",
+   "place": "Kraków",
+   "domain": "Health, medicine & food safety",
+   "what": "City Hall proposal on rescuing the indebted Narutowicz hospital (in the 2027 budget)",
+   "expected": "City officials at the 2 Dec session: within two weeks (KRKnews)",
+   "checkDate": "2026-12-16",
+   "happened": "",
+   "eventId": "E-261203-35"
+  },
+  {
+   "id": "W-261203-09",
+   "dateAdded": "2026-12-03",
+   "place": "Kraków",
+   "domain": "Economy, business & markets",
+   "what": "Whether the council adopted (or added to the agenda) the 5 zł tourist fee resolution on 2 Dec or later",
+   "expected": "City secretary asked to add it on 2 Dec (KRKnews)",
+   "checkDate": "2026-12-09",
+   "happened": "",
+   "eventId": "E-261203-36"
   }
  ]
 }
