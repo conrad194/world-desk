@@ -3420,6 +3420,132 @@
      "why": "Detail on the 1971 Bay of Bengal episode in the example."
     }
    ]
+  },
+  {
+   "id": "L24",
+   "num": 24,
+   "unit": "US history",
+   "title": "The civil rights era",
+   "dateTaught": "2026-12-03",
+   "minutes": 13,
+   "pulledForward": false,
+   "prevQuestion": "What do NATO's Article 4 and Article 5 each allow, and which one fits a missile crossing into Polish airspace without causing an attack?",
+   "prevAnswer": "Article 4 lets any member call for consultations when it feels threatened; Article 5 treats an armed attack on one member as an attack on all. A stray missile or drone that threatens but does not clearly attack usually leads to Article 4 consultations, as Poland's past requests have shown, while Article 5 has been invoked only once, after 9/11.",
+   "body": "Lesson 21 ended with Reconstruction's promises abandoned: the Fourteenth and Fifteenth Amendments promised equal protection and the vote, but Southern states spent the next eighty years getting around them. This lesson is about how those promises were finally enforced in the 1950s and 1960s, and why the tools built then (court rulings, federal civil rights laws and money with conditions attached) still drive American arguments today.\n\n**The system being challenged.** After 1877, Southern legislatures passed the [#Jim Crow laws](https://en.wikipedia.org/wiki/Jim_Crow_laws), which separated Black and white Americans in schools, transport and public places, and used poll taxes, literacy tests and violence to keep Black citizens from voting. In [#Plessy v. Ferguson](https://en.wikipedia.org/wiki/Plessy_v._Ferguson) (1896) the Supreme Court approved this as \"separate but equal\". This was federalism (Lesson 10) at its worst: states ran their own elections and schools, and Washington looked away.\n\n**Step one: the courts.** Lawyers of the NAACP, led by [@Thurgood Marshall](https://en.wikipedia.org/wiki/Thurgood_Marshall), attacked segregation case by case. In [#Brown v. Board of Education](https://en.wikipedia.org/wiki/Brown_v._Board_of_Education) (1954) a unanimous Supreme Court ruled that separate schools were inherently unequal. This is judicial review (Lesson 8) changing a whole society, but a ruling cannot enforce itself, and many Southern states resisted for years.\n\n**Step two: the streets.** In 1955 [@Rosa Parks](https://en.wikipedia.org/wiki/Rosa_Parks) refused to give up her bus seat in Alabama, starting the [#Montgomery bus boycott](https://en.wikipedia.org/wiki/Montgomery_bus_boycott) and bringing a young pastor, [@Martin Luther King Jr.](https://en.wikipedia.org/wiki/Martin_Luther_King_Jr.), to national leadership. His method of mass non-violent protest drew directly on [@Mahatma Gandhi](https://en.wikipedia.org/wiki/Mahatma_Gandhi). Television brought the police dogs and fire hoses to every living room, and the Cold War (Lesson 23) made segregation a propaganda gift to Moscow.\n\n> King travelled to India in February 1959, calling it a pilgrimage, and met Prime Minister [@Jawaharlal Nehru](https://en.wikipedia.org/wiki/Jawaharlal_Nehru).\n\n**Step three: Congress.** After the [#March on Washington for Jobs and Freedom](https://en.wikipedia.org/wiki/March_on_Washington_for_Jobs_and_Freedom) and the assassination of [@John F. Kennedy](https://en.wikipedia.org/wiki/John_F._Kennedy), President [@Lyndon B. Johnson](https://en.wikipedia.org/wiki/Lyndon_B._Johnson) pushed through the [#Civil Rights Act of 1964](https://en.wikipedia.org/wiki/Civil_Rights_Act_of_1964). Southern senators filibustered it for weeks, and only a cloture vote ended the debate (the Senate rules from Lesson 6). The act banned discrimination in hotels, restaurants and jobs, and its Title VI let Washington cut off federal money to any programme that discriminated. After the [#Selma to Montgomery marches](https://en.wikipedia.org/wiki/Selma_to_Montgomery_marches), the [#Voting Rights Act of 1965](https://en.wikipedia.org/wiki/Voting_Rights_Act_of_1965) banned literacy tests and made states with a history of discrimination get federal approval before changing voting rules.\n\n> Johnson signed the Civil Rights Act at the White House on 2 July 1964, the same day Congress gave final approval.\n\n**The funding lever lives on.** The Title VI model, in which you accept federal money and therefore accept federal rules, was copied in [#Title IX](https://en.wikipedia.org/wiki/Title_IX) of 1972 for sex discrimination in schools. Its limits are still argued over. The Supreme Court removed the Voting Rights Act's pre-approval formula in [#Shelby County v. Holder](https://en.wikipedia.org/wiki/Shelby_County_v._Holder) (2013), and in April 2026 [#Louisiana v. Callais](https://en.wikipedia.org/wiki/Louisiana_v._Callais) sharply narrowed when states may draw districts by race. Supporters call these decisions a return to colour-blind law; critics say they undo the act's protections.\n\n**India's different answer.** India faced its own inherited hierarchy, caste, and chose a different tool. Led by [@B. R. Ambedkar](https://en.wikipedia.org/wiki/B._R._Ambedkar), himself born a Dalit, the Constitution's Article 17 abolished untouchability, and it went further than the US ever did by reserving seats in the Lok Sabha and state assemblies for Scheduled Castes and Scheduled Tribes, in proportion to their population. The US banned discrimination; India also guaranteed representation.\n\n> Ambedkar led the [#Mahad Satyagraha](https://en.wikipedia.org/wiki/Mahad_Satyagraha) in 1927, when Dalits drank from a tank in Mahad from which they had been barred.\n\n**Poland's different story.** Communist Poland's constitution promised equality, but rights depended on the party. In the [#1968 Polish political crisis](https://en.wikipedia.org/wiki/1968_Polish_political_crisis), the same year King was killed, the regime crushed student protests and drove out thousands of Polish Jews in an antisemitic campaign. Polish dissidents' later rights movement (Lesson 31) grew out of that experience.",
+   "comparison": [
+    {
+     "aspect": "Group facing legal exclusion",
+     "US": "Black Americans under the [#Jim Crow laws](https://en.wikipedia.org/wiki/Jim_Crow_laws)",
+     "Poland": "Political opponents of the regime; Polish Jews targeted in the [#1968 Polish political crisis](https://en.wikipedia.org/wiki/1968_Polish_political_crisis)",
+     "India": "Dalits (formerly 'untouchables') and Adivasi communities under caste hierarchy"
+    },
+    {
+     "aspect": "Key legal turning point",
+     "US": "[#Brown v. Board of Education](https://en.wikipedia.org/wiki/Brown_v._Board_of_Education) (1954); [#Civil Rights Act of 1964](https://en.wikipedia.org/wiki/Civil_Rights_Act_of_1964)",
+     "Poland": "1997 Constitution, Article 32: equality before the law and a ban on discrimination",
+     "India": "Constitution of 1950, Article 17 abolishes untouchability"
+    },
+    {
+     "aspect": "Main tool",
+     "US": "Anti-discrimination law, court orders and conditions on federal money (Title VI, [#Title IX](https://en.wikipedia.org/wiki/Title_IX))",
+     "Poland": "Constitutional rights enforced by courts and the Ombudsman (Rzecznik Praw Obywatelskich)",
+     "India": "Reservations: quotas in legislatures, government jobs and universities"
+    },
+    {
+     "aspect": "Voting rights",
+     "US": "[#Voting Rights Act of 1965](https://en.wikipedia.org/wiki/Voting_Rights_Act_of_1965), later narrowed by [#Shelby County v. Holder](https://en.wikipedia.org/wiki/Shelby_County_v._Holder) and [#Louisiana v. Callais](https://en.wikipedia.org/wiki/Louisiana_v._Callais)",
+     "Poland": "Universal suffrage on paper since 1918; free elections only from 1989",
+     "India": "Universal adult suffrage from the first election, plus seats reserved for Scheduled Castes and Tribes"
+    },
+    {
+     "aspect": "Leading figure",
+     "US": "[@Martin Luther King Jr.](https://en.wikipedia.org/wiki/Martin_Luther_King_Jr.)",
+     "Poland": "–",
+     "India": "[@B. R. Ambedkar](https://en.wikipedia.org/wiki/B._R._Ambedkar)"
+    }
+   ],
+   "keyTerms": [
+    {
+     "term": "Jim Crow",
+     "meaning": "The system of state segregation and voter suppression laws in the US South from the late 1870s to the 1960s, approved by the Supreme Court in [#Plessy v. Ferguson](https://en.wikipedia.org/wiki/Plessy_v._Ferguson)."
+    },
+    {
+     "term": "Filibuster and cloture",
+     "meaning": "A filibuster is prolonged Senate debate used to block a vote; cloture is the supermajority vote that ends it. Southern senators used it against the 1964 act."
+    },
+    {
+     "term": "Title VI",
+     "meaning": "The part of the 1964 Civil Rights Act that bars discrimination in any programme receiving federal money, giving Washington a funding lever over states and schools."
+    },
+    {
+     "term": "Preclearance",
+     "meaning": "The Voting Rights Act rule requiring states with a record of discrimination to get federal approval before changing voting rules; its coverage formula was struck down in 2013."
+    },
+    {
+     "term": "Aarakshan (reservation)",
+     "meaning": "India's system of quotas for Scheduled Castes, Scheduled Tribes and other groups in legislatures, public jobs and education, designed by the Constituent Assembly under [@B. R. Ambedkar](https://en.wikipedia.org/wiki/B._R._Ambedkar)."
+    }
+   ],
+   "example": "**Little Rock, 1957.** Three years after Brown, nine Black students enrolled at Central High School in Little Rock, Arkansas. Governor [@Orval Faubus](https://en.wikipedia.org/wiki/Orval_Faubus) sent the state's National Guard to keep them out, and white crowds surrounded the school. President [@Dwight D. Eisenhower](https://en.wikipedia.org/wiki/Dwight_D._Eisenhower), no enthusiast for fast change, decided a state could not defy the Supreme Court. He put the Arkansas Guard under federal command and sent the 101st Airborne Division to escort the [#Little Rock Nine](https://en.wikipedia.org/wiki/Little_Rock_Nine) to class. It was the clearest test of Lessons 8 and 10 together: a court ruling meant little until the federal government was willing to use force against a state. Faubus closed Little Rock's high schools the next year rather than integrate, showing how long resistance could last.",
+   "inTheNews": "The Rajya Sabha votes today on the 850-seat delimitation amendment, which would also start the women's quota from the [#One Hundred and Sixth Amendment of the Constitution of India](https://en.wikipedia.org/wiki/One_Hundred_and_Sixth_Amendment_of_the_Constitution_of_India): India again guaranteeing representation by reserving seats. In Maine, a federal judge ruled in the Title IX sports case that the state had no clear notice that taking federal money meant excluding transgender girls, a fight over the funding lever the 1964 act created.",
+   "newsEvents": [
+    "E-261203-46",
+    "E-261203-12"
+   ],
+   "check": [
+    {
+     "q": "Brown v. Board of Education (1954) ruled school segregation unconstitutional, yet many Southern schools stayed segregated for a decade. Why?",
+     "options": [
+      "The ruling applied only to universities",
+      "A court ruling cannot enforce itself; it needed federal laws, funding pressure and sometimes troops",
+      "Congress overturned Brown in 1956",
+      "The ruling was by a 5–4 vote and so was not binding"
+     ],
+     "answer": 1,
+     "explain": "Courts declare what the law is, but enforcement depends on the executive and Congress. Change sped up only after the 1964 act let Washington cut off funds to segregated schools."
+    },
+    {
+     "q": "How does the Maine Title IX case in today's news connect to the Civil Rights Act of 1964?",
+     "options": [
+      "Title IX copied Title VI's model: accept federal money and you accept federal anti-discrimination rules",
+      "The 1964 act created women's sports leagues",
+      "Title IX was part of the Voting Rights Act",
+      "Maine refused to ratify the Civil Rights Act"
+     ],
+     "answer": 0,
+     "explain": "Title IX (1972) used the same conditional-funding design as Title VI. The judge's question was whether the conditions were stated clearly enough when Maine took the money."
+    },
+    {
+     "q": "What is the main difference between the US and Indian approaches to past discrimination in politics?",
+     "options": [
+      "India banned elections for upper castes",
+      "The US reserves House seats for minorities, India does not",
+      "The US mainly bans discrimination, while India also reserves legislative seats for Scheduled Castes and Tribes",
+      "Neither country has any laws on the subject"
+     ],
+     "answer": 2,
+     "explain": "US law forbids discrimination and has limited race-conscious districting, which the Supreme Court narrowed in 2026. India's Constitution guarantees seats in proportion to population, and the women's quota extends that idea."
+    }
+   ],
+   "recallQ": "Why did the 1964 Civil Rights Act need Title VI, a rule about federal money, in addition to banning discrimination outright?",
+   "recallA": "Many Southern states ignored court rulings like Brown, and Washington has limited direct power over state-run schools and services. Title VI let the federal government cut off funding to any programme that discriminated, which pushed desegregation much faster. The same funding lever was later used in Title IX and is still fought over in court.",
+   "readMore": [
+    {
+     "title": "Congress and the Civil Rights Act of 1964",
+     "url": "https://www.archives.gov/legislative/features/civil-rights-1964/index.html",
+     "why": "The National Archives' document-by-document account of how the act got through Congress, including the cloture vote."
+    },
+    {
+     "title": "Civil Rights Act (United States, 1964)",
+     "url": "https://www.britannica.com/event/Civil-Rights-Act-United-States-1964",
+     "why": "An encyclopedia summary of what each part of the act did."
+    },
+    {
+     "title": "Article 17: Abolition of Untouchability",
+     "url": "https://www.constitutionofindia.net/articles/article-17-abolition-of-untouchability/",
+     "why": "The text of India's Article 17 and the Constituent Assembly debate that adopted it."
+    }
+   ]
   }
  ]
 }
