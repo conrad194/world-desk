@@ -1,0 +1,935 @@
+{
+ "date": "2026-12-03",
+ "top5": [
+  {
+   "text": "India's Rajya Sabha votes today on the 850-seat delimitation and women's quota amendment; head counts put the NDA near, but not clearly at, the 163 votes needed.",
+   "place": "India",
+   "links": [
+    {
+     "label": "All India Radio",
+     "url": "https://newsonair.gov.in/rajya-sabha-takes-up-constitution-132nd-amendment-delimitation-uts-laws-bills-for-consideration-and-passing/"
+    }
+   ]
+  },
+  {
+   "text": "Trump says he no longer needs an Iran deal and will keep the blockade; Gulf tanker attacks pushed Brent toward $96 and hit Indian markets.",
+   "place": "US",
+   "links": [
+    {
+     "label": "Stars and Stripes",
+     "url": "https://www.stripes.com/theaters/middle_east/2026-12-02/iran-blockade-trump-diplomacy-economic-pressure-23640543.html"
+    }
+   ]
+  },
+  {
+   "text": "Poland's permanent US base decision is 'on Trump's desk'; Warsaw says Washington confirmed the PAC-3 Patriot service centre in writing.",
+   "place": "US–Poland",
+   "links": [
+    {
+     "label": "Portal Obronny / PAP",
+     "url": "https://portalobronny.se.pl/polityka-obronna/sobkowiak-czarnecka-o-przyszlosci-stalej-bazy-usa-w-polsce-aa-qdJJ-io2L-BeJC.html"
+    }
+   ]
+  },
+  {
+   "text": "The MPC held rates at 3.75%; the 2027 budget cleared its second reading, with the final Sejm vote on Friday.",
+   "place": "Poland",
+   "links": [
+    {
+     "label": "Forsal",
+     "url": "https://forsal.pl/gospodarka/artykuly/11410479,rpp-pozostawila-stopy-procentowe-bez-zmian-inflacja-spada-ale-ryzyk.html"
+    }
+   ]
+  },
+  {
+   "text": "Kraków's cheaper 20/40-minute tickets slipped to the Dec 16 council session, as the 2027 budget's first reading showed an 8.8% deficit.",
+   "place": "Kraków",
+   "links": [
+    {
+     "label": "Radio Kraków",
+     "url": "https://radiokrakow.pl/wiadomosci/krakow/goraca-sesja-rady-miasta-krakowa-budzet-partnerstwo-z-lwowem-i-bilety/188444"
+    }
+   ]
+  }
+ ],
+ "places": {
+  "US": [
+   {
+    "id": "E-261203-01",
+    "domain": "Law, courts & regulation",
+    "text": "**Supreme Court looks split on AR-15 bans:** At Wednesday's argument the conservatives pressed the states, the liberals defended the bans, and Roberts, Barrett and Kavanaugh look like the deciding votes. A ruling is due by summer.",
+    "tier": 1,
+    "verification": "Confirmed",
+    "thread": "",
+    "links": [
+     {
+      "label": "CBS News",
+      "url": "https://www.cbsnews.com/news/supreme-court-ar-15-semiautomatic-weapons-bans-connecticut-cook-county/"
+     },
+     {
+      "label": "Second source",
+      "url": "https://www.forbes.com/sites/alisondurkee/2026/12/02/supreme-court-signals-it-may-strike-down-bans-on-semiautomatic-rifles/"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261203-02",
+    "domain": "Law, courts & regulation",
+    "text": "**Fort Hood shooter's execution reset for Saturday:** An appeals court lifted the stay, and the Army moved Nidal Hasan's firing-squad execution to Dec 5. His ACLU lawyers plan a Supreme Court appeal.",
+    "tier": 1,
+    "verification": "Confirmed",
+    "thread": "",
+    "links": [
+     {
+      "label": "Politico",
+      "url": "https://www.yahoo.com/news/us/articles/appeals-court-clears-way-fort-000225138.html"
+     },
+     {
+      "label": "Second source",
+      "url": "https://www.christianindex.org/stories/army-says-it-will-execute-ex-maj-nidal-hasan-on-saturday-for-fort-hood-massacre,109154"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261203-03",
+    "domain": "Politics & government",
+    "text": "**Stopgap talks centre on a March deadline:** Negotiators are eyeing a three-month funding bill, but Democrats are split over forcing a shutdown to cut off offensive Iran-war funds, with nine days left.",
+    "tier": 1,
+    "verification": "Reported",
+    "thread": "US–Iran war and negotiations",
+    "links": [
+     {
+      "label": "Bloomberg",
+      "url": "https://uk.finance.yahoo.com/news/shutdown-talks-pick-democrats-press-210749384.html"
+     },
+     {
+      "label": "Second source",
+      "url": "https://www.yahoo.com/news/politics/articles/more-dems-balking-pushing-shutdown-225916503.html"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261203-04",
+    "domain": "Foreign relations",
+    "text": "**Trump drops push for Iran deal:** Trump says he no longer needs an agreement and will keep the blockade. Tehran vows to keep Hormuz shut, and the NYT reports at least 15 escorted ships hit since mid-November.",
+    "tier": 1,
+    "verification": "Reported",
+    "thread": "US–Iran war and negotiations",
+    "links": [
+     {
+      "label": "Stars and Stripes",
+      "url": "https://www.stripes.com/theaters/middle_east/2026-12-02/iran-blockade-trump-diplomacy-economic-pressure-23640543.html"
+     },
+     {
+      "label": "Second source",
+      "url": "https://gvwire.com/2026/12/02/iran-is-hitting-ships-and-us-drones-as-hormuz-fighting-escalates/"
+     }
+    ],
+    "paywalled": false
+   }
+  ],
+  "Poland": [
+   {
+    "id": "E-261203-19",
+    "domain": "Politics & government",
+    "text": "**The 2027 budget cleared its second reading** in the Sejm and went back to committee: a 281.2bn zł deficit and 198bn zł for defence, with the final vote set for Friday, Dec 4.",
+    "tier": 1,
+    "verification": "Confirmed",
+    "thread": "Poland public finances and credit ratings",
+    "links": [
+     {
+      "label": "Prawo.pl",
+      "url": "https://www.prawo.pl/podatki/projekt-budzetu-2027-po-drugim-czytaniu-w-sejmie,1554383.html"
+     },
+     {
+      "label": "Second source",
+      "url": "https://www.rp.pl/budzet-i-podatki/art45575951-pis-i-konfederacja-chca-odrzucenia-projektu-budzetu-na-2027-r-lewica-zglosila-poprawke"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261203-25",
+    "domain": "Economy, business & markets",
+    "text": "**The MPC held the reference rate at 3.75%** as expected, flagging fiscal policy and energy prices as risks; markets price a possible hike in 2027.",
+    "tier": 1,
+    "verification": "Confirmed",
+    "thread": "Poland monetary policy and NBP",
+    "links": [
+     {
+      "label": "Forsal.pl",
+      "url": "https://forsal.pl/gospodarka/artykuly/11410479,rpp-pozostawila-stopy-procentowe-bez-zmian-inflacja-spada-ale-ryzyk.html"
+     },
+     {
+      "label": "Second source",
+      "url": "https://strefainwestorow.pl/wiadomosci/20261202/dalsze-decyzje-rpp-nadal-zalezne-od-danych-polityka-fiskalna-ceny-energii-i"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261203-20",
+    "domain": "Politics & government",
+    "text": "**The Left wants to cut 100m zł from the President's Chancellery** in the 2027 budget, openly linking it to Nawrocki's vetoes; the Sejm votes on Friday.",
+    "tier": 2,
+    "verification": "Confirmed",
+    "thread": "President–government conflict in Poland",
+    "links": [
+     {
+      "label": "money.pl",
+      "url": "https://www.money.pl/finanse/odwet-za-weto-lewica-chce-sciac-budzet-kancelarii-prezydenta-7357309633214688a.html"
+     },
+     {
+      "label": "Second source",
+      "url": "https://wpolityce.pl/polityka/zemsta-na-prezydencie-pod-haslem-pomocy-spolecznej-oto-plan-lewicy,311111"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261203-21",
+    "domain": "Politics & government",
+    "text": "**PSL will run alone in 2027,** Kosiniak-Kamysz said, then met Konfederacja's Mentzen, who posted 'let's count the votes', fuelling speculation about the coalition's future.",
+    "tier": 2,
+    "verification": "Confirmed",
+    "thread": "Polish coalition stability and Polska 2050",
+    "links": [
+     {
+      "label": "Notes from Poland",
+      "url": "https://notesfrompoland.com/2026/12/02/polish-junior-ruling-party-leader-says-they-will-stand-independently-at-2027-elections/"
+     },
+     {
+      "label": "Second source",
+      "url": "https://www.rp.pl/polityka/art45580291-niespodziewane-spotkanie-wladz-psl-i-nowej-nadziei-mentzen-panowie-policzmy-glosy"
+     }
+    ],
+    "paywalled": false
+   }
+  ],
+  "Kraków": [
+   {
+    "id": "E-261203-34",
+    "domain": "Infrastructure, transport & housing",
+    "text": "**Cheaper short tickets delayed again:** the 20/40-minute fare resolution was pulled from the 2 Dec council session because union opinions were missing. The vote moves to 16 Dec.",
+    "tier": 1,
+    "verification": "Confirmed",
+    "thread": "Kraków transit and fares",
+    "links": [
+     {
+      "label": "Radio Kraków",
+      "url": "https://radiokrakow.pl/wiadomosci/krakow/goraca-sesja-rady-miasta-krakowa-budzet-partnerstwo-z-lwowem-i-bilety/188444"
+     },
+     {
+      "label": "Second source",
+      "url": "https://krknews.pl/budzet-prognoza-finansowa-zmiany-w-taryfie-biletowej-trwa-67-sesja-rady-miasta-krakowa-relacja-live/"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261203-35",
+    "domain": "Economy, business & markets",
+    "text": "**2027 budget first reading:** an 11.9bn zł spending plan with an 8.8% deficit and cuts to culture, health and sport. The health committee opposes it over the Narutowicz hospital, and Gibała pledges balance within two years.",
+    "tier": 1,
+    "verification": "Confirmed",
+    "thread": "Kraków city finances and the 2027 budget",
+    "links": [
+     {
+      "label": "KRKnews",
+      "url": "https://krknews.pl/budzet-prognoza-finansowa-zmiany-w-taryfie-biletowej-trwa-67-sesja-rady-miasta-krakowa-relacja-live/"
+     },
+     {
+      "label": "Second source",
+      "url": "https://radiokrakow.pl/wiadomosci/krakow/goraca-sesja-rady-miasta-krakowa-budzet-partnerstwo-z-lwowem-i-bilety/188444"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261203-36",
+    "domain": "Economy, business & markets",
+    "text": "**Property tax and tourist fee back on the table:** City Hall asked councillors on 2 Dec to add both resolutions to the agenda. No result was reported by the end of the live coverage.",
+    "tier": 2,
+    "verification": "Single-source",
+    "thread": "Kraków city finances and the 2027 budget",
+    "links": [
+     {
+      "label": "KRKnews",
+      "url": "https://krknews.pl/budzet-prognoza-finansowa-zmiany-w-taryfie-biletowej-trwa-67-sesja-rady-miasta-krakowa-relacja-live/"
+     }
+    ],
+    "paywalled": false
+   }
+  ],
+  "India": [
+   {
+    "id": "E-261203-46",
+    "domain": "Politics & government",
+    "text": "**Rajya Sabha votes today on delimitation:** after a full day of debate in which Modi asked for a unanimous vote, the 132nd Amendment package needs about 163 of 244 votes on Dec 3.",
+    "tier": 1,
+    "verification": "Confirmed",
+    "thread": "Delimitation and women's reservation amendment",
+    "links": [
+     {
+      "label": "All India Radio News / Times Now Navbhar",
+      "url": "https://newsonair.gov.in/rajya-sabha-takes-up-constitution-132nd-amendment-delimitation-uts-laws-bills-for-consideration-and-passing/"
+     },
+     {
+      "label": "Second source",
+      "url": "https://www.timesnowhindi.com/india/delimitation-bill-pm-modi-in-rajya-sabha-says-womens-reservation-is-a-collective-effort-to-win-the-trust-of-half-the-population-article-156600980"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261203-47",
+    "domain": "Politics & government",
+    "text": "**BJP sweeps Tripura civic polls:** the ruling party took over 95% of wards in 16 urban bodies counted on Dec 2, while the CPI(M) boycotted counting in seven, alleging rigging.",
+    "tier": 2,
+    "verification": "Reported",
+    "thread": "",
+    "links": [
+     {
+      "label": "Northeast News / India TV",
+      "url": "https://nenews.in/tripura/bjp-sweeps-tripura-municipal-elections-wins-302-wards-across-16-civic-bodies/72996/"
+     },
+     {
+      "label": "Second source",
+      "url": "https://www.indiatvnews.com/north-east/tripura/tripura-local-body-election-results-bjp-sweeps-16-urban-local-bodies-wins-323-wards-opposition-struggles-2026-12-02-1060928"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261203-48",
+    "domain": "Economy, business & markets",
+    "text": "**RBI MPC under way:** the decision is due Dec 4. Most economists expect a 25 bp hike to 5.75%, while SBI Research and Deutsche Bank now argue for 50 bp.",
+    "tier": 2,
+    "verification": "Reported",
+    "thread": "India oil shock and markets",
+    "links": [
+     {
+      "label": "Daily Excelsior",
+      "url": "https://www.dailyexcelsior.com/rbi-begins-monetary-policy-review-at-least-25-bps-rate-hike-likely-on-friday/"
+     }
+    ],
+    "paywalled": false
+   }
+  ]
+ },
+ "city": [
+  {
+   "kind": "Air quality",
+   "text": "Kraków was under a third-degree (highest) smog alert on 2 Dec until midnight. No alert notice for 3 Dec was found, so check the Powietrze Kraków app and krakow.pl before going out. Free transport was not confirmed.",
+   "link": "https://cowkrakowie.pl/2026/12/alarm-smogowy-w-krakowie-obowiazuje-trzeci-stopien-zagrozenia"
+  },
+  {
+   "kind": "Weather",
+   "text": "Hard frost continues (about -11°C on 2 Dec per Radio Kraków). Today's IMGW warnings could not be checked. City greenery board ZZM warns against walking or skating on frozen reservoirs such as Zalew Nowohucki.",
+   "link": "https://cowkrakowie.pl/2026/12/niebezpieczne-sceny-na-zalewie-nowohuckim"
+  },
+  {
+   "kind": "Closure",
+   "text": "Ul. Podłużna and the Podłużna–Becka junction: asphalt milling today (3 Dec), with brief traffic stoppages towards the Wola Village estate. Buses run normally.",
+   "link": "https://cowkrakowie.pl/2026/12/utrudnienia-na-kolejnej-ulicy-mozliwe-zatrzymanie-ruchu"
+  },
+  {
+   "kind": "Event",
+   "text": "84th Szopka Contest: cribs on show at the Mickiewicz monument, Main Square, 10:00–12:00, then a procession with a Bronowice folk band around noon and judging at Krzysztofory Palace.",
+   "link": "https://cowkrakowie.pl/2026/12/krakowskie-szopki-znow-pojawia-sie-na-rynku-glownym"
+  },
+  {
+   "kind": "Transit",
+   "text": "Fares unchanged for now: the 20/40-minute ticket resolution was postponed to the 16 Dec session. On 6 Dec children and young people ride Koleje Małopolskie and MLD buses all day for 1 zł.",
+   "link": "https://cowkrakowie.pl/2026/12/6-grudnia-przejazdy-za-1-zl-z-tej-oferty-skorzystaja-dzieci-i-mlodziez"
+  }
+ ],
+ "relations": {
+  "US–Poland": [
+   {
+    "id": "E-261203-63",
+    "domain": "Defense, security & crime",
+    "text": "**Base decision 'on Trump's desk'**: Deputy Defence Minister Sobkowiak-Czarnecka wrapped up Washington talks with no date for a decision, but says the US confirmed the PAC-3 service centre in writing.",
+    "tier": 2,
+    "verification": "Reported",
+    "thread": "Permanent US base in Poland",
+    "links": [
+     {
+      "label": "Portal Obronny",
+      "url": "https://portalobronny.se.pl/polityka-obronna/sobkowiak-czarnecka-o-przyszlosci-stalej-bazy-usa-w-polsce-aa-qdJJ-io2L-BeJC.html"
+     },
+     {
+      "label": "Second source",
+      "url": "https://wiadomosci.wp.pl/decyzja-na-biurku-trumpa-sobkowiak-o-stalej-bazie-usa-w-polsce-7357318109677824a"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261203-64",
+    "domain": "Defense, security & crime",
+    "text": "**EUCOM prices Poland base at $8.6bn+**: a Bloomberg-reported US military analysis says a permanent armoured-brigade base would take 5–7 years, with Poland paying about $4.6bn.",
+    "tier": 2,
+    "verification": "Reported",
+    "thread": "Permanent US base in Poland",
+    "links": [
+     {
+      "label": "RMF24",
+      "url": "https://www.rmf24.pl/fakty/polska/news-amerykanie-przeanalizowali-koszt-budowy-stalej-bazy-w-polsce,nIdn,1028713"
+     },
+     {
+      "label": "Second source",
+      "url": "https://kiosknews.app/article/111c44e16f261f0e"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261203-65",
+    "domain": "Foreign relations",
+    "text": "**Rubio backs Poland's right to down missiles**: in Brussels he said shooting them down over Ukraine should be coordinated with Kyiv; NATO reached no consensus on Warsaw's request.",
+    "tier": 2,
+    "verification": "Confirmed",
+    "thread": "US–Poland and Ukraine diplomacy",
+    "links": [
+     {
+      "label": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/world/rubio-warns-against-widening-the-ukraine-war-as-poland-seeks-missile-shootdowns-at-nato"
+     },
+     {
+      "label": "Second source",
+      "url": "https://pl.euronews.com/2026/12/02/zestrzeliwanie-rosyjskich-rakiet-przez-polske-rubio-stawia-sprawe-jasno"
+     }
+    ],
+    "paywalled": false
+   }
+  ],
+  "US–India": [
+   {
+    "id": "E-261203-62",
+    "domain": "Trade & tariffs",
+    "text": "**India–US trade round ends without readout**: the New Delhi talks (Nov 30–Dec 2) closed with no joint statement, signing date or next round announced; attention shifts to the mid-December G20.",
+    "tier": 2,
+    "verification": "Confirmed",
+    "thread": "India–US trade deal",
+    "links": [
+     {
+      "label": "Business Standard",
+      "url": "https://www.business-standard.com/amp/economy/news/india-us-to-conclude-3-day-talks-on-1st-phase-of-proposed-trade-pact-today-126120200303_1.html"
+     },
+     {
+      "label": "Second source",
+      "url": "https://morungexpress.com/india-us-conclude-fresh-round-of-trade-deal-talks"
+     }
+    ],
+    "paywalled": false
+   }
+  ],
+  "Poland–India": [],
+  "US–Poland–India": []
+ },
+ "rules": [
+  {
+   "id": "R-261026-09",
+   "name": "Draft fare resolution: return of 20-minute (4 zł) and 40-minute tickets; annual 365 zł ticket for doctoral students",
+   "place": "Kraków",
+   "body": "Rada Miasta Krakowa (mayor's draft)",
+   "stage": "Proposed",
+   "changes": "Replaces the 15- and 30-minute tickets introduced in March 2026 with 20- and 40-minute tickets, and extends the annual student ticket to doctoral students. The city estimates about 20 million zł a year in lost revenue.",
+   "affects": "All KMK public transport passengers.",
+   "effectiveDate": "2027-04-01",
+   "commentDeadline": "",
+   "officialLink": "https://www.bip.krakow.pl/_inc/rada/show_pdfdoc.php?id=146628",
+   "newsLink": "https://www.mjakmalopolska.pl/artykul/10236,krakow-przywroci-bilet-20-minutowy-lukasz-gibala-zapowiada-zmiany-od-2027-roku"
+  },
+  {
+   "id": "R-261120-03",
+   "name": "Act enabling transfer of up to 1.5bn zł from the defence budget to the Polish Science Fund for semiconductor production",
+   "place": "Poland",
+   "body": "Sejm (Left MPs' bill, print 3295)",
+   "stage": "Passed / final",
+   "changes": "Allows up to 1.5bn zł in 2026–27 to move from defence spending to co-fund chip production lines, such as at CEZAMAT",
+   "affects": "Defence budget, universities, the chip industry",
+   "effectiveDate": "",
+   "commentDeadline": "",
+   "officialLink": "",
+   "newsLink": "https://naukawpolsce.pl/aktualnosci/news,116139,senat-bez-poprawek-do-ustawy-ktora-ma-zwiekszyc-mozliwosci-produkcji"
+  },
+  {
+   "id": "R-261203-01",
+   "name": "Epstein Files Transparency Act II (H.R. 9694)",
+   "place": "US",
+   "body": "US Congress",
+   "stage": "Passed / final",
+   "changes": "Forces the Justice Department to comply with the 2025 Epstein files law and lets members of Congress, victims and states sue to obtain withheld or redacted files.",
+   "affects": "The Justice Department, Epstein victims, state attorneys general, Congress",
+   "effectiveDate": "",
+   "commentDeadline": "",
+   "officialLink": "",
+   "newsLink": "https://www.reed.senate.gov/news/releases/to-crack-through-trump-doj-stonewalling-congress-passes-epstein-transparency-act-ii"
+  },
+  {
+   "id": "R-261203-02",
+   "name": "AI Act provisions applying from 2 Dec 2026: Art. 5(1)(ba)-(bb) bans and Art. 50(2) machine-readable marking",
+   "place": "EU (applies in Poland)",
+   "body": "European Union (AI Act, as amended by the Digital Omnibus on AI)",
+   "stage": "In force",
+   "changes": "Bans using AI to make realistic sexual images or video of identifiable people without consent and to generate child sexual abuse material; providers must mark AI-generated content in machine-readable form.",
+   "affects": "AI providers and users in Poland; victims of deepfakes",
+   "effectiveDate": "2026-12-02",
+   "commentDeadline": "",
+   "officialLink": "",
+   "newsLink": "https://www.prawo.pl/biznes/ai-act-od-2-grudnia-2026-nowe-zakazy-i-obowiazki,1559158.html"
+  },
+  {
+   "id": "R-261203-05",
+   "name": "Letter asking intermediaries to notify users of government takedowns under Rule 3(1)(d) IT Rules",
+   "place": "India",
+   "body": "MeitY (Cyber Laws Division)",
+   "stage": "Signed / published",
+   "changes": "Platforms are asked to tell users which content or account was acted on, when the government notice came, which authority sent it and under what legal provision",
+   "affects": "Social media users and platforms in India",
+   "effectiveDate": "2026-11-30",
+   "commentDeadline": "",
+   "officialLink": "",
+   "newsLink": "https://www.medianama.com/2026/12/223-it-ministry-social-media-intermediaries-users-ovt-content-takedown-orders/"
+  }
+ ],
+ "deepDive": {
+  "domain": "Technology, AI & cyber",
+  "title": "Takedowns, chips and new AI bans",
+  "body": "**India: speech, takedowns and data.** During the delimitation vote, the digital-rights group SFLC.in logged 24 restrictions of critical or satirical posts on Meta and X, mostly with vague notices ([MediaNama](https://medianama.com/2026/12/223-delimitation-bill-social-media-restrictions)). The same day, MeitY privately asked platforms to tell users which authority ordered a takedown, a transparency step critics say is too little ([MediaNama](https://www.medianama.com/2026/12/223-it-ministry-social-media-intermediaries-users-ovt-content-takedown-orders/)). The Supreme Court told banks to refund frozen money to digital-arrest scam victims within 48 hours, and a hospital-software vendor, Shivam Medisoft, confirmed an extortion demand over claimed data from 264 hospitals (Single-source on scale) ([MediaNama](https://www.medianama.com/2026/12/223-shivam-medisoft-extortion-data-breach/)).\n\n**US: chips and AI limits.** Nvidia general counsel Tim Teter's House interview led Chair Brian Mast to say Jensen Huang 'was not truthful'; Democrat Gregory Meeks says Teter described Trump personally negotiating the 25% H200 export levy ([House Foreign Affairs Democrats](https://democrats-foreignaffairs.house.gov/2026/12/meeks-issues-statement-following-transcribed-interview-with-nvidia-general-counsel-tim-teter/)). Commerce Secretary Lutnick now faces Senate Banking on Dec 17. Bernie Sanders called AI a national emergency, previewing a 2027 Democratic push for strict limits ([Fortune](https://fortune.com/2026/12/02/bernie-sanders-declared-ai-a-national-emergency-preview-of-what-democrats-plan-for-2027/)). No new official findings emerged on this autumn's federal breaches.\n\n**Poland and Kraków: rules and forensics.** New EU AI Act provisions apply from Dec 2, banning non-consensual AI sexual deepfakes and AI child-abuse material and requiring machine-readable labels on AI content ([Prawo.pl](https://www.prawo.pl/biznes/ai-act-od-2-grudnia-2026-nowe-zakazy-i-obowiazki,1559158.html)). The Senate passed the act moving up to 1.5bn zł from defence to semiconductor production; it awaits President Nawrocki ([Nauka w Polsce](https://naukawpolsce.pl/aktualnosci/news,116139,senat-bez-poprawek-do-ustawy-ktora-ma-zwiekszyc-mozliwosci-produkcji)). In Kraków, cyber police have only partial access to the Main Square attacker's locked iPhone ([Interia](https://wydarzenia.interia.pl/krakow/news-nowe-ustalenia-po-zamachu-w-krakowie-istotny-jest-telefon-oj,nId,23582453)).",
+  "links": [
+   {
+    "label": "MediaNama",
+    "url": "https://medianama.com/2026/12/223-delimitation-bill-social-media-restrictions"
+   },
+   {
+    "label": "Prawo.pl",
+    "url": "https://www.prawo.pl/biznes/ai-act-od-2-grudnia-2026-nowe-zakazy-i-obowiazki,1559158.html"
+   },
+   {
+    "label": "Fortune",
+    "url": "https://fortune.com/2026/12/02/bernie-sanders-declared-ai-a-national-emergency-preview-of-what-democrats-plan-for-2027/"
+   }
+  ]
+ },
+ "readInFull": [
+  {
+   "readingId": "RL-261203-07",
+   "title": "Posts criticising the Delimitation Bill are being restricted",
+   "reporter": "Anjali Tripathi",
+   "outlet": "MediaNama",
+   "url": "https://medianama.com/2026/12/223-delimitation-bill-social-media-restrictions",
+   "why": "Documents in detail how political speech is being taken down during the delimitation vote, and how opaque the notices are.",
+   "place": "India",
+   "domain": "Technology, AI & cyber",
+   "language": "English"
+  },
+  {
+   "readingId": "RL-261203-09",
+   "title": "Amerykanie przeanalizowali koszt budowy stałej bazy w Polsce. Są znaki zapytania",
+   "reporter": "Maciej Filipek",
+   "outlet": "RMF24",
+   "url": "https://www.rmf24.pl/fakty/polska/news-amerykanie-przeanalizowali-koszt-budowy-stalej-bazy-w-polsce,nIdn,1028713",
+   "why": "Clearest Polish account of the EUCOM cost estimate and why it could affect the base decision",
+   "place": "US–Poland",
+   "domain": "Defense, security & crime",
+   "language": "Polish"
+  }
+ ],
+ "comingUp": [
+  {
+   "date": "2026-12-03",
+   "text": "Trump to sign the BAAJA permitting overhaul at the Interior Department (White House official).",
+   "place": "US"
+  },
+  {
+   "date": "2026-12-03",
+   "text": "NBP Governor Glapiński's post-MPC press conference, 15:00",
+   "place": "Poland"
+  },
+  {
+   "date": "2026-12-03",
+   "text": "Joint session of the Polish and Czech governments (per TVP Info day preview)",
+   "place": "Poland"
+  },
+  {
+   "date": "2026-12-03",
+   "text": "Rajya Sabha vote on the 132nd Amendment and Delimitation (Second) bills; the special session ends",
+   "place": "India"
+  },
+  {
+   "date": "2026-12-03",
+   "text": "World Chess Championship Game 8: Gukesh (White) vs Sindarov",
+   "place": "India"
+  },
+  {
+   "date": "2026-12-04",
+   "text": "November jobs report; Supreme Court private conference with possible orders; FDA acting commissioner Diamantas departs, Brenner takes over.",
+   "place": "US"
+  },
+  {
+   "date": "2026-12-04",
+   "text": "Second round of Climate Ministry talks on Morskie Oko horse carts. If they fail, the Tatra county head says he will start carts on the county road",
+   "place": "Kraków"
+  },
+  {
+   "date": "2026-12-04",
+   "text": "Deadline for trade-union opinions on the 20/40-minute fare resolution",
+   "place": "Kraków"
+  },
+  {
+   "date": "2026-12-04",
+   "text": "Trump due to speak at the Reagan National Defense Forum; Defence24 earlier linked this date, unofficially, to a possible Poland base announcement",
+   "place": "US–Poland"
+  }
+ ],
+ "gaps": [
+  {
+   "place": "US",
+   "domain": "Trade & tariffs",
+   "status": "quiet"
+  },
+  {
+   "place": "US",
+   "domain": "Health, medicine & food safety",
+   "status": "quiet"
+  },
+  {
+   "place": "US",
+   "domain": "Culture, media & sport",
+   "status": "quiet"
+  },
+  {
+   "place": "Poland",
+   "domain": "Trade & tariffs",
+   "status": "quiet"
+  },
+  {
+   "place": "Poland",
+   "domain": "Science & space",
+   "status": "quiet"
+  },
+  {
+   "place": "Poland",
+   "domain": "Foreign relations",
+   "status": "quiet"
+  },
+  {
+   "place": "Poland",
+   "domain": "Infrastructure, transport & housing",
+   "status": "quiet"
+  },
+  {
+   "place": "Kraków",
+   "domain": "Politics & government",
+   "status": "quiet"
+  },
+  {
+   "place": "Kraków",
+   "domain": "Health, medicine & food safety",
+   "status": "quiet"
+  },
+  {
+   "place": "Kraków",
+   "domain": "Science & space",
+   "status": "quiet"
+  },
+  {
+   "place": "Kraków",
+   "domain": "Technology, AI & cyber",
+   "status": "quiet"
+  },
+  {
+   "place": "Kraków",
+   "domain": "Society: education, labor, immigration",
+   "status": "quiet"
+  },
+  {
+   "place": "Kraków",
+   "domain": "Culture, media & sport",
+   "status": "quiet"
+  },
+  {
+   "place": "India",
+   "domain": "Trade & tariffs",
+   "status": "quiet"
+  },
+  {
+   "place": "India",
+   "domain": "Health, medicine & food safety",
+   "status": "quiet"
+  },
+  {
+   "place": "India",
+   "domain": "Infrastructure, transport & housing",
+   "status": "quiet"
+  },
+  {
+   "place": "US–Poland",
+   "domain": "Trade & tariffs",
+   "status": "quiet"
+  },
+  {
+   "place": "US–Poland",
+   "domain": "Economy, business & markets",
+   "status": "quiet"
+  },
+  {
+   "place": "US–Poland",
+   "domain": "Technology, AI & cyber",
+   "status": "quiet"
+  },
+  {
+   "place": "US–Poland",
+   "domain": "Society: education, labor, immigration",
+   "status": "quiet"
+  },
+  {
+   "place": "US–India",
+   "domain": "Foreign relations",
+   "status": "quiet"
+  },
+  {
+   "place": "US–India",
+   "domain": "Defense, security & crime",
+   "status": "quiet"
+  },
+  {
+   "place": "US–India",
+   "domain": "Economy, business & markets",
+   "status": "quiet"
+  },
+  {
+   "place": "US–India",
+   "domain": "Technology, AI & cyber",
+   "status": "quiet"
+  },
+  {
+   "place": "US–India",
+   "domain": "Society: education, labor, immigration",
+   "status": "quiet"
+  },
+  {
+   "place": "Poland–India",
+   "domain": "Foreign relations",
+   "status": "quiet"
+  },
+  {
+   "place": "Poland–India",
+   "domain": "Trade & tariffs",
+   "status": "quiet"
+  },
+  {
+   "place": "Poland–India",
+   "domain": "Defense, security & crime",
+   "status": "quiet"
+  },
+  {
+   "place": "Poland–India",
+   "domain": "Economy, business & markets",
+   "status": "quiet"
+  },
+  {
+   "place": "Poland–India",
+   "domain": "Technology, AI & cyber",
+   "status": "quiet"
+  },
+  {
+   "place": "Poland–India",
+   "domain": "Society: education, labor, immigration",
+   "status": "quiet"
+  },
+  {
+   "place": "US–Poland–India",
+   "domain": "Foreign relations",
+   "status": "quiet"
+  },
+  {
+   "place": "US–Poland–India",
+   "domain": "Trade & tariffs",
+   "status": "quiet"
+  },
+  {
+   "place": "US–Poland–India",
+   "domain": "Defense, security & crime",
+   "status": "quiet"
+  },
+  {
+   "place": "US–Poland–India",
+   "domain": "Economy, business & markets",
+   "status": "quiet"
+  },
+  {
+   "place": "US–Poland–India",
+   "domain": "Technology, AI & cyber",
+   "status": "quiet"
+  },
+  {
+   "place": "US–Poland–India",
+   "domain": "Society: education, labor, immigration",
+   "status": "quiet"
+  }
+ ],
+ "sources": [
+  {
+   "title": "CBS News",
+   "url": "https://www.cbsnews.com/news/supreme-court-ar-15-semiautomatic-weapons-bans-connecticut-cook-county/",
+   "paywalled": false
+  },
+  {
+   "title": "Second source",
+   "url": "https://www.forbes.com/sites/alisondurkee/2026/12/02/supreme-court-signals-it-may-strike-down-bans-on-semiautomatic-rifles/",
+   "paywalled": false
+  },
+  {
+   "title": "Politico",
+   "url": "https://www.yahoo.com/news/us/articles/appeals-court-clears-way-fort-000225138.html",
+   "paywalled": false
+  },
+  {
+   "title": "Second source",
+   "url": "https://www.christianindex.org/stories/army-says-it-will-execute-ex-maj-nidal-hasan-on-saturday-for-fort-hood-massacre,109154",
+   "paywalled": false
+  },
+  {
+   "title": "Bloomberg",
+   "url": "https://uk.finance.yahoo.com/news/shutdown-talks-pick-democrats-press-210749384.html",
+   "paywalled": false
+  },
+  {
+   "title": "Second source",
+   "url": "https://www.yahoo.com/news/politics/articles/more-dems-balking-pushing-shutdown-225916503.html",
+   "paywalled": false
+  },
+  {
+   "title": "Stars and Stripes",
+   "url": "https://www.stripes.com/theaters/middle_east/2026-12-02/iran-blockade-trump-diplomacy-economic-pressure-23640543.html",
+   "paywalled": false
+  },
+  {
+   "title": "Second source",
+   "url": "https://gvwire.com/2026/12/02/iran-is-hitting-ships-and-us-drones-as-hormuz-fighting-escalates/",
+   "paywalled": false
+  },
+  {
+   "title": "Prawo.pl",
+   "url": "https://www.prawo.pl/podatki/projekt-budzetu-2027-po-drugim-czytaniu-w-sejmie,1554383.html",
+   "paywalled": false
+  },
+  {
+   "title": "Second source",
+   "url": "https://www.rp.pl/budzet-i-podatki/art45575951-pis-i-konfederacja-chca-odrzucenia-projektu-budzetu-na-2027-r-lewica-zglosila-poprawke",
+   "paywalled": false
+  },
+  {
+   "title": "Forsal.pl",
+   "url": "https://forsal.pl/gospodarka/artykuly/11410479,rpp-pozostawila-stopy-procentowe-bez-zmian-inflacja-spada-ale-ryzyk.html",
+   "paywalled": false
+  },
+  {
+   "title": "Second source",
+   "url": "https://strefainwestorow.pl/wiadomosci/20261202/dalsze-decyzje-rpp-nadal-zalezne-od-danych-polityka-fiskalna-ceny-energii-i",
+   "paywalled": false
+  },
+  {
+   "title": "money.pl",
+   "url": "https://www.money.pl/finanse/odwet-za-weto-lewica-chce-sciac-budzet-kancelarii-prezydenta-7357309633214688a.html",
+   "paywalled": false
+  },
+  {
+   "title": "Second source",
+   "url": "https://wpolityce.pl/polityka/zemsta-na-prezydencie-pod-haslem-pomocy-spolecznej-oto-plan-lewicy,311111",
+   "paywalled": false
+  },
+  {
+   "title": "Notes from Poland",
+   "url": "https://notesfrompoland.com/2026/12/02/polish-junior-ruling-party-leader-says-they-will-stand-independently-at-2027-elections/",
+   "paywalled": false
+  },
+  {
+   "title": "Second source",
+   "url": "https://www.rp.pl/polityka/art45580291-niespodziewane-spotkanie-wladz-psl-i-nowej-nadziei-mentzen-panowie-policzmy-glosy",
+   "paywalled": false
+  },
+  {
+   "title": "Radio Kraków",
+   "url": "https://radiokrakow.pl/wiadomosci/krakow/goraca-sesja-rady-miasta-krakowa-budzet-partnerstwo-z-lwowem-i-bilety/188444",
+   "paywalled": false
+  },
+  {
+   "title": "Second source",
+   "url": "https://krknews.pl/budzet-prognoza-finansowa-zmiany-w-taryfie-biletowej-trwa-67-sesja-rady-miasta-krakowa-relacja-live/",
+   "paywalled": false
+  },
+  {
+   "title": "All India Radio News / Times Now Navbhar",
+   "url": "https://newsonair.gov.in/rajya-sabha-takes-up-constitution-132nd-amendment-delimitation-uts-laws-bills-for-consideration-and-passing/",
+   "paywalled": false
+  },
+  {
+   "title": "Second source",
+   "url": "https://www.timesnowhindi.com/india/delimitation-bill-pm-modi-in-rajya-sabha-says-womens-reservation-is-a-collective-effort-to-win-the-trust-of-half-the-population-article-156600980",
+   "paywalled": false
+  },
+  {
+   "title": "Northeast News / India TV",
+   "url": "https://nenews.in/tripura/bjp-sweeps-tripura-municipal-elections-wins-302-wards-across-16-civic-bodies/72996/",
+   "paywalled": false
+  },
+  {
+   "title": "Second source",
+   "url": "https://www.indiatvnews.com/north-east/tripura/tripura-local-body-election-results-bjp-sweeps-16-urban-local-bodies-wins-323-wards-opposition-struggles-2026-12-02-1060928",
+   "paywalled": false
+  },
+  {
+   "title": "Daily Excelsior",
+   "url": "https://www.dailyexcelsior.com/rbi-begins-monetary-policy-review-at-least-25-bps-rate-hike-likely-on-friday/",
+   "paywalled": false
+  },
+  {
+   "title": "Portal Obronny",
+   "url": "https://portalobronny.se.pl/polityka-obronna/sobkowiak-czarnecka-o-przyszlosci-stalej-bazy-usa-w-polsce-aa-qdJJ-io2L-BeJC.html",
+   "paywalled": false
+  },
+  {
+   "title": "Second source",
+   "url": "https://wiadomosci.wp.pl/decyzja-na-biurku-trumpa-sobkowiak-o-stalej-bazie-usa-w-polsce-7357318109677824a",
+   "paywalled": false
+  },
+  {
+   "title": "RMF24",
+   "url": "https://www.rmf24.pl/fakty/polska/news-amerykanie-przeanalizowali-koszt-budowy-stalej-bazy-w-polsce,nIdn,1028713",
+   "paywalled": false
+  },
+  {
+   "title": "Second source",
+   "url": "https://kiosknews.app/article/111c44e16f261f0e",
+   "paywalled": false
+  },
+  {
+   "title": "PBS NewsHour",
+   "url": "https://www.pbs.org/newshour/world/rubio-warns-against-widening-the-ukraine-war-as-poland-seeks-missile-shootdowns-at-nato",
+   "paywalled": false
+  },
+  {
+   "title": "Second source",
+   "url": "https://pl.euronews.com/2026/12/02/zestrzeliwanie-rosyjskich-rakiet-przez-polske-rubio-stawia-sprawe-jasno",
+   "paywalled": false
+  },
+  {
+   "title": "Business Standard",
+   "url": "https://www.business-standard.com/amp/economy/news/india-us-to-conclude-3-day-talks-on-1st-phase-of-proposed-trade-pact-today-126120200303_1.html",
+   "paywalled": false
+  },
+  {
+   "title": "Second source",
+   "url": "https://morungexpress.com/india-us-conclude-fresh-round-of-trade-deal-talks",
+   "paywalled": false
+  }
+ ]
+}
