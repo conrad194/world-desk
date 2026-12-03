@@ -138,11 +138,11 @@
    "affects": "All KMK public transport passengers.",
    "stage": "Proposed",
    "commentDeadline": "",
-   "effectiveDate": "2027-01-04",
+   "effectiveDate": "2027-04-01",
    "officialLink": "https://www.bip.krakow.pl/_inc/rada/show_pdfdoc.php?id=146628",
    "newsLink": "https://www.mjakmalopolska.pl/artykul/10236,krakow-przywroci-bilet-20-minutowy-lukasz-gibala-zapowiada-zmiany-od-2027-roku",
    "eventId": "E-261119-29",
-   "lastChecked": "2026-11-28"
+   "lastChecked": "2026-12-03"
   },
   {
    "id": "R-261026-10",
@@ -808,13 +808,13 @@
    "name": "Act enabling transfer of up to 1.5bn zł from the defence budget to the Polish Science Fund for semiconductor production",
    "changes": "Allows up to 1.5bn zł in 2026–27 to move from defence spending to co-fund chip production lines, such as at CEZAMAT",
    "affects": "Defence budget, universities, the chip industry",
-   "stage": "Proposed",
+   "stage": "Passed / final",
    "commentDeadline": "",
    "effectiveDate": "",
    "officialLink": "",
-   "newsLink": "https://www.wnp.pl/rynki/sejm-uchwalil-ustawe-ktora-ma-zwiekszyc-mozliwosci-produkcji-polprzewodnikow-w-polsce,1121457.html",
+   "newsLink": "https://naukawpolsce.pl/aktualnosci/news,116139,senat-bez-poprawek-do-ustawy-ktora-ma-zwiekszyc-mozliwosci-produkcji",
    "eventId": "E-261120-16",
-   "lastChecked": "2026-11-24"
+   "lastChecked": "2026-12-03"
   },
   {
    "id": "R-261120-04",
