@@ -2615,6 +2615,107 @@
    "prevAnswer": "Many Chinese strategists see North Korea as a buffer that keeps US-allied forces away from China's border, and Beijing fears a collapse that could send refugees across the frontier. So it has tended to keep the regime afloat rather than use its full economic leverage, even after nuclear tests it opposed.",
    "recallQ": "Why did Türkiye buy Russia's S-400 instead of the American Patriot system?",
    "recallA": "Ankara wanted technology transfer and co-production that Washington would not offer with the Patriot, and it doubted allies would protect it after Patriot batteries left its Syrian border in 2015. After the 2016 coup attempt, its ties with the West worsened while it reconciled with Russia, which offered the S-400 on terms it liked."
+  },
+  {
+   "id": "2026-12-03",
+   "date": "2026-12-03",
+   "segment": "Middle East",
+   "title": "Why Israeli governments have rarely relied on Arab parties, and what Rabin and Ra'am changed",
+   "thread": "Israeli election 2026",
+   "eventIds": [
+    "E-261203-04"
+   ],
+   "minutes": 4,
+   "hook": "[[p:Benjamin Netanyahu]] rallied supporters against a government backed by Arab parties after [[p:Gadi Eisenkot]]'s unity talks with Likud collapsed. The attack draws on a decades-old norm that Arab-led parties stay outside Israel's governments, a norm that has bent only twice.",
+   "body": "When [[p:Benjamin Netanyahu]] called supporters to the Knesset on 1 December to protest against any government that relies on Arab parties, he was invoking one of the oldest unwritten rules in Israeli politics. Arab citizens make up about a fifth of the population and have voted since 1949, yet their parties have almost always been kept outside the room where governments are made.\n\nThe rule took shape early. Until 1966 most Arab citizens lived under a military government that restricted their movement. [[p:Mapai]] {{note: Israel's dominant party from independence until 1977, founded in 1930 by David Ben-Gurion and other Labour Zionist leaders.}} ran small affiliated Arab lists that voted with its governments but never received a ministry, while Ben-Gurion's coalition formula excluded the Communists, the main independent party with Arab voters. Over time a habit hardened into a norm: Jewish-led parties competed for power, and Arab-led parties were treated as permanent opposition.\n\nThe first real break came under [[p:Yitzhak Rabin]]. His 1992 coalition lost its majority when Shas walked out in 1993, and from then on he depended on the outside votes of [[p:Hadash]] {{note: A Jewish-Arab front led by the Communist Party, formed in 1977.}} and the Arab Democratic Party, five seats in all. They sat in no cabinet but formed a \"blocking bloc\" that kept the right from toppling him. When the Knesset ratified the [[e:Oslo II Accord]] by 61 votes to 59 in October 1995, right-wing opponents said a decision of that weight lacked a Jewish majority. A month later Rabin was assassinated, and the argument over who counts in a majority never really went away.\n\nThe gap widened in the 2000s. In the [[e:October 2000 protests in Israel|October 2000 protests]], police killed 13 protesters, 12 of them Arab citizens. When the electoral threshold was raised in 2014, the main Arab parties merged into the [[p:Joint List]] {{note: Formed in 2015 by Hadash, Balad, Ta'al and Ra'am, it won 13 seats in its first election.}}, which made them larger but no more welcome. On election day in 2015 Netanyahu warned that Arab voters were turning out in droves, and in 2020 [[p:Benny Gantz]] chose a deal with Netanyahu over a government that would need the Joint List's backing.\n\nThen [[p:Mansour Abbas]] changed the terms. His Islamist [[p:United Arab List]] (Ra'am) {{note: Founded in 1996, it is the political arm of the southern branch of Israel's Islamic Movement.}} broke away in 2021, said it would deal with either camp in exchange for budgets for Arab towns, and was courted by Netanyahu before his far-right partners vetoed it. In June 2021 Ra'am became the first Arab party to join an Israeli government, the [[p:Thirty-sixth government of Israel|Bennett–Lapid coalition]], approved by 60 votes to 59. It fell a year later, and its critics on the right still cite it as a warning.\n\nThat is the background to today. Arab-led parties won a record 19 seats in October, and [[p:Gadi Eisenkot]]'s four-party bloc holds only 48. With unity talks with [[p:Likud]] collapsed, any Eisenkot government would need Arab votes from outside, much as Rabin's did. Netanyahu's rally is a bet that the old norm still holds.",
+   "timeline": [
+    {
+     "when": "1949",
+     "text": "Arab citizens vote in Israel's first Knesset election; affiliated Arab lists back [[p:Mapai]] governments but receive no ministries."
+    },
+    {
+     "when": "1966",
+     "text": "The military government over most Arab citizens, in place since 1948, is lifted."
+    },
+    {
+     "when": "1993",
+     "text": "After Shas leaves, [[p:Yitzhak Rabin]]'s government depends on the outside votes of Hadash and the Arab Democratic Party."
+    },
+    {
+     "when": "Oct 1995",
+     "text": "The Knesset ratifies the [[e:Oslo II Accord]] 61–59 with Arab votes; opponents say it lacks a Jewish majority."
+    },
+    {
+     "when": "2015",
+     "text": "After the threshold rises, Arab parties run together as the [[p:Joint List]] and win 13 seats."
+    },
+    {
+     "when": "Jun 2021",
+     "text": "[[p:United Arab List|Ra'am]] becomes the first Arab party to join a government, the Bennett–Lapid coalition."
+    },
+    {
+     "when": "Oct 2026",
+     "text": "Arab-led parties win a record 19 seats; [[p:Gadi Eisenkot]]'s bloc holds 48."
+    },
+    {
+     "when": "Dec 2026",
+     "text": "Unity talks with [[p:Likud]] collapse; Netanyahu rallies against a government relying on Arab parties."
+    }
+   ],
+   "perspectives": [
+    {
+     "side": "Netanyahu and the Israeli right",
+     "view": "Israel is a Jewish state at war, and some Arab parties reject Zionism or, they argue, sympathise with its enemies. A government that depends on them for its majority would lack legitimacy on security and the territories, as they said of Oslo II."
+    },
+    {
+     "side": "Arab-led parties",
+     "view": "They represent about a fifth of citizens and see their exclusion as discrimination that leaves crime, housing and budgets in Arab towns neglected. [[p:Mansour Abbas]]'s Ra'am argues that taking part, even from outside a coalition, delivers more than permanent opposition."
+    },
+    {
+     "side": "Eisenkot's bloc and the centre-left",
+     "view": "A majority of elected members is a majority, and Rabin's government and the Bennett–Lapid coalition both counted Arab votes. Many in the bloc still prefer outside support to Arab ministers, wary of how Jewish voters will react."
+    }
+   ],
+   "keyTerms": [
+    {
+     "term": "Blocking bloc (gush hosem)",
+     "meaning": "A group of parties large enough to stop rivals forming a government; in 1993–95 Arab parties formed one for Rabin without joining his cabinet."
+    },
+    {
+     "term": "Outside support",
+     "meaning": "Voting for a government in the Knesset without holding ministries, the role Arab parties played for Rabin and that Ra'am now offers Eisenkot."
+    },
+    {
+     "term": "Electoral threshold",
+     "meaning": "The minimum share of votes a list needs to enter the Knesset; raised to 3.25% in 2014, it pushed Arab parties into the [[p:Joint List]]."
+    },
+    {
+     "term": "Jewish majority",
+     "meaning": "The argument that major national decisions need a majority of Jewish members, not just of the Knesset; first heard widely over Oslo II."
+    }
+   ],
+   "whyItMatters": "Eisenkot's bloc cannot reach 61 seats without Arab votes or [[p:Likud]], so the old norm is now the main obstacle to a government. Watch whether Ra'am and other Arab parties back him from outside, whether any of his partners balk, and whether Netanyahu's campaign against Arab support peels off votes before the mandate deadline.",
+   "readMore": [
+    {
+     "title": "The Joint List (Israel Democracy Institute)",
+     "url": "https://en.idi.org.il/israeli-elections-and-parties/parties/the-joint-list/",
+     "why": "Short, reliable history of the Arab parties' alliance and its results from 2015 to 2026."
+    },
+    {
+     "title": "In a first for Israeli politics, Arab party to join government (Christian Science Monitor, 2021)",
+     "url": "https://csmonitor.com/World/Middle-East/2021/0603/In-a-first-for-Israeli-politics-Arab-party-to-join-government",
+     "why": "How Ra'am justified joining the Bennett–Lapid coalition and what it asked for."
+    },
+    {
+     "title": "From Rabin to Eisenkot: the possibilities and limits of minority government (JNS, 2026)",
+     "url": "https://www.jns.org/analysis/from-rabin-to-eisenkot-the-possibilities-and-limits-of-minority-government",
+     "why": "Compares Rabin's 1993–95 minority government with the options facing Eisenkot now."
+    }
+   ],
+   "prevQuestion": "Why did Türkiye buy Russia's S-400 instead of the American Patriot system?",
+   "prevAnswer": "Ankara wanted technology transfer and co-production that Washington would not offer with the Patriot, and it doubted allies would protect it after Patriot batteries left its Syrian border in 2015. After the 2016 coup attempt, its ties with the West worsened while it reconciled with Russia, which offered the S-400 on terms it liked.",
+   "recallQ": "How did Arab parties keep Yitzhak Rabin in power after 1993 without joining his government?",
+   "recallA": "When Shas left the coalition in 1993, Rabin lost his majority. Hadash and the Arab Democratic Party, with five seats, formed a blocking bloc that voted with him from outside, which let him pass the Oslo agreements, including Oslo II by 61–59 in 1995."
   }
  ]
 }
