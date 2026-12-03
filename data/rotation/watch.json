@@ -1795,8 +1795,8 @@
    "dateAdded": "2026-12-01",
    "segment": "The Americas",
    "what": "Ecuador: Guayaquil mayoral recount (Viteri vs Ycaza) and CNE proclamation of local results.",
-   "expected": "Ecuador's CNE.",
-   "checkDate": "2026-12-06",
+   "expected": "Ecuador's CNE. Update 3 Dec: Infobae says the count deadline is 9 Dec, extendable; 397 tally sheets under review.",
+   "checkDate": "2026-12-10",
    "happened": "",
    "eventId": ""
   },
@@ -1897,6 +1897,56 @@
    "what": "Trump–Xi meeting at the G20 summit in Miami, and whether Xi carries messages from Kim Jong Un.",
    "expected": "RTÉ and Korea Herald report Trump is due to host Xi in mid-December.",
    "checkDate": "2026-12-16",
+   "happened": "",
+   "eventId": ""
+  },
+  {
+   "id": "W-261203-01",
+   "dateAdded": "2026-12-03",
+   "segment": "The Americas",
+   "what": "[[e:2026 G20 Miami summit|G20 summit in Miami]], 14–15 Dec: possible interim US–Canada–Mexico trade deal.",
+   "expected": "Jamieson Greer (2 Dec) and Canadian chief negotiator Janice Charette, per BNN Bloomberg.",
+   "checkDate": "2026-12-16",
+   "happened": "",
+   "eventId": ""
+  },
+  {
+   "id": "W-261203-02",
+   "dateAdded": "2026-12-03",
+   "segment": "The Americas",
+   "what": "Bolivia: talks between the drivers' confederation and Rodrigo Paz's government on the diesel decree, Santa Cruz, 4 Dec.",
+   "expected": "Confederación Sindical de Choferes de Bolivia, per Radio Paulina.",
+   "checkDate": "2026-12-05",
+   "happened": "",
+   "eventId": ""
+  },
+  {
+   "id": "W-261203-03",
+   "dateAdded": "2026-12-03",
+   "segment": "The Americas",
+   "what": "Argentina: Chamber of Deputies vote on suspending the 2027 PASO primaries, and Senate vote on the 2027 budget, in December extraordinary sessions.",
+   "expected": "Government's extraordinary-session call, per Radio Tucumán and Perfil.",
+   "checkDate": "2026-12-20",
+   "happened": "",
+   "eventId": ""
+  },
+  {
+   "id": "W-261203-04",
+   "dateAdded": "2026-12-03",
+   "segment": "The Americas",
+   "what": "Venezuela: Delcy Rodríguez signs the promised December pardons, and how many political prisoners are freed.",
+   "expected": "Delcy Rodríguez (1 Dec), per Infobae.",
+   "checkDate": "2026-12-24",
+   "happened": "",
+   "eventId": ""
+  },
+  {
+   "id": "W-261203-05",
+   "dateAdded": "2026-12-03",
+   "segment": "The Americas",
+   "what": "Brazil: Lula announces his new cabinet before leaving for the G20 on 13 Dec.",
+   "expected": "Allies cited by Valor Econômico, via Paraíba Online.",
+   "checkDate": "2026-12-12",
    "happened": "",
    "eventId": ""
   }

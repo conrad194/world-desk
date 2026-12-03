@@ -1623,6 +1623,34 @@
    "trackRecord": "Covers the Senate and the Sara Duterte impeachment trial day to day; first to report her 4 Dec testimony filing.",
    "dateAdded": "2026-12-02",
    "status": "Watch"
+  },
+  {
+   "id": "pedro-pablo-penaloza",
+   "name": "Pedro Pablo Peñaloza",
+   "segment": "The Americas",
+   "countries": "Venezuela",
+   "languages": "Spanish",
+   "outlets": "Infobae",
+   "basedIn": "Caracas",
+   "slant": "Mainstream; independent of government",
+   "url": "https://www.infobae.com/venezuela/2026/12/02/delcy-rodriguez-anuncio-nuevas-excarcelaciones-de-presos-politicos-ante-la-presion-internacional/",
+   "trackRecord": "Veteran Caracas political reporter; covers political prisoners and the transition with named sources from rights groups.",
+   "dateAdded": "2026-12-03",
+   "status": "Watch"
+  },
+  {
+   "id": "samuel-fuentes",
+   "name": "Samuel Fuentes",
+   "segment": "The Americas",
+   "countries": "Chile",
+   "languages": "Spanish",
+   "outlets": "BioBioChile",
+   "basedIn": "Santiago",
+   "slant": "Mainstream",
+   "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/01/encuesta-cep-69-desaprueba-el-gobierno-de-jose-antonio-kast-y-21-lo-aprueba.shtml",
+   "trackRecord": "National politics reporter at Chile's largest independent radio network; data-based reporting on polls.",
+   "dateAdded": "2026-12-03",
+   "status": "Watch"
   }
  ]
 }
