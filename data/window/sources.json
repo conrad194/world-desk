@@ -3347,6 +3347,30 @@
    "lean": "trade press",
    "status": "Watch",
    "dateAdded": "2026-12-26"
+  },
+  {
+   "id": "mospi",
+   "name": "MoSPI (Ministry of Statistics)",
+   "type": "Official source",
+   "place": "India",
+   "focus": "CPI, GDP and other official statistics",
+   "language": "English",
+   "url": "https://www.mospi.gov.in/",
+   "lean": "official",
+   "status": "Watch",
+   "dateAdded": "2026-12-26"
+  },
+  {
+   "id": "brussels-times",
+   "name": "The Brussels Times",
+   "type": "Outlet",
+   "place": "India",
+   "focus": "EU-side coverage of EU–India deals",
+   "language": "English",
+   "url": "https://www.brusselstimes.com/",
+   "lean": "centrist, Brussels-based",
+   "status": "Watch",
+   "dateAdded": "2026-12-26"
   }
  ]
 }

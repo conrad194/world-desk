@@ -888,13 +888,13 @@
    "name": "Proposal to remove additional disclosure requirements for high-risk offshore funds/FPIs",
    "changes": "Would scrap the extra beneficial-ownership disclosures imposed in 2023 on offshore funds with concentrated holdings in Indian companies, relying instead on existing beneficial-ownership norms.",
    "affects": "Foreign portfolio investors and offshore funds investing in Indian equities.",
-   "stage": "Open for comment",
+   "stage": "Passed / final",
    "commentDeadline": "",
    "effectiveDate": "",
    "officialLink": "",
-   "newsLink": "https://www.bloomberg.com/news/articles/2026-11-20/india-seeks-to-scrap-key-disclosure-to-draw-foreign-money",
-   "eventId": "E-261121-47",
-   "lastChecked": "2026-11-24"
+   "newsLink": "https://www.deccanherald.com/business/sebi-board-clears-easier-fpi-disclosure-rules-cuts-sme-ipo-application-size-to-rs-1-lakh-4263858",
+   "eventId": "E-261226-97",
+   "lastChecked": "2026-12-26"
   },
   {
    "id": "R-261122-01",
@@ -988,9 +988,9 @@
    "commentDeadline": "",
    "effectiveDate": "",
    "officialLink": "",
-   "newsLink": "https://www.etvbharat.com/en/state/west-bengal-will-be-renamed-paschim-banga-proposal-to-be-tabled-in-assembly-in-december-suvendu-adhikari-enn26112305078",
-   "eventId": "E-261125-54",
-   "lastChecked": "2026-11-25"
+   "newsLink": "https://newsonair.gov.in/west-bengal-assembly-unanimously-adopts-resolution-to-rename-state-as-paschim-banga-in-all-languages/",
+   "eventId": "E-261226-95",
+   "lastChecked": "2026-12-26"
   },
   {
    "id": "R-261126-01",
@@ -1080,13 +1080,13 @@
    "name": "Constitution (132nd Amendment) Bill and Delimitation (Second) Bill, 2026 (revised women's reservation package)",
    "changes": "Raises the Lok Sabha to 850 seats (815 from states, 35 from UTs) by raising every state's and UT's seats by 50%, freezes seat shares until 2051, lets state assemblies grow to 650 seats, and starts the one-third women's quota after the first delimitation.",
    "affects": "All voters and states; shifts seats between states; brings women's reservation into the 2029 Lok Sabha election.",
-   "stage": "Proposed",
+   "stage": "In force",
    "commentDeadline": "",
-   "effectiveDate": "",
+   "effectiveDate": "2026-12-12",
    "officialLink": "",
-   "newsLink": "https://www.businesstoday.in/india/story/parliament-reconvenes-for-special-sitting-today-centre-seeks-numbers-for-delimitation-other-bills-570167-2026-11-30",
-   "eventId": "E-261127-35",
-   "lastChecked": "2026-12-02"
+   "newsLink": "https://www.livelaw.in/top-stories/president-gives-assent-to-constitution-107th-amendment-delimitation-acts-562316",
+   "eventId": "E-261226-80",
+   "lastChecked": "2026-12-26"
   },
   {
    "id": "R-261127-02",
@@ -1550,6 +1550,54 @@
    "officialLink": "https://krakow.pl/aktualnosci/350584,29,komunikat,nowe_zasady_najmu_mieszkan_komunalnych_od_2027_roku.html",
    "newsLink": "https://kk24.info/wraca-bezterminowy-najem-mieszkan-komunalnych-w-krakowie-kto-dostanie-wiecej-punktow/",
    "eventId": "E-261226-61",
+   "lastChecked": "2026-12-26"
+  },
+  {
+   "id": "R-261226-13",
+   "dateLogged": "2026-12-26",
+   "place": "India",
+   "body": "MeitY",
+   "name": "Consultation paper on AI regulation/governance",
+   "changes": "Proposes an IndiaAI Safety Institute with monitoring powers, regulators' near-real-time access to high-risk AI systems and logs, a senior accountable official at firms running high-risk systems, whistleblower protection, and no 'probabilistic output' defence. It does not presume a new AI law.",
+   "affects": "AI developers and deployers, platforms and users in India",
+   "stage": "Open for comment",
+   "commentDeadline": "2027-01-31",
+   "effectiveDate": "",
+   "officialLink": "",
+   "newsLink": "https://www.theweek.in/wire-updates/business/2026/12/24/meity-starts-consultation-on-ai-regulation-seeks-stakeholders-suggestions-by-jan-31.amp.html",
+   "eventId": "E-261226-99",
+   "lastChecked": "2026-12-26"
+  },
+  {
+   "id": "R-261226-14",
+   "dateLogged": "2026-12-26",
+   "place": "India",
+   "body": "Government of India / European Union",
+   "name": "India–EU Free Trade Agreement",
+   "changes": "Liberalises trade on over 99% of Indian exports to the EU and over 96% of EU exports to India, with chapters on services and IP.",
+   "affects": "Exporters, importers and consumers in India and the EU",
+   "stage": "Signed / published",
+   "commentDeadline": "",
+   "effectiveDate": "",
+   "officialLink": "",
+   "newsLink": "https://newsonair.gov.in/india-and-european-union-sign-landmark-free-trade-agreement-in-brussels/",
+   "eventId": "E-261226-86",
+   "lastChecked": "2026-12-26"
+  },
+  {
+   "id": "R-261226-15",
+   "dateLogged": "2026-12-26",
+   "place": "India",
+   "body": "SEBI",
+   "name": "SME IPO and market-infrastructure governance changes (Dec 22 board)",
+   "changes": "Minimum SME IPO application cut from ₹2 lakh to ₹1 lakh; SME-listed firms valued at ₹1,000–4,000 crore may move to the main board, and those above ₹4,000 crore must; tenure limits for MDs of exchanges, clearing corporations and depositories.",
+   "affects": "SME issuers, retail investors, stock exchanges and depositories",
+   "stage": "Passed / final",
+   "commentDeadline": "",
+   "effectiveDate": "",
+   "officialLink": "",
+   "newsLink": "https://www.deccanherald.com/business/sebi-board-clears-easier-fpi-disclosure-rules-cuts-sme-ipo-application-size-to-rs-1-lakh-4263858",
+   "eventId": "E-261226-97",
    "lastChecked": "2026-12-26"
   }
  ]

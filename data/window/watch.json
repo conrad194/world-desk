@@ -514,8 +514,8 @@
    "what": "Signing of the India–EU FTA Update (Nov 23): Swarajya, citing an unnamed official via Business Standard, reports signing in Brussels on Dec 16 during Modi's visit. The European Commission has sent the Council proposals to sign and conclude the deal, and the EU envoy says it takes effect next year.",
    "expected": "Goyal (ANI, Oct 22): signing before year-end, operational in 4–5 months",
    "checkDate": "2026-12-31",
-   "happened": "",
-   "eventId": ""
+   "happened": "India and the EU signed the FTA in Brussels on Dec 16 in Modi's presence; no entry-into-force date has been set ([AIR](https://newsonair.gov.in/india-and-european-union-sign-landmark-free-trade-agreement-in-brussels/)).",
+   "eventId": "E-261226-86"
   },
   {
    "id": "W-261027-17",
@@ -789,7 +789,7 @@
    "what": "Formal notification of Agniveer second-tour terms before the first batch exits on Nov 21. Pay and Seva Nidhi figures have now been given by the IAF, but there is still no gazette. Update (Nov 18): No MoD/PIB gazette or formal notification of second-tour terms found as of the morning of Nov 18. The exit date of Nov 21 still stands. Update (Nov 19): No MoD/PIB gazette or formal notification of second-tour terms found as of the morning of Nov 19. Searches in English and Hindi turned up nothing new, and the Nov 21 exit date stands. Update (Nov 20): No MoD/PIB gazette or formal notification of second-tour terms found in English or Hindi searches. Reports (India TV, Nov 1) say the Navy's first batch of about 2,100, of whom about 550 are retained, exits on Nov 21, and the Army and IAF batches by Dec 31. Update (Nov 21): No MoD/PIB gazette or formal notification of second-tour pay and terms was found in English or Hindi searches on the Navy batch's exit day. The PIB Defence releases for Nov 20 cover other topics, a Navy diving support craft and an ex-servicemen job fair ([PIB](https://www.pib.gov.in/allrelease.aspx?reg=3&lang=1)). No report of the actual exit had appeared by the time of writing. Update (Nov 23): No MoD/PIB gazette or formal notification of second-tour terms found in English or Hindi searches. The latest MoD release on Agniveers found (Nov 13) covers the INS Chilka passing-out parade of 2,756 Agniveers, not exits or retention. No report of the Navy batch's actual Nov 21 exit was found. Update (Nov 24): Still no gazette or PIB notification of second-tour terms found. Update (Nov 25): Nov 24: Still no MoD gazette or PIB notification of second-tour pay and terms. The Tribune (sources) says the Navy has issued orders allowing marriage in the second term and the Army and IAF are drafting theirs. https://www.tribuneindia.com/news/india/agniveers-can-marry-during-second-term-after-policy-tweak/ Update (Nov 26): Still no MoD gazette or PIB notification of second-tour pay and terms found in English or Hindi searches. The marriage-rule follow-up is tracked under W-261125-12.",
    "expected": "An IAF Eastern Air Command officer gave the figures. MoD/PIB has not issued a formal notification.",
    "checkDate": "2026-12-31",
-   "happened": "",
+   "happened": "As of Dec 26, English and Hindi searches still found no MoD/PIB gazette of second-tour pay and terms.",
    "eventId": "E-261107-50"
   },
   {
@@ -910,7 +910,7 @@
    "what": "Karnataka–oil companies E20 dispute: whether the Petroleum Ministry or the oil companies agree to joint retesting with counter-samples, or Karnataka takes legal or regulatory action under the 2005 Motor Spirit order. Update (Nov 18): MoS Suresh Gopi called claims of excess ethanol unscientific and said a CBI probe would be needed to prove adulteration. There is still no agreement on joint retesting, and Kerala's results are pending. Update (Nov 23): No new development found on joint retesting or Karnataka legal action. Update (Nov 25): No change: no agreement on joint retesting and no Karnataka legal action found as of Nov 24; the latest substantive item is still the Ministry's Nov 7 claim that 893 samples were compliant. https://www.psuconnect.in/news/e20-petrol-quality-893-samples-across-27-states-meet-bis-standards Update (Nov 26): No new development found on joint retesting or legal action by Karnataka; recent coverage still dates from Nov 18–19.",
    "expected": "Karnataka says it will keep testing and publish results. The oil companies demand that statutory sampling procedures be followed.",
    "checkDate": "2026-12-05",
-   "happened": "",
+   "happened": "No December development was found on joint retesting or Karnataka legal action over E20; the latest coverage is still from November.",
    "eventId": "E-261107-47"
   },
   {
@@ -921,8 +921,8 @@
    "what": "How many ASDD voters are restored in the seven states under the ECI's Nov 6 order, and any deadline or final-roll date. Update (Nov 19): The ECI extended the ASDD schedule in the seven states and UTs. Enumeration forms run from Nov 18 to 30, processing by Dec 10 and claims by Dec 15, and final rolls move from Nov 30 to Dec 22 (IANS). No restoration counts yet. Update (Nov 23): Nagpur district alone has 14.43 lakh ASDD-flagged entries under re-verification, with 1.18 lakh already re-enrolled (The Live Nagpur). No statewide restoration counts yet.",
    "expected": "The ECI order sets up a monitoring mechanism. Congress calls it a 'U-turn' and will keep campaigning, with a rally planned on Dec 14.",
    "checkDate": "2026-12-22",
-   "happened": "",
-   "eventId": "E-261107-41"
+   "happened": "No seven-state ASDD total was found. In Telangana only 10,704 ASDD voters were restored and in Andhra 9,619, and their final rolls came out Dec 22 ([Deccan Herald](https://www.deccanherald.com/india/telangana/telangana-voter-list-shrinks-by-6791-lakh-andhra-pradesh-by-3817-lakh-after-sir-4264044)).",
+   "eventId": "E-261226-91"
   },
   {
    "id": "W-261108-01",
@@ -1064,8 +1064,8 @@
    "what": "Signing of India's association agreement with Horizon Europe now that negotiations have concluded",
    "expected": "Indian and EU negotiators (talks reported concluded, Nov 7)",
    "checkDate": "2026-12-31",
-   "happened": "",
-   "eventId": "E-261109-17"
+   "happened": "India's Horizon Europe association agreement was signed in Brussels on Dec 16 alongside the FTA ([Brussels Times](https://www.brusselstimes.com/2455238/landmark-eu-india-trade-deal-reshapes-ties-for-a-quarter-of-global-economy)).",
+   "eventId": "E-261226-87"
   },
   {
    "id": "W-261110-01",
@@ -1295,8 +1295,8 @@
    "what": "RBI MPC decision: whether it raises the repo rate after CPI broke 6% Update (Nov 27): SBI Research (ANI, Nov 26) recommends a 25 bp hike rather than a jumbo move; Q2 GDP data due Nov 30. Update (Nov 28): Brent neared $98, the rupee weakened toward 92.92/$ and forex reserves fell $4.44bn to $700.9bn (week to Nov 20), adding to the inflation case for a hike. Q2 GDP is due Nov 30 ([Business Today](https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-plunges-989-pts-nifty-ends-at-25607-what-fridays-market-fall-reflects-569980-2026-11-27)). Update (Nov 29): Brent settled 1.2% lower at $95.44 on Friday, Nov 27, but logged a weekly gain. OPEC+ meets Sunday, Nov 29, on 2027 quotas, and Q2 GDP is due Nov 30 ([MLQ](https://mlq.ai/news/brent-settles-12-lower-at-9544-but-logs-a-weekly-gain-before-opec/)). Update (Dec 1): Q2 GDP came in at 7.9% and the MPC meets Dec 2–4, deciding at 10:00 IST on Dec 4. Most economists expect +25 bp, and some 50 bp ([Outlook Money](https://www.outlookmoney.com/invest/rbi-december-mpc-meeting-25-or-50-bps-repo-rate-hike-expectations)). Update (Dec 3): The MPC began on Dec 2 and decides Friday, Dec 4. Most economists expect +25 bp to 5.75%, but SBI Research and Deutsche Bank now argue for 50 bp ([Daily Excelsior/PTI](https://www.dailyexcelsior.com/rbi-begins-monetary-policy-review-at-least-25-bps-rate-hike-likely-on-friday/)).",
    "expected": "Economists cited by ETV Bharat and BW Businessworld expect a hike at the Dec 4 meeting",
    "checkDate": "2026-12-04",
-   "happened": "",
-   "eventId": "E-261113-32"
+   "happened": "The MPC raised the repo rate by 50 bp to 6.00% on Dec 4 by a 5–1 vote ([RBI](https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64220)).",
+   "eventId": "E-261226-83"
   },
   {
    "id": "W-261113-11",
@@ -1724,8 +1724,8 @@
    "what": "Supreme Court hearing on the INDIA bloc's application to serve 48 interrogatories on the CEC, ECs and ECI officials, and the ECI's objections",
    "expected": "CJI Surya Kant's bench listed it for Dec 9 (The Wire, Revoi)",
    "checkDate": "2026-12-09",
-   "happened": "",
-   "eventId": "E-261118-37"
+   "happened": "On Dec 9 the SC adjourned the SIR petitions, including the 48-interrogatories plea, to January 2027 after the winter break, with no ruling on the ECI's objections ([The Hindu via Khanlist](https://khanlist.com/story/supreme-court-defers-sir-petitions-including-rahul-gandhis-6063c375)).",
+   "eventId": "E-261226-90"
   },
   {
    "id": "W-261118-09",
@@ -1746,8 +1746,8 @@
    "what": "J&K and Ladakh High Court (Leh bench) hearing on Sonam Wangchuk's petition against his house detention Update (Nov 23): No report of a Leh bench hearing on Wangchuk's house-detention plea found. UNI (Nov 17) gives no listing date. Update (Nov 24): Greater Kashmir: Wangchuk's home restrictions were lifted and he joined the LAB hunger strike on Nov 21; Leh police deny he was under house arrest, so the petition may be moot. Update (Nov 25): No report of a Leh bench hearing found. Wangchuk is free and on the LAB hunger strike, so the petition is likely moot. Leh CS Kundra (Nov 22) says MHA talks resume after Dec 15. https://www.thenewsnow.co.in/ladakh-cs-rules-out-sidelining-lab-kda-says-elected-lahdc-members-to-join-centre-talks/ Update (Nov 26): No report of a Leh bench hearing found. Wangchuk is free and on the LAB hunger strike, so the petition looks moot.",
    "expected": "Wangchuk says the plea has been filed (Nov 17)",
    "checkDate": "2026-12-05",
-   "happened": "",
-   "eventId": "E-261118-37"
+   "happened": "No Leh bench hearing was reported. The plea looks moot because Wangchuk moves freely; he attended the LAB's Dec 15 rally in Leh ([Greater Kashmir](https://www.greaterkashmir.com/ladakh/lab-holds-protest-in-leh-12912887)).",
+   "eventId": "E-261226-89"
   },
   {
    "id": "W-261118-11",
@@ -2076,8 +2076,8 @@
    "what": "Supreme Court final hearing on the marital rape exception (Exception 2, Section 63 BNS)",
    "expected": "CJI Surya Kant's bench, Dec 9 or 10 (Outlook)",
    "checkDate": "2026-12-10",
-   "happened": "",
-   "eventId": ""
+   "happened": "On Dec 9 the SC fixed Jan 12–13, 2027 for the final hearing ([LawBeat](https://lawbeat.in/top-stories/marital-rape-exception-supreme-court-to-begin-final-hearing-from-january-12-2027-1659119)).",
+   "eventId": "E-261226-92"
   },
   {
    "id": "W-261120-16",
@@ -2208,8 +2208,8 @@
    "what": "Comment deadline and final SEBI decision on scrapping extra offshore-fund disclosures",
    "expected": "SEBI consultation paper (Bloomberg, Nov 20); SEBI board meets in December",
    "checkDate": "2026-12-20",
-   "happened": "",
-   "eventId": "E-261121-47"
+   "happened": "The SEBI board approved scrapping the additional FPI disclosure framework on Dec 22 ([Deccan Herald](https://www.deccanherald.com/business/sebi-board-clears-easier-fpi-disclosure-rules-cuts-sme-ipo-application-size-to-rs-1-lakh-4263858)).",
+   "eventId": "E-261226-97"
   },
   {
    "id": "W-261121-11",
@@ -2219,8 +2219,8 @@
    "what": "Results of Ladakh panchayat and Leh/Kargil municipal polls (Nov 21) and turnout Update (Nov 22): Nov 21: Polling ended peacefully. PTI gives 70.03% turnout for sarpanch posts (LG: 73.60% for panch) and 52.4% in the Leh and Kargil municipal polls. The Leh Apex Body claims some villages boycotted. No results date has been reported yet. The LAHDC polls are on Dec 4. Update (Dec 1): Counting for the Nov 21 panchayat and municipal polls is now reported for Dec 6, together with the LAHDC count, not Dec 4 ([HimbuMail](https://himbumail.com/borders/ladakh-gears-up-for-dec-4-council-polls-amid-protest-clash)).",
    "expected": "Counting Dec 4 (Greater Kashmir)",
    "checkDate": "2026-12-07",
-   "happened": "",
-   "eventId": "E-261121-43"
+   "happened": "Municipal results came out on Dec 6: Congress won 18 of 21 Leh wards, and in Kargil the 17 seats split Congress 6, Congress-backed independents 4, other independents 4, NC 2 and BJP 1. Panchayat results were not found ([Deccan Herald](https://www.deccanherald.com/india/congress-ends-bjps-two-term-rule-in-leh-hill-council-independents-lead-in-lahdc-kargil-4244154)).",
+   "eventId": "E-261226-88"
   },
   {
    "id": "W-261121-12",
@@ -2307,8 +2307,8 @@
    "what": "Whether Ladakh's Dec 4 LAHDC hill-council polls go ahead despite the Leh Apex Body and Kargil groups' demand to defer them Update (Nov 24): LAB/KDA still demand deferral and rejected the MHA's Dec 5-10 talks offer; Wangchuk joined their hunger strike. Update (Nov 25): No new development found on Nov 24: LAB/KDA still demand deferral and the administration is pressing ahead with the Dec 4 polls; Kundra says counting is likely Dec 6–7. https://www.thenewsnow.co.in/ladakh-cs-rules-out-sidelining-lab-kda-says-elected-lahdc-members-to-join-centre-talks/ Update (Nov 28): The administration is sticking to Dec 4 (counting Dec 6). Leh's ADM started BNSS s.126 peace-bond proceedings against Wangchuk, who refuses to sign and must reply by Nov 28. The LAB hunger strike continues ([Tribune](https://www.tribuneindia.com/news/j-k/ladakh-poll-wangchuk-summoned-by-authorities-asked-why-he-shouldnt-be-made-to-sign-peace-bond/)). Update (Dec 1): The Dec 4 polls are still on, with 266 candidates for 100 seats in eight councils. LAB/KDA boycott calls continue, and counting is Dec 6 ([HimbuMail](https://himbumail.com/borders/ladakh-gears-up-for-dec-4-council-polls-amid-protest-clash)). Update (Dec 3): The Dec 4 polls are on track. The Leh Apex Body suspended its protest on Dec 2 before the polls and Losar, citing verbal promises of talks after Dec 15. Results are due Dec 6 ([Tribune](https://www.tribuneindia.com/news/ladakh/leh-apex-body-temporarily-suspends-protest-ahead-of-lahdc-polls-losar)).",
    "expected": "The Ladakh SEC has scheduled polling for Dec 4, with the process to finish by Dec 8",
    "checkDate": "2026-12-05",
-   "happened": "",
-   "eventId": ""
+   "happened": "The Dec 4 hill-council polls went ahead with 71.85% turnout. Congress won 50 of 97 seats and ended BJP control of LAHDC Leh ([Deccan Herald](https://www.deccanherald.com/india/congress-ends-bjps-two-term-rule-in-leh-hill-council-independents-lead-in-lahdc-kargil-4244154)).",
+   "eventId": "E-261226-88"
   },
   {
    "id": "W-261123-01",
@@ -2626,8 +2626,8 @@
    "what": "West Bengal Assembly vote on renaming the state 'Paschim Banga'",
    "expected": "CM Suvendu Adhikari: tabled Dec 9 (ETV Bharat)",
    "checkDate": "2026-12-09",
-   "happened": "",
-   "eventId": "E-261125-54"
+   "happened": "The West Bengal Assembly unanimously adopted the 'Paschimbanga' resolution on Dec 10; Parliament must now legislate ([AIR](https://newsonair.gov.in/west-bengal-assembly-unanimously-adopts-resolution-to-rename-state-as-paschim-banga-in-all-languages/)).",
+   "eventId": "E-261226-95"
   },
   {
    "id": "W-261125-12",
@@ -2637,7 +2637,7 @@
    "what": "Army and IAF formal instructions allowing Agniveer marriage in the second term, and any gazette of second-tour terms",
    "expected": "Tribune sources: being drafted",
    "checkDate": "2026-12-31",
-   "happened": "",
+   "happened": "As of Dec 26, no report was found of formal Army or IAF instructions on Agniveer marriage in the second term.",
    "eventId": "E-261125-53"
   },
   {
@@ -2769,8 +2769,8 @@
    "what": "Formation of the three-judge SC bench and the next hearing on Umar Khalid and Sharjeel Imam's bail (and the Najeeb–Gulfisha reference) Update (Nov 27): No report that the three-judge bench has been formed or listed; The Pioneer (Nov 26) says only that the SC 'will constitute' it.",
    "expected": "SC order of Nov 25 referring the matter to the CJI on the administrative side (The Tribune)",
    "checkDate": "2026-12-15",
-   "happened": "",
-   "eventId": "E-261126-32"
+   "happened": "A three-judge bench led by Justice M.M. Sundresh heard the case on Dec 16, refused interim bail and set Jan 8 for final arguments ([LiveLaw](https://www.livelaw.in/top-stories/umar-khalid-sharjeel-imam-bail-pleas-supreme-court-to-hear-arguments-on-january-8-declines-to-consider-interim-bail-562829)).",
+   "eventId": "E-261226-94"
   },
   {
    "id": "W-261126-12",
@@ -2780,8 +2780,8 @@
    "what": "Release of MeitY's AI regulation consultation papers",
    "expected": "MeitY Secretary S. Krishnan, Nov 25: release 'shortly'",
    "checkDate": "2026-12-31",
-   "happened": "",
-   "eventId": "E-261126-37"
+   "happened": "MeitY opened its AI-regulation consultation on Dec 24, with comments due Jan 31 ([The Week/PTI](https://www.theweek.in/wire-updates/business/2026/12/24/meity-starts-consultation-on-ai-regulation-seeks-stakeholders-suggestions-by-jan-31.amp.html)).",
+   "eventId": "E-261226-99"
   },
   {
    "id": "W-261126-13",
@@ -2901,8 +2901,8 @@
    "what": "Union Cabinet decision on the revised delimitation/women's quota amendment, its introduction in Lok Sabha, and whether it gets two-thirds in both Houses Update (Nov 28): The Cabinet reportedly approved the revised package (a uniform 50% seat rise, state shares frozen until 2051). There is no PIB release, and the bill text is not public. The NCP(SP) says it will back it, and the INDIA bloc met Nov 28. Introduction in the Lok Sabha is expected Nov 30 ([Scroll](https://scroll.in/latest/1097370/cabinet-clears-delimitation-bill-with-50-seat-increase-for-all-states-freeze-till-2051-reports)). Update (Nov 29): The DMK (22 MPs) decided on Nov 28 to back the Constitution (132nd Amendment) Bill and the Delimitation (Second) Bill, and the YSRCP offered conditional support. That puts the NDA at roughly 350 against about 360 needed. The INDIA bloc agreed to oppose, the SP whipped its MPs against, and Congress leaders were flying to Chennai and Mumbai to lobby Stalin and Pawar. The session runs Nov 30–Dec 3, with introduction on Nov 30 ([The Wire](https://m.thewire.in/article/politics/as-dmk-supports-delimitation-bill-critics-call-it-abandoning-the-anti-bjp-position)). Update (Nov 30): the bills are the Constitution (132nd Amendment) Bill and the Delimitation (Second) Bill, 2026, listed for introduction when the Lok Sabha sits at 11:00 IST on Nov 30. Government sources claim 371 supporters; PTI's party tally comes to about 353. The NCP(SP)'s and JMM's positions are reported differently by different outlets. A vote is expected by Dec 3 ([Business Today](https://www.businesstoday.in/india/story/parliament-reconvenes-for-special-sitting-today-centre-seeks-numbers-for-delimitation-other-bills-570167-2026-11-30)). Update (Dec 1): All three bills were introduced on Nov 30 and the debate ran to about 1 am. The Lok Sabha vote is set for 4 pm IST on Dec 1, with a threshold of about 357–360. The Rajya Sabha sits from Dec 2, and the session ends Dec 3. BJP MP Abhijit Gangopadhyay died on Dec 1 ([Business Standard](https://business-standard.com/amp/india-news/parliament-day-1-recap-delimitation-debate-shah-s-defence-and-dmk-s-shift-126120100197_1.html)). Update (Dec 2): Lok Sabha passed the package 363–166 on Dec 1 (The News Minute); Rajya Sabha debates it Dec 2. Update (Dec 3): The Rajya Sabha debated the package all day on Dec 2. Modi called the April defeat his government's first failure in 12 years and sought a unanimous vote. The vote is due later on Dec 3, with about 163 of 244 needed ([AIR](https://newsonair.gov.in/rajya-sabha-takes-up-constitution-132nd-amendment-delimitation-uts-laws-bills-for-consideration-and-passing/)).",
    "expected": "Rijiju: sittings Nov 30–Dec 3; PTI sources: Cabinet Nov 27",
    "checkDate": "2026-12-03",
-   "happened": "",
-   "eventId": "E-261127-35"
+   "happened": "Both Houses passed the package with two-thirds majorities (LS 363–166 on Dec 1, RS 177–65 on Dec 3). The President gave assent on Dec 12 ([LiveLaw](https://www.livelaw.in/top-stories/president-gives-assent-to-constitution-107th-amendment-delimitation-acts-562316)).",
+   "eventId": "E-261226-80"
   },
   {
    "id": "W-261127-11",
@@ -3044,8 +3044,8 @@
    "what": "SC contempt hearing on Thiruparankundram with the TN Chief Secretary appearing in person and his affidavit on official communications; whether the lamp was lit peacefully on Nov 28 Update (Nov 29): The lamp was lit peacefully on the evening of Nov 28 under the SC receivers and CRPF security, with no disturbance reported ([ANI via Asianet](https://newsable.asianetnews.com/india/sacred-karthigai-deepam-lit-at-madurai-hill-amid-strict-security-articleshow-w72g0he)). The Dec 15 contempt hearing with the Chief Secretary is still pending.",
    "expected": "Supreme Court order of Nov 27 (The Federal)",
    "checkDate": "2026-12-15",
-   "happened": "",
-   "eventId": "E-261128-39"
+   "happened": "At the Dec 15 hearing the Chief Secretary was exempted from appearing because of the President's visit. The SC ordered him and the DGP to appear in person on Jan 11 ([Indian Masterminds](https://indianmasterminds.com/news/thiruparankundram-deepam-case-supreme-court-tamil-nadu-officials-258741/)).",
+   "eventId": "E-261226-93"
   },
   {
    "id": "W-261128-06",
@@ -3055,8 +3055,8 @@
    "what": "ECI decision on the Trinamool Congress name/symbol dispute after written submissions (about Dec 11 and Dec 18), and the West Bengal Speaker's choice of a new Leader of Opposition within 10 days",
    "expected": "ECI hearing of Nov 27; Calcutta HC order (The Week)",
    "checkDate": "2026-12-18",
-   "happened": "",
-   "eventId": "E-261128-43"
+   "happened": "The ECI summoned both TMC factions to a Dec 14 hearing in Delhi; no decision had been found by Dec 26 ([UNI](https://www.uniindia.com/east-india/eci-summons-mamata-amp-ritabrata-factions-to-delhi-on-dec-14-over-trinamool-symbol-dispute/267563)). The Leader of Opposition choice was not found.",
+   "eventId": "E-261226-96"
   },
   {
    "id": "W-261128-07",
@@ -3077,8 +3077,8 @@
    "what": "Outcome of the Leh peace-bond proceedings against Sonam Wangchuk (his reply was due Nov 28) Update (Nov 29): English and Hindi searches found no report of Wangchuk's Nov 28 written reply or any ADM order on the peace bond. The latest coverage (UNI, Prabhasakshi, Nov 26–27) still rests on his informal refusal to sign ([UNI](https://www.uniindia.com/north-india/wangchuk-ladakh-summon/258542)). Update (Dec 1): English searches found no report of an ADM order or of Wangchuk's written reply on the ₹10,000 peace bond. The latest coverage still says he denies the charges.",
    "expected": "Leh ADM notice (Tribune)",
    "checkDate": "2026-12-04",
-   "happened": "",
-   "eventId": "E-261128-42"
+   "happened": "No ADM order on the peace bond was found by Dec 26. Wangchuk appeared at the LAB's Dec 15 rally ([Greater Kashmir](https://www.greaterkashmir.com/ladakh/lab-holds-protest-in-leh-12912887)).",
+   "eventId": "E-261226-89"
   },
   {
    "id": "W-261129-01",
@@ -3099,8 +3099,8 @@
    "what": "Whether Sheikh Hasina attempts to cross from India into Bangladesh on Dec 16, and how India (MEA, BSF) responds",
    "expected": "Hasina's spokesperson (Nov 24): return on Victory Day, Dec 16; Dhaka says it will arrest her",
    "checkDate": "2026-12-16",
-   "happened": "",
-   "eventId": "E-261129-22"
+   "happened": "Hasina did not cross on Dec 16. The MEA said on Dec 22–23 that she needs a Bangladeshi travel document, and she now targets Dec 25–27. An unconfirmed claim by an aide to the Bangladeshi PM says she was turned back at Petrapole ([Madhyamam](https://madhyamamonline.com/india/sheikh-hasina-must-obtain-travel-documents-from-bangladesh-to-return-says-mea-1584818)).",
+   "eventId": "E-261226-100"
   },
   {
    "id": "W-261129-03",
@@ -3253,8 +3253,8 @@
    "what": "Tata Sons EGM date on Chandrasekaran's third term and its IPO steps; whether the Tata Trusts go to court against the Nov 30 resolutions; the RBI direction deadline of Dec 11",
    "expected": "Board resolutions of Nov 30 (UNI); RBI deadline per court filings (BW Businessworld)",
    "checkDate": "2026-12-12",
-   "happened": "",
-   "eventId": "E-261201-54"
+   "happened": "No EGM date was found and no court action by the Trusts. Sources say on Dec 21 that Chandrasekaran stays until a general meeting votes; the AGM deadline is end-December ([Deccan Herald](https://www.deccanherald.com/business/n-chandrasekaran-can-remain-tata-sons-chairman-until-next-agm-4262606)).",
+   "eventId": "E-261226-98"
   },
   {
    "id": "W-261201-12",
@@ -3264,8 +3264,8 @@
    "what": "Rajya Sabha vote on the 132nd Amendment package (if it clears the Lok Sabha), and ratification by half the states Update (Dec 2): Lok Sabha cleared it Dec 1; Rajya Sabha debate scheduled Dec 2 with 16 hours allotted. Update (Dec 3): Debate resumed at 11:00 IST on Dec 3, with voting later that day, and no result yet at the time of writing. Tallies range from 154 (The Federal) to 167 with the DMK, YSRCP, BJD and BRS (Tribune) to 171 claimed by BJP sources, against 163 needed ([Tribune](https://www.tribuneindia.com/news/india/after-lok-sabha-win-numbers-favour-nda-in-rajya-sabha-as-delimitation-bill-faces-final-test-today)).",
    "expected": "Rajya Sabha sits Dec 2–3 (Pioneer live blog); Revoi estimates the NDA at about 151 against 162 needed",
    "checkDate": "2026-12-03",
-   "happened": "",
-   "eventId": "E-261201-46"
+   "happened": "The Rajya Sabha passed the package 177–65 on Dec 3, and 14 states had ratified it by Dec 10 ([The Week](https://www.theweek.in/news/india/2026/12/03/rajya-sabha-passes-landmark-delimitation-bills-177-ayes-to-65-noes.html); [ThePrint/PTI](https://theprint.in/india/132-constitution-amendment-bill-reaches-14-state-threshold-paves-way-for-presidential-assent/3123307/)).",
+   "eventId": "E-261226-77"
   },
   {
    "id": "W-261201-13",
@@ -3660,6 +3660,105 @@
    "what": "Result and turnout of the Limanowa recall referendum",
    "expected": "Election commissioner: vote on 31 Jan 2027",
    "checkDate": "2027-02-01",
+   "happened": "",
+   "eventId": ""
+  },
+  {
+   "id": "W-261226-17",
+   "dateAdded": "2026-12-26",
+   "place": "India",
+   "domain": "Law, courts & regulation",
+   "what": "Supreme Court hearing on Priyanka Dwivedi's challenge to the 107th Amendment and Section 10 of the Delimitation Act",
+   "expected": "SC listed it for Jan 6, 2027 (Siasat/PTI)",
+   "checkDate": "2027-01-06",
+   "happened": "",
+   "eventId": ""
+  },
+  {
+   "id": "W-261226-18",
+   "dateAdded": "2026-12-26",
+   "place": "India",
+   "domain": "Politics & government",
+   "what": "Constitution of the Delimitation Commission under the Delimitation Act, 2026",
+   "expected": "Swarajya: commission expected by year-end, to begin work by March 2027",
+   "checkDate": "2027-01-09",
+   "happened": "",
+   "eventId": ""
+  },
+  {
+   "id": "W-261226-19",
+   "dateAdded": "2026-12-26",
+   "place": "India",
+   "domain": "Foreign relations",
+   "what": "Whether Sheikh Hasina crosses into Bangladesh by land, and how India and Dhaka respond",
+   "expected": "Hasina: any day Dec 25–27; Deccan Herald: by land Dec 26",
+   "checkDate": "2026-12-28",
+   "happened": "",
+   "eventId": ""
+  },
+  {
+   "id": "W-261226-20",
+   "dateAdded": "2026-12-26",
+   "place": "India",
+   "domain": "Law, courts & regulation",
+   "what": "Final hearing on Umar Khalid and Sharjeel Imam's bail pleas",
+   "expected": "SC bench led by Justice Sundresh, Jan 8 (LiveLaw)",
+   "checkDate": "2027-01-08",
+   "happened": "",
+   "eventId": ""
+  },
+  {
+   "id": "W-261226-21",
+   "dateAdded": "2026-12-26",
+   "place": "India",
+   "domain": "Law, courts & regulation",
+   "what": "Thiruparankundram contempt hearing with the TN Chief Secretary and DGP in person",
+   "expected": "SC order of Dec 15: Jan 11, 2 pm",
+   "checkDate": "2027-01-11",
+   "happened": "",
+   "eventId": ""
+  },
+  {
+   "id": "W-261226-22",
+   "dateAdded": "2026-12-26",
+   "place": "India",
+   "domain": "Politics & government",
+   "what": "Resumption of MHA High-Powered Committee talks with the Leh Apex Body and KDA",
+   "expected": "Ladakh Chief Secretary: after Dec 15; LAB still awaiting a written invitation",
+   "checkDate": "2027-01-15",
+   "happened": "",
+   "eventId": ""
+  },
+  {
+   "id": "W-261226-23",
+   "dateAdded": "2026-12-26",
+   "place": "India",
+   "domain": "Economy, business & markets",
+   "what": "Whether Tata Sons holds its AGM by the end-December Companies Act deadline, or a shareholder goes to the NCLT",
+   "expected": "Deccan Herald (sources), Dec 21",
+   "checkDate": "2026-12-31",
+   "happened": "",
+   "eventId": ""
+  },
+  {
+   "id": "W-261226-24",
+   "dateAdded": "2026-12-26",
+   "place": "India",
+   "domain": "Law, courts & regulation",
+   "what": "SC listing of the SIR petitions and the INDIA bloc's interrogatories plea",
+   "expected": "The Hindu: January 2027, after the winter break",
+   "checkDate": "2027-01-20",
+   "happened": "",
+   "eventId": ""
+  },
+  {
+   "id": "W-261226-25",
+   "dateAdded": "2026-12-26",
+   "place": "India",
+   "domain": "Economy, business & markets",
+   "what": "December CPI print and whether inflation stays above 6%",
+   "expected": "MoSPI release calendar: Jan 12, 2027",
+   "checkDate": "2027-01-12",
    "happened": "",
    "eventId": ""
   }
