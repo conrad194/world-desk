@@ -956,9 +956,9 @@
    "commentDeadline": "",
    "effectiveDate": "2026-12-14",
    "officialLink": "https://public-inspection.federalregister.gov/2026-23003.pdf",
-   "newsLink": "https://ctmirror.org/2026/11/24/states-sue-housing-urban-development-mixed-status-immigrant-aid/",
-   "eventId": "E-261125-11",
-   "lastChecked": "2026-11-25"
+   "newsLink": "https://www.wbur.org/news/2026/12/13/federal-judge-halts-hud-rule-that-would-have-stripped-assistance-from-mixed-status-families",
+   "eventId": "E-261226-13",
+   "lastChecked": "2026-12-26"
   },
   {
    "id": "R-261125-02",
@@ -1256,13 +1256,13 @@
    "name": "Bipartisan American Affordability and Jobs Act (BAAJA) permitting and transmission overhaul",
    "changes": "Speeds federal permitting, changes NEPA review and judicial challenges, adds transmission provisions and data-centre cost contributions; limits future presidents' ability to revoke permits.",
    "affects": "Energy, transmission and data-centre developers; tribes and environmental groups; ratepayers.",
-   "stage": "Passed / final",
+   "stage": "Signed / published",
    "commentDeadline": "",
    "effectiveDate": "",
    "officialLink": "https://www.whitehouse.gov/releases/2026/12/most-significant-bipartisan-victory-in-decades-congress-sends-landmark-permitting-reform-to-president-trumps-desk/",
-   "newsLink": "https://www.ksl.com/article/news/utah/politics/house-approves-sweeping-permitting-reform-package-sends-bipartisan-bill-to-trumps-desk/51649266",
-   "eventId": "E-261202-05",
-   "lastChecked": "2026-12-02"
+   "newsLink": "https://www.aljazeera.com/news/2026/12/3/trump-signs-permitting-bill-for-development-despite-environment-concerns",
+   "eventId": "E-261226-01",
+   "lastChecked": "2026-12-26"
   },
   {
    "id": "R-261202-02",
@@ -1288,13 +1288,13 @@
    "name": "Epstein Files Transparency Act II (H.R. 9694)",
    "changes": "Forces the Justice Department to comply with the 2025 Epstein files law and lets members of Congress, victims and states sue to obtain withheld or redacted files.",
    "affects": "The Justice Department, Epstein victims, state attorneys general, Congress",
-   "stage": "Passed / final",
+   "stage": "Signed / published",
    "commentDeadline": "",
-   "effectiveDate": "",
+   "effectiveDate": "2026-12-17",
    "officialLink": "",
-   "newsLink": "https://www.reed.senate.gov/news/releases/to-crack-through-trump-doj-stonewalling-congress-passes-epstein-transparency-act-ii",
-   "eventId": "E-261203-05",
-   "lastChecked": "2026-12-03"
+   "newsLink": "https://www.opb.org/article/2026/12/17/house-votes-overwhelmingly-to-override-trump-s-veto-of-epstein-transparency-bill-senate-comes-next/",
+   "eventId": "E-261226-15",
+   "lastChecked": "2026-12-26"
   },
   {
    "id": "R-261203-02",
@@ -1359,6 +1359,86 @@
    "newsLink": "https://www.medianama.com/2026/12/223-it-ministry-social-media-intermediaries-users-ovt-content-takedown-orders/",
    "eventId": "E-261203-55",
    "lastChecked": "2026-12-03"
+  },
+  {
+   "id": "R-261226-01",
+   "dateLogged": "2026-12-26",
+   "place": "US",
+   "body": "President (Executive Order)",
+   "name": "Protecting Americans from Foreign Extremism",
+   "changes": "Consular officers must consider whether visa applicants engaged in or supported violence, fraud, false statements or 'hostility to Americans', and agencies must take further steps to bar such entrants.",
+   "affects": "All foreign visa applicants, including students and workers from Poland and India.",
+   "stage": "Signed / published",
+   "commentDeadline": "",
+   "effectiveDate": "",
+   "officialLink": "https://whitehouse.gov/presidential-actions/2026/12/protecting-americans-from-foreign-extremism",
+   "newsLink": "https://www.fredlaw.com/alert-trump-signs-sweeping-executive-order-precluding-entry-of-those-engaging-in-foreign-extremism",
+   "eventId": "E-261226-10",
+   "lastChecked": "2026-12-26"
+  },
+  {
+   "id": "R-261226-02",
+   "dateLogged": "2026-12-26",
+   "place": "US",
+   "body": "Congress / President",
+   "name": "Five-year farm bill (2026)",
+   "changes": "Year-round E15 gasoline made permanent, state SNAP cost-sharing delayed two years, country-of-origin labelling for beef restored, conservation and disaster aid locked in.",
+   "affects": "Farmers, ethanol producers, SNAP recipients and states, beef importers and shoppers.",
+   "stage": "Signed / published",
+   "commentDeadline": "",
+   "effectiveDate": "",
+   "officialLink": "",
+   "newsLink": "https://www.wtoc.com/2026/12/23/farm-bill-would-expand-ethanol-use-delay-snap-changes/?outputType=amp",
+   "eventId": "E-261226-21",
+   "lastChecked": "2026-12-26"
+  },
+  {
+   "id": "R-261226-03",
+   "dateLogged": "2026-12-26",
+   "place": "US",
+   "body": "President (Executive Order)",
+   "name": "Protecting the Integrity of the Supplemental Nutrition Assistance Program",
+   "changes": "States must audit eligibility for up to 10% of SNAP rolls, train staff against fraud and repay benefits lost to fraud through negligence.",
+   "affects": "State SNAP agencies and about 40m SNAP recipients.",
+   "stage": "Signed / published",
+   "commentDeadline": "",
+   "effectiveDate": "",
+   "officialLink": "https://whitehouse.gov/presidential-actions/2026/12/protecting-the-integrity-of-the-supplemental-nutrition-assistance-program",
+   "newsLink": "https://www.washingtontimes.com/news/2026/dec/23/donald-trump-signs-order-making-states-repay-snap-benefits-lost-fraud/",
+   "eventId": "E-261226-22",
+   "lastChecked": "2026-12-26"
+  },
+  {
+   "id": "R-261226-04",
+   "dateLogged": "2026-12-26",
+   "place": "US",
+   "body": "EPA",
+   "name": "Heavy-duty vehicle NOx standards revision (rollback of 2023 rule)",
+   "changes": "Removes requirements that emission controls keep working and be maintained over an engine's full life.",
+   "affects": "Truck, bus and diesel equipment makers and operators, and people near freight corridors.",
+   "stage": "Passed / final",
+   "commentDeadline": "",
+   "effectiveDate": "",
+   "officialLink": "",
+   "newsLink": "https://www.edf.org/media/trump-epa-weakens-protections-against-health-harming-pollution-trucks-and-buses",
+   "eventId": "E-261226-19",
+   "lastChecked": "2026-12-26"
+  },
+  {
+   "id": "R-261226-05",
+   "dateLogged": "2026-12-26",
+   "place": "US",
+   "body": "EPA",
+   "name": "TSCA risk evaluation procedures, amended framework rule",
+   "changes": "Risk is judged use by use, existing worker protections are taken into account, and evaluations focus on the highest-risk uses.",
+   "affects": "Chemical makers and users, workers, and environmental and health groups.",
+   "stage": "Passed / final",
+   "commentDeadline": "",
+   "effectiveDate": "",
+   "officialLink": "",
+   "newsLink": "https://www.wateronline.com/doc/epa-finalizes-amended-framework-rule-for-tsca-chemical-risk-evaluations-0001",
+   "eventId": "E-261226-20",
+   "lastChecked": "2026-12-26"
   }
  ]
 }

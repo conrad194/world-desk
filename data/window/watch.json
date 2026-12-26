@@ -558,8 +558,8 @@
    "what": "Lame-duck Congress: government funding before the Dec 11 deadline, the NDAA and HHS confirmations. Update (Nov 18): Some House Republicans say they will block the $350bn defense reconciliation package without a tougher Russia line, Kaine is drafting language to cut off Iran-war funding, and NDAA conferees meet twice this week (HNGN). Update (Nov 19): Punchbowl says shutdown odds are rising. Thune calls Iran-funding curbs 'not a realistic ask', Schumer and Jeffries insist on them, and DeLauro floats a stopgap into February. Congress is out for Thanksgiving and returns Nov 30. Update (Nov 20): On Nov 19 the Senate rejected an Iran war-powers resolution 48-51. A Pentagon official put war costs at $48.3bn as of Nov 13, and Sen. Duckworth reiterates she will oppose funding without war-funding curbs. Update (Nov 22): Nov 20-21: Reps. Ansari and Khanna urged Congress to block offensive Iran-war funding in the Dec 11 spending bill (Al Jazeera, https://www.aljazeera.com/news/2026/11/21/irans-irgc-downs-us-drone-over-hormuz-as-efforts-to-end-war-remain-stalled). Update (Nov 23): Nov 22: No new funding deal found. Congress is in Thanksgiving recess until Nov 30. Update (Nov 25): Nov 23-24: Senate GOP leaders (Thune, Collins) say they are open to a stopgap that funds munitions but withholds Iran war money; Democrats have finalised Kaine's language. Congress returns next week, with Dec 11 still the deadline. https://www.yahoo.com/news/politics/articles/gop-leaders-signal-openness-cutting-140100010.html Update (Nov 26): Trump told the NY Post the Iran war is funded through end of January and questioned how Democrats could cut it off. No stopgap text yet; Congress returns Nov 30. Update (Nov 28): No funding deal or stopgap text found over the holiday. Congress returns Nov 30, with the Dec 11 deadline unchanged. Update (Nov 29): Congress returns on Nov 30, with 12 days to the Dec 11 deadline. Talks are still stuck on Trump's $350bn Pentagon request (the Senate package includes about $69bn of it) and on Iran-war limits. Thune's conference has not agreed to Trump's push for reconciliation ([Wisevoter](https://wisevoter.com/world/us/2026/11/28/congress-december-11-funding-deadline-pentagon)). Update (Dec 1): Nov 30: Congress returned with 11 days to go. Senate Democrats plan to withhold votes without an Iran war authorisation, Thune is open to a deal that replenishes munitions, and the White House seeks stopgap add-ons (Golden Dome $5bn, submarines $21bn). No text yet ([HNGN](https://www.hngn.com/articles/273999/20261130/congress-returns-dec-11-shutdown-deadline-iran-war-fight.htm)). Update (Dec 2): Update (Dec 2): Democrats (Kaine, Duckworth) are drafting stopgap language limiting offensive Iran funds; Thune and Collins open, Cole opposed; Cole puts shutdown odds above what he'd like ([Fiscal Times](https://www.thefiscaltimes.com/2026/12/01/Dems-Prepare-Government-Funding-Plan-Restricts-Iran-War)). Update (Dec 3): Bloomberg (Dec 2) says negotiators are focusing on a roughly three-month stopgap into late March. Duckworth, Kaine and Merkley filed an amendment barring offensive Iran funds and blockade money, several Democrats (Welch, Gallego, Shaheen, DeLauro) say they oppose a shutdown, and Cole wants funding through Sept 30 ([Bloomberg via Yahoo](https://uk.finance.yahoo.com/news/shutdown-talks-pick-democrats-press-210749384.html)).",
    "expected": "HNGN: Congress returns Nov 9 with a Dec 11 funding deadline",
    "checkDate": "2026-12-11",
-   "happened": "",
-   "eventId": ""
+   "happened": "The Dec 11 deadline passed without a shutdown: a stopgap funds most agencies to March 19 and was signed Dec 12 with no Iran-war limits ([WABE](https://www.wabe.org/trump-signs-bill-that-keeps-the-government-open-and-averts-shutdown-the-next-deadline-is-in-march/)). The NDAA failed in the House on Dec 16 ([Roll Call](https://rollcall.com/2026/12/17/ndaa-is-knocked-down-again-in-the-house)). HHS confirmations were not checked.",
+   "eventId": "E-261226-11"
   },
   {
    "id": "W-261105-04",
@@ -822,8 +822,8 @@
    "what": "FOMC decision on a quarter-point rate hike at the Dec 8-9 meeting Update (Nov 21): On Nov 20, Kalshi priced a December hike at about 90%. Paulson reportedly said she is open to back-to-back hikes and Cook warned about falling behind the curve, while UMich one-year inflation expectations eased to 3.7% ([Capp Notes](https://cappnotes.substack.com/p/closing-look-friday-november-20-2026)). Update (Nov 24): Williams said risks tilt upward and did not rule out back-to-back hikes; CME ~98%, Polymarket ~91% for December. October PCE due Nov 25. Update (Nov 26): October core PCE came in at 3.3% (expected 3.2%) and Q3 GDP was revised to 4.3%; CME odds of a December hike are about 98%. Update (Nov 27): CME FedWatch put a Dec 9 hike at about 99% after jobless claims fell to 189,000 ([CNBC-TV18 via TradingView](https://www.tradingview.com/news/cnbctv:372043c8b094b:0/)). Update (Dec 2): Update (Dec 2): No new Fed signal found on Dec 1; markets still price a quarter-point hike Dec 9; jobs report due Dec 4 ([Motley Fool](https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/)). Update (Dec 3): ADP showed 76,000 private jobs in November, and the 10-year yield rose to about 5.06%. CME FedWatch put a 25bp hike on Dec 9 at about 90%, with some traders betting on 50bp ([Yahoo Finance](https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-rise-nasdaq-falls-as-nvidia-shares-sink-185835779.html)). The November jobs report is due Dec 4.",
    "expected": "Markets price about an 85% chance of a hike after the strong October jobs report (Reuters); Daly expects further tightening",
    "checkDate": "2026-12-09",
-   "happened": "",
-   "eventId": "E-261107-02"
+   "happened": "The Fed hiked 25bp to 4.00-4.25% on Dec 9 in a unanimous 12-0 vote ([Federal Reserve](https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm)).",
+   "eventId": "E-261226-08"
   },
   {
    "id": "W-261107-02",
@@ -1366,7 +1366,7 @@
   },
   {
    "dateAdded": "2026-11-14",
-   "happened": "",
+   "happened": "No Vance–Rezaei meeting found. Trump says he no longer seeks a deal, and Rezaei says Iranian forces have orders to break the blockade in stages ([Al Jazeera](https://aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade)).",
    "place": "US",
    "domain": "Foreign relations",
    "what": "Whether Vance meets Iran's Mohsen Rezaei, as the WSJ reported he is considering Update (Nov 20): No Vance–Rezaei meeting found. In a Fox interview (Nov 18-19), Trump denied Vance had been pulled off Iran talks and called the interim deal 'a waste of time'. Iran's Tasnim earlier denied plans for a Doha meeting. Update (Nov 22): Nov 20-21: Still no Vance–Rezaei meeting found. Vance declined to say whether he would have authorised strikes on Iran, saying the February decision was Trump's (Al Jazeera, Nov 21). Update (Dec 3): No Vance–Rezaei meeting found. On Dec 1 Trump said he is not seeking an agreement with Iran 'in any way, shape or form' ([Stars and Stripes](https://www.stripes.com/theaters/middle_east/2026-12-02/iran-blockade-trump-diplomacy-economic-pressure-23640543.html)).",
@@ -1922,8 +1922,8 @@
    "what": "Ninth Circuit merits ruling on Venezuelan TPS termination; if adverse, a fourth DOJ Supreme Court application within the 7-day window Update (Nov 21): On Nov 19 SG Sauer withdrew the Supreme Court application (No. 26A714) after the Ninth Circuit extended its stay, saying it was no longer needed. Nothing is pending at the Supreme Court and the Ninth Circuit merits ruling has no date ([Immigration Analytics](https://immigration-analytics.com/2026/11/19/venezuelan-tps-supreme-court-application-withdrawn/)).",
    "expected": "SG letter Nov 19 says DOJ will return to the Supreme Court immediately if it loses; no date set",
    "checkDate": "2026-12-15",
-   "happened": "",
-   "eventId": ""
+   "happened": "The Ninth Circuit ruled on Dec 8 that the Venezuelan TPS termination was unlawful. The SG filed a fourth-round application (26A841) on Dec 10, and on Dec 11 Kagan paused the ruling pending full-court action ([States Newsroom](https://newsfromthestates.com/article/us-supreme-court-blocks-reinstatement-legal-protections-venezuelans)).",
+   "eventId": "E-261226-07"
   },
   {
    "id": "W-261120-02",
@@ -1944,8 +1944,8 @@
    "what": "Trump's decision on the Iran war 'after January 1' (possible renewed joint US–Israel strikes or a lasting deal) Update (Nov 28): In a Thanksgiving call with troops, Trump said victory over Iran is 'at hand' but that he would give Tehran every chance to make a deal. At Mar-a-Lago he played down Russian and Chinese help to Iran (Times of Israel live blog: https://www.timesofisrael.com/liveblog-november-27-2026/). No change to the post-Jan 1 timeline.",
    "expected": "Trump, Fox News interview Nov 18-19; Mako says discussions follow the Asia trip",
    "checkDate": "2027-01-05",
-   "happened": "",
-   "eventId": ""
+   "happened": "Interim update: on Dec 22-23 Trump said there is 'no immediate plan' for strikes and that the US will decide in January if Iran does not 'virtually surrender' ([Al Jazeera](https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran)).",
+   "eventId": "E-261226-18"
   },
   {
    "id": "W-261120-04",
@@ -2241,8 +2241,8 @@
    "what": "Whether Iran sends about 14 tankers through the US naval blockade and whether US forces stop them Update (Nov 23): Nov 22: Trump dared Iran to run the blockade, saying the tankers would sink. UKMTO reported an unidentified tanker incident with military forces in the Gulf of Oman, not linked to the convoy. A UANI expert says satellite imagery shows no significant loading at Kharg ([Fox via Yahoo](https://www.yahoo.com/news/politics/articles/trump-dares-iran-breach-us-224324367.html)). Update (Nov 24): Iran's foreign ministry called loading reports speculation and vowed 'all available means'; TankerTrackers reports one tanker loading via ship-to-ship transfer. No US interdiction. Update (Nov 25): Nov 24: Unverified reports say Iran's SNSC halted the dispatch of 14 tankers; IRIB denies a convoy has sailed but does not rule one out. No US interception reported; CENTCOM has not commented on a reported Nov 22-23 strike near Chabahar. https://www.thenationalnews.com/news/gulf/2026/11/24/is-iran-weighing-tanker-convoy-to-break-us-blockade/ Update (Nov 26): No convoy has sailed and no US interception has been reported. The IRGC claimed two more tanker blasts in Hormuz on Nov 25, which is unverified (The National). Update (Nov 27): No convoy has sailed and no US interception reported. Iran International (Nov 24) says Iranian state media and officials walked back the convoy claims. On Nov 26 Trump told troops the blockade is 'the greatest' ever ([Iran International](https://www.iranintl.com/en/202611235703)). Update (Nov 28): No convoy has sailed and no US interception was found. IRGC aerospace chief Majid Mousavi posted that adversaries should expect air and sea action as Iran works to break the blockade (Iran International live blog: https://www.iranintl.com/en/liveblog/202611214578). Update (Nov 29): Still no sign that the Kharg convoy has sailed. On Nov 26, US aircraft disabled the Palau-flagged bulk carrier Pacific Archer after it left Bandar Abbas. Iranian officials say the strait stays shut and escorts are under way ([JPost](https://www.jpost.com/middle-east/iran-news/article-916339)). Update (Dec 1): Nov 29: CENTCOM destroyed an IRGC sea drone trying to lay mines in Hormuz. No report of the ~14-tanker convoy running the blockade ([Arab News](https://www.arabnews.com/middle-east/us-says-it-destroyed-iranian-sea-drone-attempting-to-lay-mines-in-strait-of-hormuz-3014544)). Update (Dec 2): Update (Dec 2): IRGC says it will break the blockade and claims a third tanker mined; no confirmed blockade-running clash found ([Yahoo News](https://www.yahoo.com/news/world/articles/iran-carry-plan-break-u-143258320.html)). Update (Dec 3): No convoy run or US interception reported. The NYT says Iran hit at least 15 escorted ships from mid-November and downed three US drones in 72 hours. An IRGC official cites 'clear, specific' plans to end the blockade, and Trump says it will continue indefinitely ([NYT via GV Wire](https://gvwire.com/2026/12/02/iran-is-hitting-ships-and-us-drones-as-hormuz-fighting-escalates/)).",
    "expected": "Gulf News (Nov 22) reports Iran preparing; no date given",
    "checkDate": "2026-12-04",
-   "happened": "",
-   "eventId": ""
+   "happened": "It is unclear whether the 14 tankers ran the blockade. By Dec 16 Iran said it had begun breaking the blockade in stages, and attacks on tankers surged (10 logged by UKMTO on Dec 14-17) ([Al Jazeera](https://aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade)).",
+   "eventId": "E-261226-17"
   },
   {
    "id": "W-261122-02",
@@ -2527,8 +2527,8 @@
    "what": "Court ruling on the states' request to block HUD's mixed-status housing rule before it takes effect Dec 14",
    "expected": "States filed suit in D. Mass. on Nov 23 (Stateline)",
    "checkDate": "2026-12-14",
-   "happened": "",
-   "eventId": "E-261125-11"
+   "happened": "Judge Brian Murphy postponed the HUD mixed-status rule on Dec 11, before its Dec 14 start ([WBUR](https://www.wbur.org/news/2026/12/13/federal-judge-halts-hud-rule-that-would-have-stripped-assistance-from-mixed-status-families)).",
+   "eventId": "E-261226-13"
   },
   {
    "id": "W-261125-03",
@@ -2670,8 +2670,8 @@
    "what": "USTR Section 301 determinations for Mexico and Norway, plus partner retaliation or negotiation offers before the Jan 5 comment deadline",
    "expected": "USTR says determinations are still pending (Baker McKenzie)",
    "checkDate": "2027-01-05",
-   "happened": "",
-   "eventId": "E-261126-01"
+   "happened": "Interim update: USTR found Mexico's policies actionable on Dec 11 but proposed no action (deadline Mar 11, 2027), and Norway is still pending ([White & Case](https://www.whitecase.com/insight-alert/ustr-finds-mexicos-manufacturing-policies-actionable-under-section-301-defers)).",
+   "eventId": "E-261226-12"
   },
   {
    "id": "W-261126-03",
@@ -2681,8 +2681,8 @@
    "what": "DOJ appeal of Judge Cooper's injunction against the second birthright-citizenship order",
    "expected": "ABC News: DOJ did not comment; past practice is to appeal",
    "checkDate": "2026-12-26",
-   "happened": "",
-   "eventId": "E-261126-08"
+   "happened": "The DOJ appealed to the D.C. Circuit on Dec 1 (No. 26-5410) and sought a stay pending appeal on Dec 7. No ruling yet ([Davis Vanguard](https://davisvanguard.org/2026/12/trump-birthright-citizenship-appeal/)).",
+   "eventId": "E-261226-05"
   },
   {
    "id": "W-261126-04",
@@ -3319,8 +3319,8 @@
    "what": "Trump signature on BAAJA permitting bill and any legal challenges Update (Dec 3): A White House official says Trump will sign BAAJA on Thursday Dec 3 at the Interior Department. No legal challenge has been announced ([Political.org](https://political.org/2026/12/02/trump-to-sign-sweeping-energy-permitting-bill-at-interior-department-on-thursday/)).",
    "expected": "White House says the bill is headed to Trump's desk; no date given",
    "checkDate": "2026-12-15",
-   "happened": "",
-   "eventId": "E-261202-05"
+   "happened": "Trump signed BAAJA on Dec 3 at the Interior Department. No legal challenge was found in sources checked ([Al Jazeera](https://www.aljazeera.com/news/2026/12/3/trump-signs-permitting-bill-for-development-despite-environment-concerns)).",
+   "eventId": "E-261226-01"
   },
   {
    "id": "W-261202-04",
@@ -3330,8 +3330,8 @@
    "what": "Senate Banking subpoena of Commerce Secretary Lutnick, and whether Kessler testifies in his place Update (Dec 3): After Scott's subpoena threat, Lutnick agreed to appear on Dec 17 (open session per Commerce, though Axios says closed doors). Scott has also called Kessler for Dec 10 ([Daily Caller](https://dailycaller.com/2026/12/02/howard-lutnick-senate-hearing-nvidia-chips-tim-scott/)).",
    "expected": "Chair Tim Scott says he is prepared to compel Lutnick (AP)",
    "checkDate": "2026-12-10",
-   "happened": "",
-   "eventId": "E-261202-04"
+   "happened": "Lutnick testified on Dec 17 in a combative hearing. The committee has since requested Kessler's testimony, with no date set ([OPB/NPR](https://www.opb.org/article/2026/12/17/5-takeaways-from-commerce-secretary-lutnicks-senate-testimony/)).",
+   "eventId": "E-261226-16"
   },
   {
    "id": "W-261202-05",
@@ -3352,8 +3352,8 @@
    "what": "Supreme Court action on Hasan's expected stay application, and whether the Army carries out the firing-squad execution on Sat Dec 5 at 1 p.m. CT",
    "expected": "Acting Army Secretary Telle (X post); ACLU says it will appeal to the Supreme Court",
    "checkDate": "2026-12-05",
-   "happened": "",
-   "eventId": "E-261203-02"
+   "happened": "The Supreme Court denied a stay on Dec 4, and the Army executed Hasan by firing squad on Dec 5 ([Military Times](https://militarytimes.com/news/2026/12/05/nidal-hasan-executed-by-firing-squad-at-fort-hood/)).",
+   "eventId": "E-261226-04"
   },
   {
    "id": "W-261203-02",
@@ -3363,8 +3363,8 @@
    "what": "Trump signature or veto of the Epstein Files Transparency Act II (H.R. 9694)",
    "expected": "Sen. Reed: unclear whether Trump will sign; White House noncommittal",
    "checkDate": "2026-12-15",
-   "happened": "",
-   "eventId": "E-261203-05"
+   "happened": "Trump vetoed it late on Dec 16. Congress overrode him on Dec 17 (House 415-5, Senate 98-1) and it became law. AG Blanche says the DOJ will contest parts in court ([OPB/NPR](https://www.opb.org/article/2026/12/17/house-votes-overwhelmingly-to-override-trump-s-veto-of-epstein-transparency-bill-senate-comes-next/)).",
+   "eventId": "E-261226-15"
   },
   {
    "id": "W-261203-03",
@@ -3374,8 +3374,8 @@
    "what": "Whether Trump replaces Defense Secretary Hegseth",
    "expected": "Washington Post (four sources) says Trump canvassed replacements; White House and Pentagon deny any change",
    "checkDate": "2027-01-10",
-   "happened": "",
-   "eventId": "E-261203-13"
+   "happened": "Not resolved. Trump denied the WaPo report on Dec 3 and again around Dec 12, and Hegseth attended the Dec 22 Eisenkot meeting ([Al Jazeera](https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran)).",
+   "eventId": "E-261226-02"
   },
   {
    "id": "W-261203-04",
@@ -3486,6 +3486,72 @@
    "checkDate": "2027-01-31",
    "happened": "",
    "eventId": "E-261203-63"
+  },
+  {
+   "id": "W-261226-01",
+   "dateAdded": "2026-12-26",
+   "place": "US",
+   "domain": "Law, courts & regulation",
+   "what": "Full Supreme Court ruling on the administration's application (26A841) to stay the Ninth Circuit's Venezuelan TPS ruling",
+   "expected": "Briefing closed Dec 18 (Daily Signal); a ruling could come any time",
+   "checkDate": "2027-01-08",
+   "happened": "",
+   "eventId": ""
+  },
+  {
+   "id": "W-261226-02",
+   "dateAdded": "2026-12-26",
+   "place": "US",
+   "domain": "Law, courts & regulation",
+   "what": "DOJ court challenge to, or non-compliance with, the Epstein Files Transparency Act II after the veto override",
+   "expected": "AG Blanche said on Dec 17 that DOJ will fight parts in court (OPB/NPR)",
+   "checkDate": "2027-01-15",
+   "happened": "",
+   "eventId": ""
+  },
+  {
+   "id": "W-261226-03",
+   "dateAdded": "2026-12-26",
+   "place": "US",
+   "domain": "Defense, security & crime",
+   "what": "What happens to the FY2027 NDAA after three failed House votes: a slimmed bill, a recall before Jan 3, or a restart in the 120th Congress",
+   "expected": "Roll Call, Dec 17: Johnson may recall members on 72 hours' notice",
+   "checkDate": "2027-01-10",
+   "happened": "",
+   "eventId": ""
+  },
+  {
+   "id": "W-261226-04",
+   "dateAdded": "2026-12-26",
+   "place": "US",
+   "domain": "Law, courts & regulation",
+   "what": "D.C. Circuit ruling on the DOJ's motion to stay the injunction against the second birthright-citizenship order",
+   "expected": "Motion filed Dec 7 (Davis Vanguard)",
+   "checkDate": "2027-01-08",
+   "happened": "",
+   "eventId": ""
+  },
+  {
+   "id": "W-261226-05",
+   "dateAdded": "2026-12-26",
+   "place": "US",
+   "domain": "Society: education, labor, immigration",
+   "what": "CEA 45-day report on white-collar offshoring and any action on federal contractors",
+   "expected": "Dec 24 memorandum: 45 and 90-day deadlines (Washington Times)",
+   "checkDate": "2027-02-08",
+   "happened": "",
+   "eventId": ""
+  },
+  {
+   "id": "W-261226-06",
+   "dateAdded": "2026-12-26",
+   "place": "US",
+   "domain": "Politics & government",
+   "what": "Next government-funding deadline (most agencies), with Democrats controlling both chambers",
+   "expected": "Stopgap signed Dec 12 runs to March 19 (WABE/AP)",
+   "checkDate": "2027-03-19",
+   "happened": "",
+   "eventId": ""
   }
  ]
 }

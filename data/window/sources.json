@@ -3263,6 +3263,42 @@
    "lean": "mainstream commercial, centre-right",
    "status": "Watch",
    "dateAdded": "2026-12-03"
+  },
+  {
+   "id": "washington-times",
+   "name": "The Washington Times",
+   "type": "Outlet",
+   "place": "US",
+   "focus": "National politics, White House",
+   "language": "English",
+   "url": "https://www.washingtontimes.com/",
+   "lean": "right",
+   "status": "Watch",
+   "dateAdded": "2026-12-26"
+  },
+  {
+   "id": "daily-signal",
+   "name": "The Daily Signal",
+   "type": "Outlet",
+   "place": "US",
+   "focus": "Politics, courts, defense",
+   "language": "English",
+   "url": "https://www.dailysignal.com/",
+   "lean": "right (Heritage Foundation-founded)",
+   "status": "Watch",
+   "dateAdded": "2026-12-26"
+  },
+  {
+   "id": "whitecase-trade",
+   "name": "White & Case trade alerts",
+   "type": "Outlet",
+   "place": "US",
+   "focus": "Section 301/232 trade actions",
+   "language": "English",
+   "url": "https://www.whitecase.com/",
+   "lean": "law firm, technical",
+   "status": "Watch",
+   "dateAdded": "2026-12-26"
   }
  ]
 }
