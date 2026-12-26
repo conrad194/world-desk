@@ -1979,6 +1979,30 @@
    "language": "English",
    "url": "https://notesfrompoland.com/2026/12/18/polish-state-energy-firms-orlen-and-tauron-hit-by-cyberattacks/",
    "why": "Clear account of the most disruptive cyber incident of the month and the uncertain attribution."
+  },
+  {
+   "id": "RL-261226-05",
+   "dateAdded": "2026-12-26",
+   "place": "Kraków",
+   "domain": "Infrastructure, transport & housing",
+   "title": "Boty wykryte w konsultacjach SCT. Jan Hoffman: To sukces, system zadziałał",
+   "reporter": "",
+   "outlet": "LoveKraków",
+   "language": "Polish",
+   "url": "https://lovekrakow.pl/boty-wykryte-w-konsultacjach-sct-jan-hoffman-to-sukces-system-zadzialal",
+   "why": "It breaks down the bot-flooded SCT consultation and why the remaining forms split almost exactly 50-50."
+  },
+  {
+   "id": "RL-261226-06",
+   "dateAdded": "2026-12-26",
+   "place": "Kraków",
+   "domain": "Economy, business & markets",
+   "title": "Budżet Krakowa na 2027 rok uchwalony w środku nocy",
+   "reporter": "Piotr Rąpalski",
+   "outlet": "Gazeta Krakowska",
+   "language": "Polish",
+   "url": "https://krakow.naszemiasto.pl/budzet-krakowa-na-2027-rok-uchwalony-w-srodku-nocy-zapadly-tez-decyzje-o-oplatach-w-sct-biletach-i-obecnosci-w-organizacjach-turystycznych/ar/c3p2-29619213",
+   "why": "It walks through the 15-hour final session item by item: budget amendments, SCT, tickets and each association vote."
   }
  ]
 }

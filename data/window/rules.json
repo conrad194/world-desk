@@ -136,13 +136,13 @@
    "name": "Draft fare resolution: return of 20-minute (4 zł) and 40-minute tickets; annual 365 zł ticket for doctoral students",
    "changes": "Replaces the 15- and 30-minute tickets introduced in March 2026 with 20- and 40-minute tickets, and extends the annual student ticket to doctoral students. The city estimates about 20 million zł a year in lost revenue.",
    "affects": "All KMK public transport passengers.",
-   "stage": "Proposed",
+   "stage": "Passed / final",
    "commentDeadline": "",
-   "effectiveDate": "2027-04-01",
+   "effectiveDate": "2027-01-04",
    "officialLink": "https://www.bip.krakow.pl/_inc/rada/show_pdfdoc.php?id=146628",
-   "newsLink": "https://www.mjakmalopolska.pl/artykul/10236,krakow-przywroci-bilet-20-minutowy-lukasz-gibala-zapowiada-zmiany-od-2027-roku",
-   "eventId": "E-261119-29",
-   "lastChecked": "2026-12-03"
+   "newsLink": "https://krakow.naszemiasto.pl/budzet-krakowa-na-2027-rok-uchwalony-w-srodku-nocy-zapadly-tez-decyzje-o-oplatach-w-sct-biletach-i-obecnosci-w-organizacjach-turystycznych/ar/c3p2-29619213",
+   "eventId": "E-261226-55",
+   "lastChecked": "2026-12-26"
   },
   {
    "id": "R-261026-10",
@@ -152,13 +152,13 @@
    "name": "Tourist fee (opłata turystyczna) of 5 zł per night",
    "changes": "Introduces a fee of 5 zł per night, the statutory maximum, payable when booking accommodation. The first reading took place on 21 October and the final vote is expected in December.",
    "affects": "Overnight visitors and accommodation providers. Dziennik Polski estimates revenue of up to 50 million zł a year.",
-   "stage": "Proposed",
+   "stage": "Passed / final",
    "commentDeadline": "2026-11-27",
    "effectiveDate": "2027-01-01",
    "officialLink": "https://krknews.pl/slubowanie-nowej-radnej-wynagrodzenie-prezydenta-bilety-oplata-turystyczna-podsumowanie-63-sesji-rady-miasta-krakowa/",
-   "newsLink": "https://dziennikpolski24.pl/krakow-wprowadza-oplate-turystyczna-najwyzsza-dopuszczalna-miasto-moze-zarobic-do-50-mln-zl-rocznie/ar/c1p2-29459351",
-   "eventId": "E-261026-26",
-   "lastChecked": "2026-12-01"
+   "newsLink": "https://kk24.info/krakow-wprowadza-oplate-turystyczna-goscie-doplaca-5-zl-za-kazda-noc-radni-podjeli-decyzje/",
+   "eventId": "E-261226-56",
+   "lastChecked": "2026-12-26"
   },
   {
    "id": "R-261027-01",
@@ -360,13 +360,13 @@
    "name": "Draft resolution freezing Clean Transport Zone (SCT) entry fees for 2027-2028",
    "changes": "Keeps SCT entry fees at 100 zł a month, 2.50 zł an hour or 5 zł a day through 2027-2028, instead of the scheduled rise to 250 zł a month in 2027 and 500 zł in 2028. Zone area, emission rules and exemptions stay the same.",
    "affects": "Drivers of non-compliant cars entering the SCT, and Kraków residents who pay for entry",
-   "stage": "Proposed",
+   "stage": "Struck down / withdrawn",
    "commentDeadline": "2026-11-27",
    "effectiveDate": "2027-01-01",
    "officialLink": "https://krakow.pl/aktualnosci/344065,1912,komunikat,stawki_oplat_w_sct_bez_podwyzek_do_konca_2028_r___wkrotce_konsultacje.html",
-   "newsLink": "https://cowkrakowie.pl/2026/11/oplaty-za-wjazd-do-sct-w-krakowie-miasto-pyta-mieszkancow-o-zdanie",
-   "eventId": "E-261119-31",
-   "lastChecked": "2026-11-28"
+   "newsLink": "https://krakowskiraport.pl/artykul/4184-budzet-na-2027-oplaty-w-sct-partnerstwo-ze-lwowem-co-sie-dzieje-w-miescie",
+   "eventId": "E-261226-54",
+   "lastChecked": "2026-12-26"
   },
   {
    "id": "R-261106-07",
@@ -696,13 +696,13 @@
    "name": "Draft resolution shrinking the Clean Transport Zone (SCT) to the city centre",
    "changes": "Cuts the SCT from about 196 km² to about 0.99 km² (first ring road plus al. Krasińskiego). The residents' exemption would depend on paying tax in Kraków, not registration, and would extend to company, leased and rented cars. Medical-visit exemptions would cover any facility in the zone. Paid stickers would be replaced by plate checks. Emission standards are unchanged.",
    "affects": "Drivers of non-compliant cars, especially commuters from outside Kraków; residents near main roads outside the centre lose zone protection",
-   "stage": "Open for comment",
+   "stage": "Proposed",
    "commentDeadline": "2026-12-18",
    "effectiveDate": "",
-   "officialLink": "",
-   "newsLink": "https://tvn24.pl/krakow/krakow-strefa-czystego-transportu-bedzie-mniejsza-jest-zapowiedz-wladz-miasta-st9343586",
-   "eventId": "E-261121-24",
-   "lastChecked": "2026-11-26"
+   "officialLink": "https://krakow.pl/aktualnosci/349936,26,komunikat,ostatnie_spotkanie_konsultacyjne_w_sprawie_granic_sct__sledz_transmisje_online.html",
+   "newsLink": "https://www.se.pl/krakow/drozszy-wjazd-do-sct-w-krakowie-radni-odrzucili-zamrozenie-oplat-aa-MyyW-pu2S-aTab.html",
+   "eventId": "E-261226-54",
+   "lastChecked": "2026-12-26"
   },
   {
    "id": "R-261119-01",
@@ -872,13 +872,13 @@
    "name": "2027 property tax rates resolution",
    "changes": "Keeps 2026 property tax rates for flats (1.25 zł/m²) and 'other land' (0.77 zł/m²) instead of raising them to the maximum. Commercial rates rise; the top rate for service buildings goes up by almost 1 zł/m².",
    "affects": "All Kraków property owners. Residents avoid the rise, businesses pay slightly more. The city gives up about 17m zł of planned extra revenue.",
-   "stage": "Proposed",
+   "stage": "Passed / final",
    "commentDeadline": "",
    "effectiveDate": "2027-01-01",
-   "officialLink": "",
-   "newsLink": "https://lovekrakow.pl/prezydent-zmienia-decyzje-krakowianie-nie-zaplaca-wiecej-w-2027-roku",
-   "eventId": "E-261121-25",
-   "lastChecked": "2026-11-24"
+   "officialLink": "https://krakow.pl/aktualnosci/348661,32,komunikat,od_1_stycznia_2027_r__przedsiebiorcy_zaplaca_wyzszy_podatek_od_nieruchomosci.html",
+   "newsLink": "https://lovekrakow.pl/beda-wyzsze-podatki-w-2027-roku-zawazyl-jeden-glos",
+   "eventId": "E-261226-57",
+   "lastChecked": "2026-12-26"
   },
   {
    "id": "R-261121-03",
@@ -1208,13 +1208,13 @@
    "name": "Spa fee (opłata uzdrowiskowa) in Swoszowice",
    "changes": "Overnight guests in the Swoszowice spa area would pay 6.86 zł per night, collected by accommodation providers.",
    "affects": "Hotels and guests in Swoszowice",
-   "stage": "Proposed",
+   "stage": "Passed / final",
    "commentDeadline": "",
    "effectiveDate": "",
    "officialLink": "",
-   "newsLink": "https://krknews.pl/nie-tylko-oplata-turystyczna-w-krakowie-bedzie-tez-oplata-uzdrowiskowa/",
-   "eventId": "E-261201-36",
-   "lastChecked": "2026-12-01"
+   "newsLink": "https://krknews.pl/radni-uchwalili-budzet-nie-zamrozili-oplat-za-wjazd-do-strefy-czystego-transportu/",
+   "eventId": "E-261226-58",
+   "lastChecked": "2026-12-26"
   },
   {
    "id": "R-261201-05",
@@ -1534,6 +1534,22 @@
    "officialLink": "",
    "newsLink": "https://www.eska.pl/news/polityka/decyzje-karola-nawrockiego-bedzie-nocna-prohibicja-sa-tez-dwa-weta-aa-5Qxv-DXaH-GG3d.html",
    "eventId": "E-261226-34",
+   "lastChecked": "2026-12-26"
+  },
+  {
+   "id": "R-261226-12",
+   "dateLogged": "2026-12-26",
+   "place": "Kraków",
+   "body": "Rada Miasta Krakowa",
+   "name": "Resolution LXIX/1440/26 on renting municipal flats",
+   "changes": "Brings back open-ended municipal leases for households earning too much for social rent. Income limits are set as a share of the average wage in Małopolska, and one points system scores need and local ties, including paying PIT in Kraków. Applications run all year from 1 March 2027.",
+   "affects": "Applicants for municipal and social housing in Kraków",
+   "stage": "Signed / published",
+   "commentDeadline": "",
+   "effectiveDate": "2027-01-01",
+   "officialLink": "https://krakow.pl/aktualnosci/350584,29,komunikat,nowe_zasady_najmu_mieszkan_komunalnych_od_2027_roku.html",
+   "newsLink": "https://kk24.info/wraca-bezterminowy-najem-mieszkan-komunalnych-w-krakowie-kto-dostanie-wiecej-punktow/",
+   "eventId": "E-261226-61",
    "lastChecked": "2026-12-26"
   }
  ]

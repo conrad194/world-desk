@@ -173,8 +173,8 @@
    "what": "Vote on the fare resolution (druk 1587) with the Nowa Lewica amendment and mayoral self-amendment Update (Nov 17): druk 1587 is item 12 on the 18 Nov agenda, with the Nowa Lewica amendment and the mayor's self-amendment; the 2027 draft budget assumes cheaper fares from January (BIP; TVN24). Update (Nov 18): druk 1587 is due for second reading today. KRKnews puts the start date at 4 Jan 2027 and the lost revenue at about 19.6m zł a year. No result yet. Update (Nov 19): druk 1587 was not voted on 18 Nov because the Infrastructure Committee did not give its opinion while consultations and formalities were still running. The vote moves to the December session. The BIP draft keeps 4 Jan 2027 as the start date (Kurier Krakowski; BIP). Update (Nov 28): druk 1587 is item 5 (second reading, with the Nowa Lewica amendment) on the published 2 Dec agenda (https://www.bip.krakow.pl/?dok_id=192166&sub=porzadek_obrad). Update (Dec 1): Druk 1587 is still item 5 on the 2 Dec agenda. BIP lists a mayoral opinion dated 27 Nov on the Nowa Lewica amendment, and amendments close on 1 Dec ([BIP](https://www.bip.krakow.pl/?dok_id=192166&sub=porzadek_obrad)). Vote due Wed 2 Dec. Update (Dec 3): Druk 1587 was not voted on 2 Dec. At the city secretary's request it was taken off the agenda because two trade unions had not given opinions (their deadline is 4 Dec), and it moves to the 16 Dec session. Radio Kraków/PAP now gives 1 April 2027 as the start date ([Radio Kraków](https://radiokrakow.pl/wiadomosci/krakow/goraca-sesja-rady-miasta-krakowa-budzet-partnerstwo-z-lwowem-i-bilety/188444)).",
    "expected": "On the 18 Nov agenda as item 6 (BIP)",
    "checkDate": "2026-12-03",
-   "happened": "",
-   "eventId": "E-261113-27"
+   "happened": "Druk 1587 was adopted unanimously at the 16 Dec session. 20- and 40-minute tickets (4 zł and 6 zł) start on 4 Jan 2027 ([Gazeta Krakowska/Nasze Miasto](https://krakow.naszemiasto.pl/budzet-krakowa-na-2027-rok-uchwalony-w-srodku-nocy-zapadly-tez-decyzje-o-oplatach-w-sct-biletach-i-obecnosci-w-organizacjach-turystycznych/ar/c3p2-29619213)).",
+   "eventId": "E-261226-55"
   },
   {
    "id": "W-261026-17",
@@ -437,8 +437,8 @@
    "what": "Councillor Michał Starobrat's plan to close the roughly 390 million zł gap in this year's current spending without new debt Update (Nov 19): still no formal Starobrat plan has been reported. He has publicly backed the mayor's 2027 draft budget (see E-261118-31). Update (Dec 1): No formal Starobrat gap-closing plan has been reported. He is attacking absent MPs over the 30 Nov meeting.",
    "expected": "No formal plan as of Nov 6. In a Nov 4 interview Starobrat listed ideas: 10–12m zł from promotion, ~2m zł from cutting departments, possible cuts to sport, culture and NGO funding (Kurier Krakowski citing Gazeta Krakowska). Next council session Nov 18.",
    "checkDate": "2026-12-16",
-   "happened": "",
-   "eventId": ""
+   "happened": "No formal Starobrat gap-closing plan was reported. The 2027 budget passed on 16-17 Dec with Kraków dla Mieszkańców votes ([Krakowski Raport](https://krakowskiraport.pl/artykul/4184-budzet-na-2027-oplaty-w-sct-partnerstwo-ze-lwowem-co-sie-dzieje-w-miescie)).",
+   "eventId": "E-261226-53"
   },
   {
    "id": "W-261027-10",
@@ -613,8 +613,8 @@
    "what": "City council vote on leaving Eurocities, Healthy Cities and other associations (about 8.2m zł a year in savings). Update (Nov 17): the withdrawal resolutions (druki 1628-1636) are items 32-40 on the 18 Nov agenda (BIP), so the vote could come on 18 Nov. Update (Nov 18): the withdrawal resolutions are on today's session agenda. No result yet. Update (Nov 19): all nine withdrawal resolutions were taken off the 18 Nov agenda with the support of all councillors present. A cost-benefit comparison is due from the department within two weeks, then councillors will assess each membership (KRKnews). Update (Nov 24): Mayor's side withdrew the draft resolutions on leaving tourism bodies pending the tourism committee's opinion; tourism director Kulec-Greń was removed. Update (Nov 28): the association withdrawal resolutions (druki 1628–1636) are not on the published 2 Dec agenda (BIP). Update (Dec 1): The association-withdrawal resolutions (druki 1628-1636, incl. Eurocities) are still not on the published 2 Dec agenda, and no new reporting was found ([BIP](https://www.bip.krakow.pl/?dok_id=192166&sub=porzadek_obrad)). Update (Dec 3): Radio Kraków said the withdrawal from tourism organisations was on the 2 Dec session agenda, but no outcome was reported ([Radio Kraków](https://radiokrakow.pl/wiadomosci/krakow/goraca-sesja-rady-miasta-krakowa-budzet-partnerstwo-z-lwowem-i-bilety/188444)).",
    "expected": "Mayor Gibała says he will put it to the council (LoveKraków)",
    "checkDate": "2026-12-16",
-   "happened": "",
-   "eventId": ""
+   "happened": "On 16-17 Dec the council refused seven of nine withdrawals, so Kraków stays in Eurocities and the tourism bodies. It approved leaving City Destinations Alliance and the League of World Heritage Sites ([Gazeta Krakowska/Nasze Miasto](https://krakow.naszemiasto.pl/budzet-krakowa-na-2027-rok-uchwalony-w-srodku-nocy-zapadly-tez-decyzje-o-oplatach-w-sct-biletach-i-obecnosci-w-organizacjach-turystycznych/ar/c3p2-29619213)).",
+   "eventId": "E-261226-59"
   },
   {
    "id": "W-261105-09",
@@ -767,8 +767,8 @@
    "what": "City Council vote on freezing SCT entry fees for 2027-2028 at 100 zł a month Update (Nov 18): a separate draft to shrink the SCT boundaries was presented on 17 Nov. If adopted, the fee freeze would apply to the smaller zone. Update (Nov 19): the fee freeze was presented and sharply debated at the 18 Nov session, with no vote. Critics (Leśniak, Owca, Garboliński, Stawowy) attacked the consultations, and Hoffman admitted the survey cannot verify residence (LoveKraków). Update (Nov 27): The fee-freeze consultation closes today (27 Nov); a report goes to BIP before the December council vote. Update (Nov 28): the fee-freeze consultation closed. The fee-freeze resolution is not on the published 2 Dec agenda. The boundaries consultation runs to 18 Dec.",
    "expected": "Consultations run 6-27 Nov, then the draft goes to the council in December (city / CoWKrakowie)",
    "checkDate": "2026-12-09",
-   "happened": "",
-   "eventId": ""
+   "happened": "The fee freeze was rejected on 16-17 Dec (13 for, 25 against, 4 abstentions). The monthly SCT pass rises to 250 zł from 1 Jan 2027 ([Krakowski Raport](https://krakowskiraport.pl/artykul/4184-budzet-na-2027-oplaty-w-sct-partnerstwo-ze-lwowem-co-sie-dzieje-w-miescie)).",
+   "eventId": "E-261226-54"
   },
   {
    "id": "W-261106-11",
@@ -888,7 +888,7 @@
    "what": "Name of the person appointed as the mayor's envoy for legal violations, and the first cases they refer. Update (Nov 21): no one has been appointed yet. The city has opened a competition for the plenipotentiary for violations of law, with applications due 3 Dec and online tests on 9 Dec (krakow.pl; Krakowski Raport). Update (Nov 30): the BIP list of mayoral plenipotentiaries still shows the legal-violations envoy post as vacant ([BIP Kraków](https://www.bip.krakow.pl/?bip_id=1&mmi=100)).",
    "expected": "LoveKraków reports that staffing the post is the next step.",
    "checkDate": "2026-12-15",
-   "happened": "",
+   "happened": "The BIP list of plenipotentiaries, checked 26 Dec, still shows the legal-violations post as vacant ([BIP](https://www.bip.krakow.pl/?bip_id=1&mmi=100)).",
    "eventId": "E-261107-32"
   },
   {
@@ -1086,8 +1086,8 @@
    "what": "Prosecutors’ findings on motive and on whether anyone helped plan or supply the Kraków attack, and whether the case is discontinued after the attacker’s death Update (Nov 17): Minister Siemoniak (Rzeczpospolita, 16 Nov) says the attacker was fascinated by mass killers, the attack was planned, and so far there is no sign of an ideological motive or outside influence. Prosecutors have the attacker's route and are still looking for CCTV. If no relatives claim the body, Gibała will ask UJ Collegium Medicum to take it. Update (Nov 18): the attacker's closest relative has asked for the body. Prosecutors will release it after further examinations (PAP via KRKnews). No news on motive or CCTV. Update (Nov 19): Eryk Stasielak (National Prosecutor's Office, Małopolska) told Onet that police body cameras recorded the shooting, that more than 100 casings and four phones (one locked) were found in the car, and that a safe at the attacker's home held ammunition. Still no motive (TVN24). Update (Nov 20): no new prosecutor findings on motive or accomplices. Separately, police confirmed the two officers wore privately bought vests and will examine why (TVN24/KR24). Update (Nov 21): prosecutor Stasielak (PAP, 20 Nov) says the attacker fired more than 100 shots and CCTV traced his route. He held a permit for 10 firearms with two registered (AR-15, Glock), and prosecutors will question doctors and psychologists about how the permit was issued. They are seeking witnesses from ul. Grodzka. The body has been released, and RMF FM says a relative collected it. Toxicology is pending and no motive has been stated (nczas.info/PAP; Kraków Portal). Update (Nov 23): Rzeczpospolita/Interia report that prosecutors are preparing a court motion to lift medical secrecy so they can question the doctors who cleared the attacker for a gun permit; the psychologist needs a prosecutor's decision. Police Internal Affairs will review the permit. Still no stated motive (Interia). Update (Nov 24): No new findings on motive or accomplices; officer Kulik left hospital for rehabilitation. Update (Nov 25): No motive or accomplice findings yet. New: prosecutors are seeking the parents of a girl shot at on ul. Grodzka, which they class as attempted murder, and have several dozen CCTV recordings; Stasielak confirmed a circulating video is authentic (Rzeczpospolita, 24 Nov: https://www.rp.pl/przestepczosc/art45536421-zamachowiec-w-krakowie-strzelal-do-dziecka-prokuratura-szuka-rodzicow-dziewczynki). Update (Nov 26): No new prosecutor findings on motive or accomplices were found in sources checked for 25–26 Nov. The latest is the search for the parents of the girl shot at on ul. Grodzka (Rzeczpospolita, 24 Nov). Update (Nov 27): Prosecutor Stasielak (PAP, 26 Nov) says about 250 witnesses have been questioned and a 'foreign thread' is being examined, plus whether others inspired the attacker. Motive still unknown; toxicology due in 2-3 weeks (KRKnews: https://krknews.pl/nowe-informacje-po-zamachu-w-krakowie-sledczy-przesluchuja-swiadkow/). Update (Nov 28): still no findings on motive or accomplices. The Grodzka girl's parents have come forward and have victim status. Prosecutors are still awaiting autopsy results (RMF24/PAP; LoveKraków). Update (Dec 3): Prosecutors say the relatives' phones, especially the father's, give significant findings on motive and inspirations, with no content disclosed. CBZC got partial access to the attacker's iPhone on 1 Dec, and incitement is being examined ([Kurier Krakowski/TVN24](https://kk24.info/ktos-naklanial-zamachowca-do-ataku-w-krakowie-prokuratura-ma-nowe-informacje-z-telefonow-jego-rodziny/); [Interia](https://wydarzenia.interia.pl/krakow/news-nowe-ustalenia-po-zamachu-w-krakowie-istotny-jest-telefon-oj,nId,23582453)).",
    "expected": "National Prosecutor’s Office, Kraków branch",
    "checkDate": "2026-12-10",
-   "happened": "",
-   "eventId": "E-261110-18"
+   "happened": "On 5-6 Dec prosecutors said the motive is still unknown and incitement, help or a foreign link is being checked. More than 250 witnesses have been questioned, and some devices may need international legal help ([Onet/PAP](https://wiadomosci.onet.pl/krakow/co-wiadomo-miesiac-po-zamachu-w-krakowie-sledczy-analizuja-telefony-i-dowody/jl3klh4)).",
+   "eventId": "E-261226-66"
   },
   {
    "id": "W-261111-01",
@@ -1284,8 +1284,8 @@
    "what": "First reading of 2027 property tax and vehicle tax rates (druki 1617, 1616) Update (Nov 18): first reading today. The proposed property tax is 1.49 zł/m² for business land and 1.29 zł/m² for residential buildings (KRKnews preview). Update (Nov 19): no media report of the 18 Nov first reading of the 2027 property and vehicle tax rates was found. A first reading involves no vote; adoption is expected at a later session. Update (Nov 21): City Hall's revised draft keeps 2026 property tax rates for flats and residential/other land, giving up about 17m zł of planned extra revenue (the city says the net gap is 3–4m zł). Commercial rates still rise. Adoption is due at a later session (LoveKraków, 20 Nov). Update (Nov 28): druki 1616/1617 are not on the published 2 Dec agenda (BIP). Update (Dec 1): Druki 1616/1617 (2027 property and vehicle tax rates) are not on the 2 Dec agenda. Nothing new was found. Update (Dec 3): On 2 Dec the city secretary asked to add a new property tax rates resolution to the session agenda (the third attempt, per KRKnews). The outcome was not reported in the live coverage checked ([KRKnews](https://krknews.pl/budzet-prognoza-finansowa-zmiany-w-taryfie-biletowej-trwa-67-sesja-rady-miasta-krakowa-relacja-live/)).",
    "expected": "On the 18 Nov council agenda (BIP)",
    "checkDate": "2026-12-16",
-   "happened": "",
-   "eventId": "E-261113-27"
+   "happened": "The 2027 property tax rates passed on 2 Dec on the third attempt. Residential rates are frozen and commercial rates rise ([LoveKraków](https://lovekrakow.pl/beda-wyzsze-podatki-w-2027-roku-zawazyl-jeden-glos)).",
+   "eventId": "E-261226-57"
   },
   {
    "id": "W-261113-10",
@@ -1388,18 +1388,18 @@
   },
   {
    "dateAdded": "2026-11-14",
-   "happened": "",
+   "happened": "The city flagged 14,583 of the nearly 20,000 fee-freeze forms as bots. The valid forms split 2,565 to 2,564. The council then rejected the freeze on 16-17 Dec ([LoveKraków](https://lovekrakow.pl/boty-wykryte-w-konsultacjach-sct-jan-hoffman-to-sukces-system-zadzialal)).",
    "place": "Kraków",
    "domain": "Infrastructure, transport & housing",
    "what": "SCT exemption renewals open (queues at ul. Centralna, system load), and the Nov 27 consultation deadline on the fee freeze and tourist fee Update (Nov 17): renewals of SCT exemptions for 2027 open today, online at sct.zdmk.krakow.pl, in the mKraków app, or at ZDMK, ul. Centralna 53. Processing takes up to 14 days. A 2025 tax return is valid for renewals until 30 Apr 2027. Extra service points are to be announced. No reports yet on queues or system load (Kraków Portal, 16 Nov). The consultation deadline remains 27 Nov. Update (Nov 18): the city has also proposed shrinking the SCT to about 0.99 km² and dropping the registration requirement for resident exemptions (separate consultation, target Feb–Mar 2027). The fee-freeze consultation still ends 27 Nov. Update (Nov 23): the fee-freeze consultation still closes on 27 Nov. The separate consultation on the smaller zone opens that day; its residents' exemption would cover cars acquired by 31 Dec 2028 (Radio Kraków). No reports on renewal queues. Update (Nov 25): Fee-freeze consultation still closes Fri 27 Nov; the zone-shrinking consultation opens the same day and runs to 18 Dec, open to anyone, with four open meetings in December (LoveKraków, 24 Nov: https://lovekrakow.pl/w-piatek-ruszaja-konsultacje-w-sprawie-krakowskiej-sct-glosowac-moze-cala-polska). No reports on renewal queues. Update (Nov 27): The fee-freeze consultation closes today; the zone-shrink consultation (about 196 km² to about 0.99 km²) opens today and runs to 18 Dec, with an online form, the 12 616 55 55 line, phone desks on 4 and 11 Dec and meetings on 3, 7, 10 and 17 Dec, 17:00-19:00 (KRKnews: https://krknews.pl/konsultacje-sct-w-krakowie/). No results yet; no reports on renewal queues. Update (Nov 28): the SCT fee-freeze consultation closed; no results yet. The separate consultation on shrinking the SCT opened the same day and runs to 18 Dec, with meetings on 3, 7, 10 and 17 Dec (https://krakow.pl/strefa_czystego_transportu_w_krakowie/346864,2353,komunikat,jakie_granice_i_zasady_strefy_czystego_transportu__konsultacje_spoleczne.html). No reports found on the tourist-fee consultation outcome.",
    "expected": "City of Kraków (krakow.pl); consultation deadline per krakowskiraport.pl",
    "checkDate": "2026-12-04",
-   "eventId": "E-261114-29",
+   "eventId": "E-261226-62",
    "id": "W-261114-05"
   },
   {
    "dateAdded": "2026-11-14",
-   "happened": "",
+   "happened": "No government reply on the 10m zł security centre was found in December coverage checked.",
    "place": "Kraków",
    "domain": "Defense, security & crime",
    "what": "Government reply to Gibała's request for 10m zł for the security and monitoring centre Update (Nov 17): still no government reply as of 16 Nov. Gibała says that without state money the centre's opening slips from 2027 to 2028 (Krakowski Raport). Update (Nov 21): no government reply on the 10m zł for the security and monitoring centre has been reported. Update (Nov 23): no government reply has been reported. Update (Nov 25): No government reply on the 10m zł for the security and monitoring centre found in sources checked on 24-25 Nov (LoveKraków, KRKnews, Radio Kraków, Kurier Krakowski). Update (Nov 26): No government reply on the 10m zł for the security and monitoring centre found in sources checked on 25–26 Nov. Gibała was due to meet Infrastructure Minister Klimczak on 26 Nov, but on the metro, not on this request. Update (Dec 3): nothing new found in sources checked.",
@@ -1504,7 +1504,7 @@
    "what": "Council vote on starting consultations to end sales of municipal flats to tenants at discounts of up to 90% (druk 1618); consultations would run at least 60 days, to 30 April 2027 Update (Nov 18): the druk 1618 vote on starting consultations is on today's agenda. No result yet. Update (Nov 19): no published result yet for the druk 1618 vote on starting consultations (session coverage and krakow.pl had no result by the morning of 19 Nov). Check the BIP voting record. Update (Nov 20): still no published result for druk 1618; the KRKnews live blog of the 18 Nov session does not mention it. Check the BIP voting record. Update (Nov 21): still no published result for druk 1618 in the media sources checked. Update (Nov 23): still no published result for druk 1618 in the sources checked. Update (Nov 25): Still no published result for druk 1618 in the media sources checked on 24-25 Nov; the BIP voting record was not reachable in this run. Update (Nov 26): Still no published result for druk 1618 in the media sources checked. The KRKnews preview (13 Nov) confirms it only starts consultations, to end by 30 Apr 2027. The BIP voting record was not checked. Update (Nov 28): druk 1618 is not on the published 2 Dec agenda (BIP). Update (Dec 1): Druk 1618 is not on the 2 Dec agenda. No published result was found.",
    "expected": "On the 18 Nov session agenda (BIP; KRKnews)",
    "checkDate": "2026-12-16",
-   "happened": "",
+   "happened": "No report of a druk 1618 vote was found in the coverage of the 2 Dec or 16 Dec sessions checked.",
    "eventId": ""
   },
   {
@@ -1702,7 +1702,7 @@
    "what": "Council vote on honorary citizenship for police officers Jakub Kulik and Artur Morański, once procedural limits are resolved Update (Nov 28): honorary citizenship for Kulik and Morański is not on the published 2 Dec agenda (BIP). Update (Dec 1): Honorary citizenship for Kulik and Morański is still not on the 2 Dec agenda. The vote was postponed in Nov at the police commander's request so the officers could focus on recovering ([Kozaczek/Interia](https://www.kozaczek.pl/krakow-szykowal-wyjatkowy-gest-dla-rannych-policjantow-wtedy-dotarla-wiadomosc-po-ktorej-radni-zmienili-plany/)).",
    "expected": "Council officials expect a fix within about a week (Interia)",
    "checkDate": "2026-12-16",
-   "happened": "",
+   "happened": "No honorary-citizenship vote was reported in coverage of the 16 Dec session. The officers appeared publicly at a Siemacha carol evening before Christmas ([Dziennik Polski](https://dziennikpolski24.pl/jakub-kulik-i-artur-moranski-bohaterscy-policjanci-z-krakowa-pojawili-sie-na-wieczorze-koled-stowarzyszenia-siemacha/ar/c1p2-29626027)).",
    "eventId": "E-261118-25"
   },
   {
@@ -2021,8 +2021,8 @@
    "what": "Draft resolution ordering a local referendum (SCT, short-term rentals, Main Square carriages, possibly SMRs) and the council's response",
    "expected": "Gibała (Gazeta Wyborcza interview, 19 Nov): vote in March-April 2027; needs council consent",
    "checkDate": "2026-12-16",
-   "happened": "",
-   "eventId": ""
+   "happened": "No draft referendum resolution has been reported. Gibała (11 Dec) now targets April or May 2027, with 3-5 questions at a cost of about 2m zł ([Puls Krakowa](https://pulskrakowa.pl/mieszkancy-krakowa-zdecyduja-o-przyszlosci-najmu-krotkoterminowego-jest-podpis-prezydenta/)).",
+   "eventId": "E-261226-75"
   },
   {
    "id": "W-261120-11",
@@ -2362,7 +2362,7 @@
    "what": "Voivode's reply on immediate enforceability and appeals over the UKEN shooting range permit in Bronowice; any action on protected woodpecker hollows Update (Nov 28): the city published its 10 Nov appeal (to the Finance and Economy Minister) against the voivode's 21 Oct permit, objecting to immediate enforceability and the felling of over 270 trees. Appeal proceedings have not yet opened (https://kk24.info/ponad-270-drzew-do-wycinki-pod-strzelnice-w-bronowicach-krakow-chce-uchylenia-decyzji-wojewody/). Update (Dec 3): Protest organisers say nearly 300 trees have been cut at the Bronowice site and that RDOŚ asked UKEN to halt work. The city's 10 Nov appeal is still pending ([CoWKrakowie](https://cowkrakowie.pl/2026/12/stop-dewastacji-krakowskiej-przyrody-protest-przed-magistratem-zdjecia)).",
    "expected": "Krakowski Raport has asked the voivode and UKEN; answers pending",
    "checkDate": "2026-12-04",
-   "happened": "",
+   "happened": "Nothing new was found beyond the city's pending 10 Nov appeal to the minister. Krakowski Raport's questions to UKEN were due for an answer on 18 Dec ([Krakowski Raport](https://krakowskiraport.pl/artykul/4184-budzet-na-2027-oplaty-w-sct-partnerstwo-ze-lwowem-co-sie-dzieje-w-miescie)).",
    "eventId": "E-261123-15"
   },
   {
@@ -2373,7 +2373,7 @@
    "what": "Metro Construction Council (Prof. Szarata) position letter to Mayor Gibała Update (Dec 1): No Metro Construction Council letter to the mayor was found in the sources checked.",
    "expected": "Szarata says the council will prepare it (Interia); no date",
    "checkDate": "2026-12-09",
-   "happened": "",
+   "happened": "No Metro Construction Council letter was found in the December coverage checked.",
    "eventId": "E-261123-14"
   },
   {
@@ -2472,8 +2472,8 @@
    "what": "Permanent appointment of a Tourism Department director, and whether the city leaves the Małopolska Tourism Organisation and other tourism bodies",
    "expected": "LoveKraków (pending resolutions awaiting the tourism committee's opinion)",
    "checkDate": "2026-12-09",
-   "happened": "",
-   "eventId": "E-261124-22"
+   "happened": "The council refused to leave the Małopolska Tourism Organisation (37 against) and the city tourism organisation. No permanent tourism director was reported ([Gazeta Krakowska/Nasze Miasto](https://krakow.naszemiasto.pl/budzet-krakowa-na-2027-rok-uchwalony-w-srodku-nocy-zapadly-tez-decyzje-o-oplatach-w-sct-biletach-i-obecnosci-w-organizacjach-turystycznych/ar/c3p2-29619213)).",
+   "eventId": "E-261226-59"
   },
   {
    "id": "W-261124-07",
@@ -2571,8 +2571,8 @@
    "what": "Whether Tatra county takes over the Morskie Oko road strip and horse carts run to Włosienica from 1 December, and the TPN/ministry response Update (Nov 26): TPN says it will stop organising winter transport and close its parking areas to carriage operators from 1 Dec. Any county-run carts would go ahead without its consent. The ministry referred media to TPN (zero.pl, 25 Nov). Update (Nov 28): nothing new found since TPN's 24–26 Nov statements. Carriage contracts expire on 30 Nov, and no ministry reply has been reported. Update (Nov 29): On 27 Nov Climate Minister Hennig-Kloska said TPN would withdraw car-park access at Palenica and Włosienica if carts return to the longer route. She meets the carters in the first week of December, and 20 e-buses are planned for 2027 (PAP via Super Biznes: https://superbiz.se.pl/wiadomosci/awantura-o-konie-nad-morskim-okiem-hennig-kloska-mowi-nie-aa-AZdp-Mq5M-Tzmy.html). No report on whether carts will run to Włosienica on 1 Dec. Update (Dec 1): No carts ran on 1 Dec: the carter agreements ended on 30 Nov and TPN has closed its car parks to carters. The county has not yet started its own service. Talks at the Climate Ministry are on 2 Dec ([M jak Małopolska](https://www.mjakmalopolska.pl/artykul/10603,konie-z-morskiego-oka-nie-wyjada-na-trase-przed-przewoznikami-rozmowy-o-przyszlosci)). Update (Dec 3): Still no carts and no county-run service. The 2 Dec ministry talks failed and resume 4 Dec ([Radio Kraków](https://radiokrakow.pl/wiadomosci/zakopane/bez-porozumienia-w-sprawie-morskiego-oka-starosta-moze-przywrocic-przewozy-konne-bez-udzialu-tpn/188490)).",
    "expected": "Starosta Skupień (PAP/Radio Kraków): from 1 Dec if the ministry does not agree",
    "checkDate": "2026-12-03",
-   "happened": "",
-   "eventId": "E-261125-48"
+   "happened": "The 4 Dec ministry talks failed. Starosta Skupień says the county will run carts and sleighs to Włosienica on the county road; the ministry and TPN refuse to provide land ([Polsat News](https://www.polsatnews.pl/wiadomosc/2026-12-05/konie-wracaja-nad-morskie-oko-ruch-starosty-wbrew-ministerstwu/)).",
+   "eventId": "E-261226-67"
   },
   {
    "id": "W-261125-07",
@@ -2725,8 +2725,8 @@
    "what": "Outcome of Mayor Gibała's meeting with Infrastructure Minister Klimczak on metro financing, and whether the government offers a written guarantee Update (Nov 27): At the 26 Nov ring-road opening Kosiniak-Kamysz and Klimczak voiced support but offered no amount or written guarantee. No outlet reported the outcome of a Gibała–Klimczak meeting, and deputy mayor Wałachowski says there is no clear commitment yet (TVN24: https://tvn24.pl/krakow/metro-w-krakowie-na-razie-musi-poczekac-miasto-chce-rzadowych-gwarancji-st9358082). Update (Nov 28): no report found of the Gibała–Klimczak meeting or a written guarantee. Update (Dec 1): No report of a Gibała–Klimczak meeting outcome or a written guarantee. Only one MP came to the 30 Nov parliamentary team meeting on city needs ([KRKnews](https://krknews.pl/tylko-jeden-posel-na-spotkaniu-z-prezydentem-krakowa-lukaszem-gibala/)).",
    "expected": "Puls Krakowa: meeting on Thu 26 Nov, alongside the Mistrzejowice opening",
    "checkDate": "2026-12-09",
-   "happened": "",
-   "eventId": "E-261126-27"
+   "happened": "No Gibała-Klimczak meeting was reported. On 8 Dec Klimczak said support depends on Kraków first presenting a project and transit concept ([TVN24](https://tvn24.pl/krakow/pat-w-sprawie-metra-w-krakowie-rzad-czeka-na-projekt-gibala-na-gwarancje-finansowania-st9378022)).",
+   "eventId": "E-261226-64"
   },
   {
    "id": "W-261126-08",
@@ -2747,8 +2747,8 @@
    "what": "Date of the Limanowa recall referendum (mayor Juszkiewicz and council) Update (Nov 29): The signatures have been verified and passed the 1,123 threshold, but the election commissioner's order setting a date was not yet published as of 27 Nov. A vote is likely in the second half of January (limanowa.in: https://limanowa.in/aktualnosci/to-juz-pewne-bedzie-referendum/85077).",
    "expected": "District election commissioner; possibly late January (Radio Kraków)",
    "checkDate": "2026-12-15",
-   "happened": "",
-   "eventId": "E-261126-31"
+   "happened": "On 14 Dec the election commissioner set the Limanowa recall referendum for 31 Jan 2027 ([Radio Kraków](https://radiokrakow.pl/wiadomosci/limanowa/czy-mieszkancy-limanowej-odwolaja-burmistrza-i-rade-miasta-jest-termin-referendum/188958)).",
+   "eventId": "E-261226-68"
   },
   {
    "id": "W-261126-10",
@@ -2868,8 +2868,8 @@
    "what": "Toxicology results for the 7 Nov attacker and what the prosecutors' 'foreign thread' is Update (Nov 28): LoveKraków says autopsy results for the victims and the attacker are still awaited; the 'foreign influence' line is still not explained. Update (Dec 3): No toxicology result yet. The 'foreign' line is still unexplained, and prosecutors may seek international legal help with the iPhone ([Interia](https://wydarzenia.interia.pl/krakow/news-nowe-ustalenia-po-zamachu-w-krakowie-istotny-jest-telefon-oj,nId,23582453)).",
    "expected": "Prosecutor Stasielak (PAP): toxicology in 2-3 weeks",
    "checkDate": "2026-12-15",
-   "happened": "",
-   "eventId": "E-261127-26"
+   "happened": "On 5 Dec prosecutors still had no toxicology opinion, and the 'foreign' line is still being checked without detail ([newmedia24/PAP](https://newmedia24.pl/wydarzenia/czy-zamachowiec-z-krakowa-byl-pod-wplywem-narkotykow-nowe-informacje-z-prokuratury-86431/)).",
+   "eventId": "E-261226-66"
   },
   {
    "id": "W-261127-08",
@@ -2890,8 +2890,8 @@
    "what": "Fate of PiS MP Adamczyk's 30m zł state-budget amendment for Kraków metro preparations at the Sejm second reading",
    "expected": "Adamczyk (TVN24): to be filed at second reading",
    "checkDate": "2026-12-10",
-   "happened": "",
-   "eventId": "E-261127-23"
+   "happened": "The Sejm rejected the PiS 30m zł metro amendment on 4 Dec ([TVN24](https://tvn24.pl/krakow/pat-w-sprawie-metra-w-krakowie-rzad-czeka-na-projekt-gibala-na-gwarancje-finansowania-st9378022)).",
+   "eventId": "E-261226-64"
   },
   {
    "id": "W-261127-10",
@@ -3088,8 +3088,8 @@
    "what": "Mayor's response to the 25 Nov Music Centre resolution, and whether ARMK signs a 10-year lease (and on what fees) with Capella Cracoviensis/Sinfonietta Cracovia",
    "expected": "Deputy Mayor Hoffman: ARMK runs the building in 2027 as a transition year; opening planned for spring 2027 (LoveKraków)",
    "checkDate": "2026-12-31",
-   "happened": "",
-   "eventId": "E-261129-12"
+   "happened": "On 16 Dec the council adopted a KO resolution on co-running and co-funding the Music Centre with the Culture Ministry. No ARMK lease was reported ([KRKnews](https://krknews.pl/radni-uchwalili-budzet-nie-zamrozili-oplat-za-wjazd-do-strefy-czystego-transportu/)).",
+   "eventId": "E-261226-71"
   },
   {
    "id": "W-261129-02",
@@ -3132,8 +3132,8 @@
    "what": "City Council vote on druk 1639: lower income limits for social rental, plus a new all-year route to open-ended municipal leases",
    "expected": "Draft resolution reported by KRKnews; the session date is not confirmed",
    "checkDate": "2026-12-16",
-   "happened": "",
-   "eventId": "E-261130-27"
+   "happened": "The new municipal-housing rules were adopted on 16 Dec (resolution LXIX/1440/26) and take effect 1 Jan 2027, with applications from 1 March ([krakow.pl](https://krakow.pl/aktualnosci/350584,29,komunikat,nowe_zasady_najmu_mieszkan_komunalnych_od_2027_roku.html)).",
+   "eventId": "E-261226-61"
   },
   {
    "id": "W-261201-01",
@@ -3231,8 +3231,8 @@
    "what": "Choice of an auditor, timetable and funding for the independent audits the council asked for on 30 Nov",
    "expected": "Wałachowski: search for an auditor and funds under way; no date",
    "checkDate": "2027-01-15",
-   "happened": "",
-   "eventId": "E-261201-29"
+   "happened": "The 2027 budget includes 2m zł for an audit of city activities. No auditor or timetable has been named yet ([Gazeta Krakowska/Nasze Miasto](https://krakow.naszemiasto.pl/budzet-krakowa-na-2027-rok-uchwalony-w-srodku-nocy-zapadly-tez-decyzje-o-oplatach-w-sct-biletach-i-obecnosci-w-organizacjach-turystycznych/ar/c3p2-29619213)).",
+   "eventId": "E-261226-53"
   },
   {
    "id": "W-261201-10",
@@ -3242,8 +3242,8 @@
    "what": "Outcome of the 2 Dec Climate Ministry talks with Morskie Oko carters, and whether Tatra county starts its own cart service to Włosienica Update (Dec 3): The 2 Dec ministry talks ended with no agreement, and TPN keeps its position. A new meeting is set for Fri 4 Dec. If it fails, Skupień says the county will start carts on the county road without TPN car parks ([Radio Kraków](https://radiokrakow.pl/wiadomosci/zakopane/bez-porozumienia-w-sprawie-morskiego-oka-starosta-moze-przywrocic-przewozy-konne-bez-udzialu-tpn/188490)).",
    "expected": "Meeting Wed 2 Dec in Warsaw (M jak Małopolska)",
    "checkDate": "2026-12-03",
-   "happened": "",
-   "eventId": "E-261201-32"
+   "happened": "Talks on 2 and 4 Dec ended without agreement on Włosienica. The county will organise transport on the full route itself ([Polsat News](https://www.polsatnews.pl/wiadomosc/2026-12-05/konie-wracaja-nad-morskie-oko-ruch-starosty-wbrew-ministerstwu/)).",
+   "eventId": "E-261226-67"
   },
   {
    "id": "W-261201-11",
@@ -3429,8 +3429,8 @@
    "what": "City Hall proposal on rescuing the indebted Narutowicz hospital (in the 2027 budget)",
    "expected": "City officials at the 2 Dec session: within two weeks (KRKnews)",
    "checkDate": "2026-12-16",
-   "happened": "",
-   "eventId": "E-261203-35"
+   "happened": "On 15 Dec Gibała proposed a 50m zł loan with a five-year grace period, tied to the 16 Dec forecast vote. The budget adds 15.5m zł for hospital equipment ([Radio Kraków](https://radiokrakow.pl/wiadomosci/krakow/krakow-chce-pozyczyc-szpitalowi-narutowicza-50-mln-zl-dlug-placowki-przekracza-160-mln-zl/189003)).",
+   "eventId": "E-261226-63"
   },
   {
    "id": "W-261203-09",
@@ -3440,8 +3440,8 @@
    "what": "Whether the council adopted (or added to the agenda) the 5 zł tourist fee resolution on 2 Dec or later",
    "expected": "City secretary asked to add it on 2 Dec (KRKnews)",
    "checkDate": "2026-12-09",
-   "happened": "",
-   "eventId": "E-261203-36"
+   "happened": "The 5 zł tourist fee was adopted on 2 Dec and applies from 2027 ([Kurier Krakowski](https://kk24.info/krakow-wprowadza-oplate-turystyczna-goscie-doplaca-5-zl-za-kazda-noc-radni-podjeli-decyzje/)).",
+   "eventId": "E-261226-56"
   },
   {
    "id": "W-261203-10",
@@ -3605,6 +3605,61 @@
    "what": "Tribunal (Korwin-Piotrowska) sets a hearing or closed session on Czarzasty's abortion-penalty motion",
    "expected": "Tribunal letter: parties to be notified (RMF24)",
    "checkDate": "2027-01-31",
+   "happened": "",
+   "eventId": ""
+  },
+  {
+   "id": "W-261226-12",
+   "dateAdded": "2026-12-26",
+   "place": "Kraków",
+   "domain": "Technology, AI & cyber",
+   "what": "Restoration of mKraków, Karta Krakowska and periodic-ticket services after the 24 Dec cyber incident, and whether personal data leaked",
+   "expected": "City Hall (krakow.pl) says it will update as services are restored; no date",
+   "checkDate": "2026-12-30",
+   "happened": "",
+   "eventId": ""
+  },
+  {
+   "id": "W-261226-13",
+   "dateAdded": "2026-12-26",
+   "place": "Kraków",
+   "domain": "Infrastructure, transport & housing",
+   "what": "Deputy Mayor Hoffman's new draft limiting the SCT to the first ring road, and the report from the boundaries consultation that closed 18 Dec",
+   "expected": "Hoffman (Super Express/PAP); consultation report to BIP; target Feb-Mar 2027",
+   "checkDate": "2027-01-20",
+   "happened": "",
+   "eventId": ""
+  },
+  {
+   "id": "W-261226-14",
+   "dateAdded": "2026-12-26",
+   "place": "Kraków",
+   "domain": "Health, medicine & food safety",
+   "what": "Disbursement of the 50m zł loan to the Narutowicz hospital",
+   "expected": "Radio Kraków: money could arrive in January if the forecast was approved",
+   "checkDate": "2027-01-31",
+   "happened": "",
+   "eventId": ""
+  },
+  {
+   "id": "W-261226-15",
+   "dateAdded": "2026-12-26",
+   "place": "Kraków",
+   "domain": "Environment, energy & disasters",
+   "what": "Whether Tatra county's own horse/sleigh service to Włosienica actually starts, and any TPN or ministry legal response",
+   "expected": "Starosta Skupień: after formalities (Polsat News)",
+   "checkDate": "2027-01-08",
+   "happened": "",
+   "eventId": ""
+  },
+  {
+   "id": "W-261226-16",
+   "dateAdded": "2026-12-26",
+   "place": "Kraków",
+   "domain": "Politics & government",
+   "what": "Result and turnout of the Limanowa recall referendum",
+   "expected": "Election commissioner: vote on 31 Jan 2027",
+   "checkDate": "2027-02-01",
    "happened": "",
    "eventId": ""
   }

@@ -3311,6 +3311,42 @@
    "lean": "specialist, pro-renewables",
    "status": "Watch",
    "dateAdded": "2026-12-26"
+  },
+  {
+   "id": "tvp3-krakow",
+   "name": "TVP3 Kraków",
+   "type": "Outlet",
+   "place": "Kraków",
+   "focus": "Regional public TV news",
+   "language": "Polish",
+   "url": "https://krakow.tvp.pl/",
+   "lean": "public broadcaster",
+   "status": "Watch",
+   "dateAdded": "2026-12-26"
+  },
+  {
+   "id": "limanowa-in",
+   "name": "Limanowa.in",
+   "type": "Outlet",
+   "place": "Kraków",
+   "focus": "Limanowa town and county news",
+   "language": "Polish",
+   "url": "https://limanowa.in/",
+   "lean": "local",
+   "status": "Watch",
+   "dateAdded": "2026-12-26"
+  },
+  {
+   "id": "transinfo",
+   "name": "TransInfo",
+   "type": "Outlet",
+   "place": "Poland",
+   "focus": "Transport and public transit trade news",
+   "language": "Polish",
+   "url": "https://transinfo.pl/",
+   "lean": "trade press",
+   "status": "Watch",
+   "dateAdded": "2026-12-26"
   }
  ]
 }
