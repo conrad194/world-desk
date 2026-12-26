@@ -3299,6 +3299,18 @@
    "lean": "law firm, technical",
    "status": "Watch",
    "dateAdded": "2026-12-26"
+  },
+  {
+   "id": "gramwzielone",
+   "name": "Gramwzielone.pl",
+   "type": "Outlet",
+   "place": "Poland",
+   "focus": "Energy prices, renewables, energy legislation",
+   "language": "Polish",
+   "url": "https://www.gramwzielone.pl/",
+   "lean": "specialist, pro-renewables",
+   "status": "Watch",
+   "dateAdded": "2026-12-26"
   }
  ]
 }

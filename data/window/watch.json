@@ -415,8 +415,8 @@
    "what": "First Polish arms contracts with Vietnam (Krab howitzers, Rosomak/Borsuk vehicles, ammunition).",
    "expected": "Deputy minister Konrad Gołota (Notes from Poland); a Wprost headline says first contracts are possible this year.",
    "checkDate": "2026-12-31",
-   "happened": "",
-   "eventId": ""
+   "happened": "Partial: at the Vietnam Defence Expo, ZM Tarnów won a spare-parts contract for ZU-23-2 guns and WB's Tantalit signed an IT deal with Viettel. No Krab or Rosomak contract yet ([XYZ](https://xyz.pl/dzieje-sie/spolki-z-pgz-i-grupy-wb-podpisaly-kontrakty-w-wietnamie-3386)).",
+   "eventId": "E-261226-52"
   },
   {
    "id": "W-261027-08",
@@ -1251,8 +1251,8 @@
    "what": "Święczkowski's further attempts to enter the Constitutional Tribunal, possibly with a bailiff Update (Nov 19): after the assembly's ruling, Święczkowski said 'legitimate' judges will work 'in exile', that he is setting up an office to keep administration and pay running, and that he will not answer summonses. Update (Nov 23): no new attempt by Święczkowski to enter the Tribunal reported over the weekend. Update (Nov 24): No new attempt reported. Update (Nov 25): No new attempt by Święczkowski to enter the Tribunal reported on Nov 24; TVP Info says a decision on extending his suspension is expected Nov 25. https://www.tvp.info/96674443/wydarzenia-kalendarium-25-listopada Update (Nov 26): no new attempt by Święczkowski to enter the Tribunal reported; on Nov 25 he spoke at the European Parliament in Strasbourg, and Żurek said the ECHR rejected his interim-measure request (Polsat News). Update (Dec 1): No new attempt by Święczkowski to enter the Tribunal reported Nov 30–Dec 1.",
    "expected": "Święczkowski announced new attempts next week (RMF24)",
    "checkDate": "2026-12-08",
-   "happened": "",
-   "eventId": "E-261113-12"
+   "happened": "No new attempt to enter the Tribunal was reported. On Dec 22 Święczkowski skipped a prosecutors' summons to be charged ([RMF24](https://rmf24.pl/fakty/polska/news-bogdan-swieczkowski-nie-stawil-sie-na-pierwsze-wezwanie-prok,nIdn,1031385)).",
+   "eventId": "E-261226-42"
   },
   {
    "id": "W-261113-07",
@@ -1377,13 +1377,13 @@
   },
   {
    "dateAdded": "2026-11-14",
-   "happened": "",
+   "happened": "Costa called off the Dec 17–18 EU summit, and the budget and Ukraine-loan talks moved to the second half of January. No new Abu Dhabi round was found ([TVP Info](https://www.tvp.info/96974429/ue-szczyt-unii-w-sprawie-nowego-budzetu-przesuniety-na-druga-polowe-stycznia-powodem-sytuacja-w-hiszpanii)).",
    "place": "Poland",
    "domain": "Foreign relations",
    "what": "Next Russia–Ukraine round in Abu Dhabi with the European five-nation team including Poland, and the Nov 26 EU budget summit Update (Nov 24): TVN24 confirms the extraordinary European Council on the 2028-34 budget and Ukraine funding opens Thursday; no news on Abu Dhabi. Update (Nov 27): no report found of a new Abu Dhabi round being scheduled or held. The EU summit (Nov 26–27) backed a €45bn Ukraine loan with 24 states but reached no budget deal.",
    "expected": "Kushner via PAP/Defence24 (round in about two weeks); Tusk via WP (summit Nov 26)",
    "checkDate": "2026-12-04",
-   "eventId": "E-261114-20",
+   "eventId": "E-261226-44",
    "id": "W-261114-04"
   },
   {
@@ -1823,8 +1823,8 @@
    "what": "Prosecutors summon or charge Święczkowski and Sochański after the immunity decision, and whether Święczkowski appears Update (Nov 23): no summons or charges against Święczkowski or Sochański found yet. Update (Nov 25): Partial: the immunity resolutions reached the National Prosecutor's Office on Nov 23, so summonses can now be issued; no summons or charges confirmed as of Nov 24 evening. https://www.rmf24.pl/fakty/polska/news-przelom-w-sprawie-prezesa-i-wiceprezesa-tk-prokuratura-otrzy,nIdn,1027423 Update (Nov 26): Partial: Żurek said on Nov 25 that prosecutors received four resolutions (three on Święczkowski, one on Sochański) and may now charge and question them as suspects; two other motions failed on formal grounds. No summons or charges confirmed yet (Polsat News). Update (Dec 3): still no summons or charges reported against Święczkowski or Sochański. Korwin-Piotrowska called a Tribunal assembly for Dec 17 to reconsider the Pegasus-related immunity motion that failed on formal grounds ([TVN24](https://tvn24.pl/polska/zwolane-kolejne-zgromadzenie-sedziow-trybunalu-konstytucyjnego-chodzi-o-immunitet-bogdana-swieczkowskiego-st9368268)).",
    "expected": "Żurek says charges can now be brought; no date given",
    "checkDate": "2026-12-03",
-   "happened": "",
-   "eventId": "E-261119-14"
+   "happened": "Prosecutors summoned Święczkowski for Dec 22 to charge him as a suspect. He did not appear, and a new date is set several weeks away. Nothing was found on Sochański ([RMF24](https://rmf24.pl/fakty/polska/news-bogdan-swieczkowski-nie-stawil-sie-na-pierwsze-wezwanie-prok,nIdn,1031385)).",
+   "eventId": "E-261226-42"
   },
   {
    "id": "W-261119-06",
@@ -1845,8 +1845,8 @@
    "what": "Government adopts the draft raising the gas exchange obligation from 55% to 80%; electricity price measures for 2027 Update (Nov 20): Motyka (TVN24, Nov 19) said electricity decisions for 2027 may come in early December, when the gas bill should be ready to go to the President.",
    "expected": "Motyka: possibly this year; electricity proposals 'in the coming weeks'",
    "checkDate": "2026-12-10",
-   "happened": "",
-   "eventId": "E-261119-23"
+   "happened": "Electricity: URE's 2027 tariffs cut a typical G11 bill by 0.56%, and no new freeze has been announced ([money.pl](https://www.money.pl/gospodarka/co-z-cenami-energii-elektrycznej-rachunki-lekko-spadna-7362844768143616a.html)). The gas freeze was signed on Dec 22. No cabinet adoption of the 80% gas obligo was found.",
+   "eventId": "E-261226-37"
   },
   {
    "id": "W-261119-08",
@@ -1966,8 +1966,8 @@
    "what": "President Nawrocki signs or vetoes the anti-alcohol law (night sales ban and advertising ban) Update (Dec 3): no decision yet; deadline Dec 11. An OGB poll for the GrowSPACE Foundation (Nov 23–27) found 78% want the President to sign, including 78% of PiS voters ([Interia](https://wydarzenia.interia.pl/kraj/news-nawrockiemu-zostalo-kilka-dni-polacy-wskazali-co-ma-zrobic-z,nId,23582411)).",
    "expected": "21-day constitutional deadline after the Sejm's Nov 19 vote; right-wing commentators urge a veto (nczas.info)",
    "checkDate": "2026-12-11",
-   "happened": "",
-   "eventId": ""
+   "happened": "Signed on Dec 11. The night sales ban and advertising ban start on 1 June 2027 ([Notes from Poland](https://notesfrompoland.com/2026/12/11/poland-bans-nighttime-alcohol-sales-in-shops-and-all-forms-of-alcohol-advertising/)).",
+   "eventId": "E-261226-31"
   },
   {
    "id": "W-261120-06",
@@ -1977,8 +1977,8 @@
    "what": "President's decision on the doctors' pay and working-time limits law",
    "expected": "Sent to the President after the Sejm's Nov 19 vote on Senate amendments (Alert Medyczny); 21-day deadline",
    "checkDate": "2026-12-11",
-   "happened": "",
-   "eventId": ""
+   "happened": "Signed with reservations on Dec 11; the Presidential Health Council will monitor it ([Eska](https://www.eska.pl/news/polityka/decyzje-karola-nawrockiego-bedzie-nocna-prohibicja-sa-tez-dwa-weta-aa-5Qxv-DXaH-GG3d.html)).",
+   "eventId": "E-261226-32"
   },
   {
    "id": "W-261120-07",
@@ -1988,8 +1988,8 @@
    "what": "President's decision on the short-term rental law (print 2865)",
    "expected": "21 days from presentation after the Sejm accepted Senate amendments on Nov 19 (Finwire)",
    "checkDate": "2026-12-11",
-   "happened": "",
-   "eventId": ""
+   "happened": "Signed on Dec 11 ([Eska](https://www.eska.pl/news/polityka/decyzje-karola-nawrockiego-bedzie-nocna-prohibicja-sa-tez-dwa-weta-aa-5Qxv-DXaH-GG3d.html)).",
+   "eventId": "E-261226-33"
   },
   {
    "id": "W-261120-08",
@@ -2010,8 +2010,8 @@
    "what": "Senate vote on the semiconductor funding bill (1.5bn zł from defence) and the Data Act implementing law Update (Dec 3): the Senate passed the semiconductor funding act without amendments, 82–1, in the last week of November; it now awaits the President's signature ([Nauka w Polsce](https://naukawpolsce.pl/aktualnosci/news,116139,senat-bez-poprawek-do-ustawy-ktora-ma-zwiekszyc-mozliwosci-produkcji)). No Senate vote found yet on the Data Act implementing law.",
    "expected": "Both passed by the Sejm on Nov 19 (WNP, PAP)",
    "checkDate": "2026-12-04",
-   "happened": "",
-   "eventId": ""
+   "happened": "Semiconductor funding act signed on Dec 16 ([XYZ](https://xyz.pl/dzieje-sie/dwanascie-ustaw-z-podpisem-prezydenta-ma-byc-wiecej-pieniedzy-na-zdolnosci-produkcyjne-polprzewodnikow-3575)). No Senate vote on the Data Act law was found.",
+   "eventId": "E-261226-30"
   },
   {
    "id": "W-261120-10",
@@ -2274,7 +2274,7 @@
    "what": "Whether President Nawrocki signs any of the pending ambassador nominations or credentials, including for the candidates the Foreign Ministry sought agrément for",
    "expected": "Przydacz (Nov 21) says no credentials without the President's consent; no date set",
    "checkDate": "2026-12-15",
-   "happened": "",
+   "happened": "No report found of Nawrocki signing ambassador nominations in December; search results only returned older coverage.",
    "eventId": ""
   },
   {
@@ -2692,8 +2692,8 @@
    "what": "Senate vote electing Piątkowski and Leszczyna (or others) to the Monetary Policy Council",
    "expected": "Senate budget committee chair Kleina / Marshal Kidawa-Błońska: possible at the Dec 16–18 sitting (TVN24)",
    "checkDate": "2026-12-18",
-   "happened": "",
-   "eventId": "E-261126-17"
+   "happened": "The Senate elected Leszczyna (64–28–2) and Piątkowski (73–18–3) on Dec 17 ([money.pl](https://www.money.pl/gospodarka/nowi-czlonkowie-rpp-senat-podjal-decyzje-7362637507004640a.html)).",
+   "eventId": "E-261226-39"
   },
   {
    "id": "W-261126-05",
@@ -2824,8 +2824,8 @@
    "what": "December European Council resumes talks on the 2028–34 MFF and the €45bn Ukraine loan for 2027",
    "expected": "Costa (Nov 27): leaders return in December",
    "checkDate": "2026-12-10",
-   "happened": "",
-   "eventId": "E-261127-13"
+   "happened": "The December summit was cancelled, and MFF and Ukraine-loan talks moved to the second half of January because of Spain's caretaker government ([EUobserver](https://euobserver.com/255168/crunch-eu-budget-talks-delayed-to-january-after-spains-outgoing-pm-sanchez-says-he-cant-legally-negotiate/)).",
+   "eventId": "E-261226-44"
   },
   {
    "id": "W-261127-04",
@@ -2835,8 +2835,8 @@
    "what": "G20 decision on Poland's permanent membership at the Miami summit",
    "expected": "Interia sources: vote possible Dec 14–15",
    "checkDate": "2026-12-15",
-   "happened": "",
-   "eventId": "E-261127-16"
+   "happened": "No permanent membership: unanimity is needed and Russia objects. Nawrocki attended in Miami, and Poland says it is invited to the next four summits ([Notes from Poland](https://notesfrompoland.com/2026/12/15/poland-attends-g20-summit-for-first-time/)).",
+   "eventId": "E-261226-45"
   },
   {
    "id": "W-261127-05",
@@ -2857,8 +2857,8 @@
    "what": "If the abortion bill is vetoed, Sejm Marshal Czarzasty asks the Constitutional Tribunal for an interpretation Update (Nov 28): the abortion bills are still undecided; a decision is expected by Mon Nov 30 (Łoboda, TVN24). Update (Nov 29): no veto yet, so Czarzasty's Tribunal request has not been triggered; the President's decision is expected by about Nov 30 (https://www.rmf24.pl/regiony/warszawa/news-marsz-kobiet-w-warszawie-nie-mamy-prawa-do-decydowania-o-sob,nIdn,1028120). Update (Dec 1): The veto happened on Nov 30. Czarzasty says a 'first motion' to the Tribunal (Art. 191, on Art. 152 of the Criminal Code) is ready, with details on Dec 1 at 12:00. Kotula says it will be sent on Tuesday. Filing is not yet confirmed (TVN24: https://tvn24.pl/polska/weto-prezydenta-wobec-prawa-aborcyjnego-marszalek-sejmu-wlodzimierz-czarzasty-zapowiada-wniosek-do-trybunalu-konstytucyjnego-st9365328). Update (Dec 2): Czarzasty announced two Art. 191 motions to be filed 'in December'; Tusk is preparing a separate government motion (RMF24, naTemat). None filed yet. Update (Dec 3): no new filing reported since Dec 1. A Wprost headline suggests Tusk did not know the full scope of Czarzasty's plan (article not accessible) ([Wprost](https://www.wprost.pl/kraj/12519373/spor-o-aborcje-tusk-nie-wiedzial-o-caloksztalcie-pomyslu-czarzastego.html)).",
    "expected": "Czarzasty (Nov 26)",
    "checkDate": "2026-12-31",
-   "happened": "",
-   "eventId": "E-261127-14"
+   "happened": "Czarzasty's motion was filed (received Dec 4), and the Tribunal under Korwin-Piotrowska opened proceedings on Dec 22 ([RMF24](https://www.rmf24.pl/fakty/polityka/news-co-z-kara-za-pomoc-w-aborcji-jest-ruch-trybunalu-konstytucyj,nIdn,1031426)).",
+   "eventId": "E-261226-43"
   },
   {
    "id": "W-261127-07",
@@ -3011,7 +3011,7 @@
    "what": "Sejm vote on overriding the PIT/CIT veto, or the government's 'plan B' (a new tax bill), after the Nov 27 veto Update (Nov 29): Szłapka (Nov 28) said the Sejm can still try to override the veto, but without it the changes won't apply in 2027; Czarzasty will set the vote date. No plan B detailed (https://forsal.pl/kraj/aktualnosci/artykuly/11408409,szlapka-o-wecie-prezydenta-straty-dla-polakow.html). Update (Dec 1): No override vote scheduled yet. Headlines from Wprost and PAP (via portalspozywczy) say Domański announced the government will again table bills raising the tax thresholds; details not verified (https://biznes.wprost.pl/finanse-i-inwestycje/podatki/12517858/andrzej-domanski-zapowiada-nowe-projekty-podatkowe-rzad-wroci-do-zmian-w-pit-i-cit.html). Update (Dec 3): a PAP Biznes headline says the Marshal announced the Sejm will not vote on overriding the tax veto this week (article blocked; details not verified) ([PAP Biznes](https://biznes.pap.pl/wiadomosci/gospodarka/sejm-nie-bedzie-glosowac-w-biezacym-tygodniu-nad-odrzuceniem-weta-prezydenta)).",
    "expected": "Domański and KO say there is a plan B; experts (egospodarka, finwire) expect the override to fail by about 30 votes",
    "checkDate": "2026-12-10",
-   "happened": "",
+   "happened": "No Sejm vote on overriding the PIT/CIT veto was found in December searches, and no 'plan B' tax bill was confirmed.",
    "eventId": "E-261128-13"
   },
   {
@@ -3176,8 +3176,8 @@
    "what": "Czarzasty's/Kotula's motion to the Constitutional Tribunal on Art. 152 (helping with abortion) is filed, and how the Tribunal responds Update (Dec 3): no filing confirmed. Per TVN24 (Dec 1), Czarzasty has signed the first motion (Art. 152 §1–2 Criminal Code) and will file both 'in December'; the second targets the 1993 grounds for legal abortion ([TVN24](https://tvn24.pl/polska/weto-karola-nawrockiego-w-sprawie-aborcji-wlodzimierz-czarzasty-sklada-wnioski-do-trybunalu-konstytucyjnego-st9365998)).",
    "expected": "Czarzasty (details Dec 1, 12:00); Kotula (filed on Tuesday Dec 1)",
    "checkDate": "2026-12-03",
-   "happened": "",
-   "eventId": "E-261201-18"
+   "happened": "Filed (dated Dec 1, received Dec 4). Proceedings opened on Dec 22, with no hearing date yet ([RMF24](https://www.rmf24.pl/fakty/polityka/news-co-z-kara-za-pomoc-w-aborcji-jest-ruch-trybunalu-konstytucyj,nIdn,1031426)).",
+   "eventId": "E-261226-43"
   },
   {
    "id": "W-261201-05",
@@ -3198,8 +3198,8 @@
    "what": "Large Russian 'saturation' strike on western Ukraine and Poland's air-defence response",
    "expected": "DORSZ spokesman Lt. Col. Goryszewski (Nov 30): within the next few days",
    "checkDate": "2026-12-07",
-   "happened": "",
-   "eventId": "E-261201-22"
+   "happened": "On Dec 5–6 Russian drones struck western Ukraine as close as 2 km from the border. Poland scrambled jets twice and sent RCB alerts, with no airspace violation ([Defence24](https://defence24.pl/wojna-na-ukrainie-raport-specjalny-defence24/rosyjskie-drony-coraz-blizej-polski-dwukrotnie-poderwano-mysliwce)).",
+   "eventId": "E-261226-46"
   },
   {
    "id": "W-261201-07",
@@ -3209,7 +3209,7 @@
    "what": "Whether the Sejm attempts to override the veto of the judges' 'rule of law' act, or the government pursues another route",
    "expected": "Implied by the veto; 3/5 majority needed (WP/PAP)",
    "checkDate": "2026-12-15",
-   "happened": "",
+   "happened": "No Sejm override vote was found by Dec 26. After the Dec 22 vetoes, Czarzasty said the coalition will look for ways around vetoes ([Rzeczpospolita](https://rp.pl/polityka/art45673101-wetomat-uruchomiony-na-zlosc-rzadowi-koalicja-grzmi-po-wetach-nawrockiego-konfederacja-sie-cieszy)).",
    "eventId": "E-261201-17"
   },
   {
@@ -3341,8 +3341,8 @@
    "what": "MPC rate decision on Dec 2 (sitting with two vacant seats) and Glapiński's press conference on Dec 3 Update (Dec 3): the MPC held all rates on Dec 2 (reference rate 3.75%; next meeting Jan 13, 2027). Glapiński's press conference is set for Dec 3 at 15:00 and had not been reported when we checked ([Forsal](https://forsal.pl/gospodarka/artykuly/11410479,rpp-pozostawila-stopy-procentowe-bez-zmian-inflacja-spada-ale-ryzyk.html); [Rzeczpospolita](https://www.rp.pl/banki/art45576081-stopy-procentowe-bez-zmian-rpp-zdecydowala-zgodnie-z-oczekiwaniami-rynku)).",
    "expected": "All 20 economists surveyed by Parkiet/Rzeczpospolita expect a hold at 3.75%",
    "checkDate": "2026-12-03",
-   "happened": "",
-   "eventId": "E-261202-22"
+   "happened": "Held at 3.75%. At his Dec 3 press conference Glapiński said the council is split 50/50 ([XYZ](https://xyz.pl/dzieje-sie/prezes-nbp-adam-glapinski-inflacja-ponownie-sie-obnizyla-ale-rpp-wciaz-widzi-ryzyko-4251)).",
+   "eventId": "E-261226-40"
   },
   {
    "id": "W-261203-01",
@@ -3385,8 +3385,8 @@
    "what": "Sejm third reading and final vote on the 2027 budget, including the Left's 100m zł cut to the President's Chancellery",
    "expected": "Sejm schedule via Prawo.pl / money.pl: vote Dec 4; Senate Dec 8",
    "checkDate": "2026-12-04",
-   "happened": "",
-   "eventId": "E-261203-19"
+   "happened": "The Sejm passed the budget 236–206 on Dec 4 and rejected the Left's 100m zł Chancellery cut. It later accepted the Senate's 27m zł cut on Dec 18 ([BANK.pl](https://bank.pl/dochody-6964-mld-zl-wydatki-9776-mld-zl-a-deficyt-nie-przekroczy-2812-mld-zl-sejm-uchwalil-budzet-2027/)).",
+   "eventId": "E-261226-27"
   },
   {
    "id": "W-261203-05",
@@ -3396,8 +3396,8 @@
    "what": "What Glapiński signals at his Dec 3 press conference on rate hikes in early 2027",
    "expected": "NBP/Rzeczpospolita: press conference Dec 3, 15:00",
    "checkDate": "2026-12-04",
-   "happened": "",
-   "eventId": "E-261203-25"
+   "happened": "Glapiński gave no rate-hike signal. He said inflation could exceed 3.5% in H1 2027 if fuel support lapses and called the council split 50/50 ([XYZ](https://xyz.pl/dzieje-sie/prezes-nbp-adam-glapinski-inflacja-ponownie-sie-obnizyla-ale-rpp-wciaz-widzi-ryzyko-4251)).",
+   "eventId": "E-261226-40"
   },
   {
    "id": "W-261203-06",
@@ -3407,8 +3407,8 @@
    "what": "Tribunal assembly (Korwin-Piotrowska camp) votes again on lifting Święczkowski's immunity in the Pegasus case",
    "expected": "Korwin-Piotrowska order for Dec 17, 09:00 (TVN24/PAP)",
    "checkDate": "2026-12-17",
-   "happened": "",
-   "eventId": "E-261203-24"
+   "happened": "On Dec 17 the assembly lifted Święczkowski's immunity in the Pegasus case ([Eska](https://www.eska.pl/news/polityka/bogdan-swieczkowski-zawieszony-sedziowie-tk-zgodzili-sie-na-sciganie-aa-WFzJ-d31e-mHYL.html)).",
+   "eventId": "E-261226-41"
   },
   {
    "id": "W-261203-07",
@@ -3418,8 +3418,8 @@
    "what": "Sejm accepts the Senate amendments to the SZNUR reimbursement reform, and the President's decision",
    "expected": "Alert Medyczny: Sejm vote Dec 3, then 21 days for the President",
    "checkDate": "2026-12-24",
-   "happened": "",
-   "eventId": "E-261203-30"
+   "happened": "The President signed the reimbursement reform on Dec 22 ([TVN24](https://tvn24.pl/zdrowie/prezydent-podpisal-ustawe-wazne-zmiany-w-refundacji-lekow-st9401508)).",
+   "eventId": "E-261226-38"
   },
   {
    "id": "W-261203-08",
@@ -3550,6 +3550,61 @@
    "what": "Next government-funding deadline (most agencies), with Democrats controlling both chambers",
    "expected": "Stopgap signed Dec 12 runs to March 19 (WABE/AP)",
    "checkDate": "2027-03-19",
+   "happened": "",
+   "eventId": ""
+  },
+  {
+   "id": "W-261226-07",
+   "dateAdded": "2026-12-26",
+   "place": "Poland",
+   "domain": "Foreign relations",
+   "what": "Rescheduled European Council on the 2028–34 MFF and the €45bn Ukraine loan for 2027",
+   "expected": "Costa: second half of January 2027 (TVP Info, EUobserver)",
+   "checkDate": "2027-01-31",
+   "happened": "",
+   "eventId": ""
+  },
+  {
+   "id": "W-261226-08",
+   "dateAdded": "2026-12-26",
+   "place": "Poland",
+   "domain": "Law, courts & regulation",
+   "what": "Święczkowski's second summons as a suspect, and whether prosecutors seek to bring him in by force",
+   "expected": "RMF24: next date set several weeks after Dec 22",
+   "checkDate": "2027-01-22",
+   "happened": "",
+   "eventId": ""
+  },
+  {
+   "id": "W-261226-09",
+   "dateAdded": "2026-12-26",
+   "place": "Poland",
+   "domain": "Technology, AI & cyber",
+   "what": "Attribution and impact of the Dec 17 Orlen ransomware attack and the Tauron data breach (number of customers)",
+   "expected": "Gawkowski: Russia's role not yet confirmed (NfP)",
+   "checkDate": "2027-01-08",
+   "happened": "",
+   "eventId": ""
+  },
+  {
+   "id": "W-261226-10",
+   "dateAdded": "2026-12-26",
+   "place": "Poland",
+   "domain": "Politics & government",
+   "what": "Coalition workaround or override attempt for the vetoed sanctions act (print 3003), and the KO senators' bill on the electoral seat annex",
+   "expected": "Czarzasty, Rzeczpospolita (Dec 22)",
+   "checkDate": "2027-01-20",
+   "happened": "",
+   "eventId": ""
+  },
+  {
+   "id": "W-261226-11",
+   "dateAdded": "2026-12-26",
+   "place": "Poland",
+   "domain": "Law, courts & regulation",
+   "what": "Tribunal (Korwin-Piotrowska) sets a hearing or closed session on Czarzasty's abortion-penalty motion",
+   "expected": "Tribunal letter: parties to be notified (RMF24)",
+   "checkDate": "2027-01-31",
    "happened": "",
    "eventId": ""
   }
