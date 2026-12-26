@@ -1,0 +1,919 @@
+{
+ "date": "2026-12-26",
+ "top5": [
+  {
+   "text": "Catch-up brief after a 23-day gap. India's delimitation and women's-quota package is law: the Rajya Sabha passed it 177–65, 14 states ratified it, and the President signed it on Dec 12.",
+   "place": "India",
+   "links": [
+    {
+     "label": "LiveLaw",
+     "url": "https://www.livelaw.in/top-stories/president-gives-assent-to-constitution-107th-amendment-delimitation-acts-562316"
+    }
+   ]
+  },
+  {
+   "text": "India and the US announced the 'substantial conclusion' of an interim trade deal at the Miami G20. It is not signed yet; Greer says US tariffs would be capped at 17%.",
+   "place": "US–India",
+   "links": [
+    {
+     "label": "USTR",
+     "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ambassador-greer-issues-statement-us-india-bilateral-trade-agreement"
+    }
+   ]
+  },
+  {
+   "text": "Nawrocki signed Poland's 2027 budget and the night-time alcohol sales ban, but vetoed the Russia-sanctions act and others.",
+   "place": "Poland",
+   "links": [
+    {
+     "label": "TVN24",
+     "url": "https://tvn24.pl/polska/prezydent-karol-nawrocki-podpisal-ustawe-budzetowa-na-2027-rok-st9403318"
+    }
+   ]
+  },
+  {
+   "text": "The Fed raised rates to 4.00–4.25% and the RBI to 6.00%, both fighting inflation tied to the Iran oil shock.",
+   "place": "US",
+   "links": [
+    {
+     "label": "Federal Reserve",
+     "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    }
+   ]
+  },
+  {
+   "text": "From Jan 1, Kraków's SCT pass rises to 250 zł a month after the council rejected a freeze. Cheaper 20- and 40-minute tickets start on Jan 4.",
+   "place": "Kraków",
+   "links": [
+    {
+     "label": "Krakowski Raport",
+     "url": "https://krakowskiraport.pl/artykul/4184-budzet-na-2027-oplaty-w-sct-partnerstwo-ze-lwowem-co-sie-dzieje-w-miescie"
+    }
+   ]
+  }
+ ],
+ "places": {
+  "US": [
+   {
+    "id": "E-261226-11",
+    "domain": "Politics & government",
+    "text": "**No shutdown.** A stopgap signed Dec 12 funds most agencies to **March 19**, with no Iran-war limits. The $1.15tn NDAA then failed in the House three times, most recently 205–216 on Dec 16.",
+    "tier": 1,
+    "verification": "Confirmed",
+    "thread": "US–Iran war and negotiations",
+    "links": [
+     {
+      "label": "WABE (NPR/AP)",
+      "url": "https://www.wabe.org/trump-signs-bill-that-keeps-the-government-open-and-averts-shutdown-the-next-deadline-is-in-march/"
+     },
+     {
+      "label": "Second source",
+      "url": "https://www.aljazeera.com/news/2026/12/12/trump-signs-spending-bill-averting-last-minute-government-shutdown"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261226-15",
+    "domain": "Politics & government",
+    "text": "Trump **vetoed the Epstein Files Transparency Act II** on Dec 16. Congress overrode him on Dec 17 (House 415–5, Senate 98–1). AG Blanche says the DOJ will fight parts of the law.",
+    "tier": 1,
+    "verification": "Confirmed",
+    "thread": "",
+    "links": [
+     {
+      "label": "OPB (NPR)",
+      "url": "https://www.opb.org/article/2026/12/17/house-votes-overwhelmingly-to-override-trump-s-veto-of-epstein-transparency-bill-senate-comes-next/"
+     },
+     {
+      "label": "Second source",
+      "url": "https://rollcall.com/2026/12/17/veto-override-epstein-trump"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261226-08",
+    "domain": "Economy, business & markets",
+    "text": "The **Fed raised rates 25bp to 4.00–4.25%** on Dec 9, by 12–0. November payrolls fell by 6,000 and CPI was 3.7%, with core inflation rising to 2.9%.",
+    "tier": 1,
+    "verification": "Confirmed",
+    "thread": "US economy and markets",
+    "links": [
+     {
+      "label": "Federal Reserve",
+      "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+     },
+     {
+      "label": "Second source",
+      "url": "https://www.centralbanking.com/node/7978186"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261226-17",
+    "domain": "Defense, security & crime",
+    "text": "Iran says it is **breaking the US blockade in stages**, and tanker attacks surged from Dec 14 to 17. On Dec 22, after meeting Israel's new PM Eisenkot, Trump said there is 'no immediate plan' for strikes and he will decide in January.",
+    "tier": 1,
+    "verification": "Reported",
+    "thread": "US–Iran war and negotiations",
+    "links": [
+     {
+      "label": "Al Jazeera English",
+      "url": "https://aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade"
+     },
+     {
+      "label": "Second source",
+      "url": "https://aljazeera.com/news/2026/12/16/iran-says-it-has-begun-to-break-the-us-naval-blockade-what-are-its-options"
+     }
+    ],
+    "paywalled": false
+   }
+  ],
+  "Poland": [
+   {
+    "id": "E-261226-29",
+    "domain": "Politics & government",
+    "text": "**Nawrocki signed the 2027 budget** (deficit up to 281.2bn zł) without sending it to the Tribunal. He said the government bears full responsibility for the deficit.",
+    "tier": 1,
+    "verification": "Confirmed",
+    "thread": "Poland public finances and credit ratings",
+    "links": [
+     {
+      "label": "TVN24",
+      "url": "https://tvn24.pl/polska/prezydent-karol-nawrocki-podpisal-ustawe-budzetowa-na-2027-rok-st9403318"
+     },
+     {
+      "label": "Second source",
+      "url": "https://rp.pl/budzet-i-podatki/art45680421-budzet-na-2027-rok-z-podpisem-prezydenta-karola-nawrockiego-tk-nie-dziala"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261226-31",
+    "domain": "Health, medicine & food safety",
+    "text": "He also signed the **anti-alcohol law**: no shop sales from 22:00 to 06:00 and a ban on alcohol advertising, mostly from June 2027. Doctors' pay caps, short-term-let bans and the 2027 gas price freeze were signed too.",
+    "tier": 1,
+    "verification": "Confirmed",
+    "thread": "",
+    "links": [
+     {
+      "label": "Notes from Poland",
+      "url": "https://notesfrompoland.com/2026/12/11/poland-bans-nighttime-alcohol-sales-in-shops-and-all-forms-of-alcohol-advertising/"
+     },
+     {
+      "label": "Second source",
+      "url": "https://www.eska.pl/news/polityka/decyzje-karola-nawrockiego-bedzie-nocna-prohibicja-sa-tez-dwa-weta-aa-5Qxv-DXaH-GG3d.html"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261226-35",
+    "domain": "Politics & government",
+    "text": "He **vetoed the sanctions-enforcement act**, citing free speech, along with laws on artists' insurance and judges over 65. By Czarzasty's count he has passed 56 vetoes.",
+    "tier": 1,
+    "verification": "Confirmed",
+    "thread": "President–government conflict in Poland",
+    "links": [
+     {
+      "label": "Notes from Poland",
+      "url": "https://notesfrompoland.com/2026/12/22/polish-president-vetoes-bill-on-russia-sanctions-citing-threat-to-free-speech/"
+     },
+     {
+      "label": "Second source",
+      "url": "https://rp.pl/polityka/art45673101-wetomat-uruchomiony-na-zlosc-rzadowi-koalicja-grzmi-po-wetach-nawrockiego-konfederacja-sie-cieszy"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261226-41",
+    "domain": "Law, courts & regulation",
+    "text": "The Korwin-Piotrowska Tribunal assembly **lifted Święczkowski's immunity** in the Pegasus case. He then skipped a Dec 22 summons to be charged.",
+    "tier": 1,
+    "verification": "Confirmed",
+    "thread": "Poland Constitutional Tribunal crisis",
+    "links": [
+     {
+      "label": "Eska",
+      "url": "https://www.eska.pl/news/polityka/bogdan-swieczkowski-zawieszony-sedziowie-tk-zgodzili-sie-na-sciganie-aa-WFzJ-d31e-mHYL.html"
+     },
+     {
+      "label": "Second source",
+      "url": "https://www.tvp.info/97109585/zgromadzenie-ogolne-sedziow-tk-uchylilo-immunitet-bogdanowi-swieczkowskiemu"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261226-44",
+    "domain": "Foreign relations",
+    "text": "The **Dec 17–18 European Council was called off**, so talks on the 2028–34 EU budget and the €45bn Ukraine loan move to late January.",
+    "tier": 1,
+    "verification": "Confirmed",
+    "thread": "EU 2028–2034 budget talks",
+    "links": [
+     {
+      "label": "TVP Info",
+      "url": "https://www.tvp.info/96974429/ue-szczyt-unii-w-sprawie-nowego-budzetu-przesuniety-na-druga-polowe-stycznia-powodem-sytuacja-w-hiszpanii"
+     },
+     {
+      "label": "Second source",
+      "url": "https://euobserver.com/255168/crunch-eu-budget-talks-delayed-to-january-after-spains-outgoing-pm-sanchez-says-he-cant-legally-negotiate/"
+     }
+    ],
+    "paywalled": false
+   }
+  ],
+  "Kraków": [
+   {
+    "id": "E-261226-53",
+    "domain": "Economy, business & markets",
+    "text": "The council passed the **2027 budget** overnight on Dec 16–17, by 20–0 with 23 abstentions: spending 11.88bn zł, deficit about 957m zł. Amendments from KO and Nowa Lewica beat the mayor's camp.",
+    "tier": 1,
+    "verification": "Confirmed",
+    "thread": "Kraków city finances and the 2027 budget",
+    "links": [
+     {
+      "label": "Krakowski Raport",
+      "url": "https://krakowskiraport.pl/artykul/4184-budzet-na-2027-oplaty-w-sct-partnerstwo-ze-lwowem-co-sie-dzieje-w-miescie"
+     },
+     {
+      "label": "Second source",
+      "url": "https://www.se.pl/krakow/budzet-krakowa-na-2027-rok-przyjety-deficyt-ma-byc-nizszy-o-350-milionow-zlotych-aa-QBUC-yeV5-rL5Z.html"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261226-54",
+    "domain": "Infrastructure, transport & housing",
+    "text": "Councillors **rejected the SCT fee freeze** 13–25–4. The monthly pass rises to 250 zł on Jan 1. The city said 73.5% of the consultation forms were bots.",
+    "tier": 1,
+    "verification": "Confirmed",
+    "thread": "Kraków Clean Transport Zone (SCT) overhaul",
+    "links": [
+     {
+      "label": "Krakowski Raport",
+      "url": "https://krakowskiraport.pl/artykul/4184-budzet-na-2027-oplaty-w-sct-partnerstwo-ze-lwowem-co-sie-dzieje-w-miescie"
+     },
+     {
+      "label": "Second source",
+      "url": "https://krknews.pl/radni-uchwalili-budzet-nie-zamrozili-oplat-za-wjazd-do-strefy-czystego-transportu/"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261226-55",
+    "domain": "Infrastructure, transport & housing",
+    "text": "The **fare resolution passed unanimously**: from Jan 4, 20-minute tickets cost 4 zł and 40-minute tickets 6 zł.",
+    "tier": 1,
+    "verification": "Confirmed",
+    "thread": "Kraków transit and fares",
+    "links": [
+     {
+      "label": "Gazeta Krakowska / Kraków Nasze Miasto",
+      "url": "https://krakow.naszemiasto.pl/budzet-krakowa-na-2027-rok-uchwalony-w-srodku-nocy-zapadly-tez-decyzje-o-oplatach-w-sct-biletach-i-obecnosci-w-organizacjach-turystycznych/ar/c3p2-29619213"
+     },
+     {
+      "label": "Second source",
+      "url": "https://krknews.pl/radni-uchwalili-budzet-nie-zamrozili-oplat-za-wjazd-do-strefy-czystego-transportu/"
+     }
+    ],
+    "paywalled": false
+   }
+  ],
+  "India": [
+   {
+    "id": "E-261226-80",
+    "domain": "Law, courts & regulation",
+    "text": "**The delimitation and women's-quota package is now the 107th Amendment Act** (assent Dec 12). Keralam rejected it and Karnataka passed a protest resolution. The Supreme Court hears a challenge on Jan 6.",
+    "tier": 1,
+    "verification": "Confirmed",
+    "thread": "Delimitation and women's reservation amendment",
+    "links": [
+     {
+      "label": "LiveLaw",
+      "url": "https://www.livelaw.in/top-stories/president-gives-assent-to-constitution-107th-amendment-delimitation-acts-562316"
+     },
+     {
+      "label": "Second source",
+      "url": "https://www.onmanorama.com/news/india/2026/12/12/president-murmu-gives-assent-to-delimitation-act-laws-paving-way-for-33-women-s-quota.html"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261226-83",
+    "domain": "Economy, business & markets",
+    "text": "**The RBI raised the repo rate 50bp to 6.00%** (5–1). November CPI was 6.17%, with food inflation at 9.04%.",
+    "tier": 1,
+    "verification": "Confirmed",
+    "thread": "India oil shock and markets",
+    "links": [
+     {
+      "label": "RBI",
+      "url": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64220"
+     },
+     {
+      "label": "Second source",
+      "url": "https://www.moneylife.in/article/rbi-raises-repo-rate-by-50bps-to-6-percentage-retains-calibrated-tightening-stance/82355.html"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261226-86",
+    "domain": "Trade & tariffs",
+    "text": "**India and the EU signed their FTA** in Brussels on Dec 16, along with India's Horizon Europe association agreement.",
+    "tier": 1,
+    "verification": "Confirmed",
+    "thread": "",
+    "links": [
+     {
+      "label": "All India Radio News",
+      "url": "https://newsonair.gov.in/india-and-european-union-sign-landmark-free-trade-agreement-in-brussels/"
+     },
+     {
+      "label": "Second source",
+      "url": "https://www.brusselstimes.com/2455238/landmark-eu-india-trade-deal-reshapes-ties-for-a-quarter-of-global-economy"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261226-90",
+    "domain": "Law, courts & regulation",
+    "text": "The Supreme Court **pushed the opposition's SIR petitions to January**. Final rolls cut Telangana's electorate by 20%.",
+    "tier": 2,
+    "verification": "Reported",
+    "thread": "Opposition vs Election Commission over SIR",
+    "links": [
+     {
+      "label": "The Hindu (via Khanlist)",
+      "url": "https://khanlist.com/story/supreme-court-defers-sir-petitions-including-rahul-gandhis-6063c375"
+     }
+    ],
+    "paywalled": false
+   }
+  ]
+ },
+ "city": [
+  {
+   "kind": "Transit",
+   "text": "Holiday timetables run until Jan 6: holiday service on Dec 26–27 and Jan 1 and 3, reduced weekday service on Dec 28–31 and Jan 4–5. Night trams and extra night buses run on New Year's Eve.",
+   "link": "https://pulskrakowa.pl/komunikacja-miejska-krakow-swieta-nowy-rok-2026-2027/"
+  },
+  {
+   "kind": "Closure",
+   "text": "After the 24 Dec cyber incident, buying or showing periodic tickets in mKraków, the Karta Krakowska/KKR3+ and app timetables may still be unavailable. Carry a paper or card ticket.",
+   "link": "https://krakow.pl/aktualnosci/351169,29,komunikat,incydent_cyberbezpieczenstwa_w_urzedzie_miasta_krakowa.html"
+  },
+  {
+   "kind": "Air quality",
+   "text": "Air was rated good on 26 Dec (PM10 daily average about 19 µg/m³, PM2.5 about 11 µg/m³) and no smog alert is in force. Check GIOŚ during frosty, windless nights.",
+   "link": "https://krakow.naszemiasto.pl/smog-w-krakowie-jakie-jest-zanieczyszczenie-powietrza-25-12-2026/ar/c15p1-19969649"
+  },
+  {
+   "kind": "Weather",
+   "text": "No IMGW warnings for Małopolska on Dec 26. Night frost to about -4°C (-7°C in Podhale); avalanche danger level 2 in the Tatras.",
+   "link": "https://trybunapolska.pl/kraj/pogoda-w-polsce-na-26-grudnia-2026-mgly-alert-imgw-do-12"
+  }
+ ],
+ "relations": {
+  "US–Poland": [
+   {
+    "id": "E-261226-113",
+    "domain": "Defense, security & crime",
+    "text": "**Nawrocki met Trump and Rubio** at the Miami G20 but got no decision on a permanent base, now expected in January. The White House called it a 'pull-aside'.",
+    "tier": 1,
+    "verification": "Reported",
+    "thread": "Permanent US base in Poland",
+    "links": [
+     {
+      "label": "Defence24",
+      "url": "https://defence24.pl/polityka-obronna/naworcki-rozmawial-z-trumpem-o-stalej-bazie-usa-wazna-deklaracja"
+     },
+     {
+      "label": "Second source",
+      "url": "https://www.money.pl/polityka/pull-aside-bialy-dom-o-spotkaniu-trumpa-z-nawrockim-7363966649838048a.html"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261226-116",
+    "domain": "Politics & government",
+    "text": "At home, **Nawrocki and PiS accuse the government of stalling** on the base. The Defence Ministry says the decision is Trump's.",
+    "tier": 2,
+    "verification": "Reported",
+    "thread": "Permanent US base in Poland",
+    "links": [
+     {
+      "label": "Defence24",
+      "url": "https://defence24.pl/geopolityka/nawrocki-krytykuje-rzad-za-zwloke-w-sprawie-bazy-usa-mon-odpowiada"
+     }
+    ],
+    "paywalled": false
+   }
+  ],
+  "US–India": [
+   {
+    "id": "E-261226-106",
+    "domain": "Trade & tariffs",
+    "text": "Greer says **US tariffs on India would be capped at 17%** under the deal, against 25% proposed under Section 301. Signing is 2–3 months away, after legal review and Indian Cabinet approval.",
+    "tier": 1,
+    "verification": "Reported",
+    "thread": "India–US trade deal",
+    "links": [
+     {
+      "label": "NewsBytes",
+      "url": "https://www.newsbytesapp.com/news/world/pm-modi-trump-to-hold-g20-bilateral/story"
+     },
+     {
+      "label": "Second source",
+      "url": "https://kuwaittimes.com/article/55576/world/us-india-sign-trade-deal-on-g20-sidelines-final-tariffs-unclear/"
+     }
+    ],
+    "paywalled": false
+   },
+   {
+    "id": "E-261226-108",
+    "domain": "Politics & government",
+    "text": "**Rahul Gandhi posed five questions** on the deal (farm imports, data, the $500bn purchase pledge). The government says sensitive farm sectors are protected.",
+    "tier": 2,
+    "verification": "Reported",
+    "thread": "India–US trade deal",
+    "links": [
+     {
+      "label": "Asia News Network",
+      "url": "https://asianews.network/india-us-interim-trade-deal-how-modi-government-has-blunted-opposition-leader-rahul-gandhis-five-questions/"
+     },
+     {
+      "label": "Second source",
+      "url": "https://www.nationalheraldindia.com/national/while-india-slept-modi-surrendered-congress-attacks-pm-over-us-trade-deal-rahul-gandhi-raises-questions"
+     }
+    ],
+    "paywalled": false
+   }
+  ],
+  "Poland–India": [],
+  "US–Poland–India": []
+ },
+ "rules": [
+  {
+   "id": "R-261127-01",
+   "name": "Constitution (132nd Amendment) Bill and Delimitation (Second) Bill, 2026 (revised women's reservation package)",
+   "place": "India",
+   "body": "Union Government / Parliament",
+   "stage": "In force",
+   "changes": "Ties a one-third women's quota to a roughly 50% rise in Lok Sabha seats after a new delimitation.",
+   "affects": "All voters and parties; southern states fear a smaller share.",
+   "effectiveDate": "2026-12-12",
+   "commentDeadline": "",
+   "officialLink": "",
+   "newsLink": "https://www.livelaw.in/top-stories/president-gives-assent-to-constitution-107th-amendment-delimitation-acts-562316"
+  },
+  {
+   "id": "R-261106-04",
+   "name": "Anti-alcohol law: night sales ban (22:00–06:00) and alcohol advertising ban",
+   "place": "Poland",
+   "body": "Sejm / Senate",
+   "stage": "Signed / published",
+   "changes": "Bans shop alcohol sales from 22:00 to 06:00 (municipalities can widen it) and bans alcohol advertising.",
+   "affects": "Shops, petrol stations, brewers, advertisers and buyers.",
+   "effectiveDate": "2027-06-01",
+   "commentDeadline": "",
+   "officialLink": "",
+   "newsLink": "https://notesfrompoland.com/2026/12/11/poland-bans-nighttime-alcohol-sales-in-shops-and-all-forms-of-alcohol-advertising/"
+  },
+  {
+   "id": "R-261026-09",
+   "name": "Draft fare resolution: return of 20-minute (4 zł) and 40-minute tickets; annual 365 zł ticket for doctoral students",
+   "place": "Kraków",
+   "body": "Rada Miasta Krakowa (mayor's draft)",
+   "stage": "Passed / final",
+   "changes": "Replaces 15/30-minute tickets with 20-minute (4 zł) and 40-minute (6 zł) tickets.",
+   "affects": "All KMK passengers.",
+   "effectiveDate": "2027-01-04",
+   "commentDeadline": "",
+   "officialLink": "https://www.bip.krakow.pl/_inc/rada/show_pdfdoc.php?id=146628",
+   "newsLink": "https://krakow.naszemiasto.pl/budzet-krakowa-na-2027-rok-uchwalony-w-srodku-nocy-zapadly-tez-decyzje-o-oplatach-w-sct-biletach-i-obecnosci-w-organizacjach-turystycznych/ar/c3p2-29619213"
+  }
+ ],
+ "deepDive": {
+  "domain": "Society: education, labor, immigration",
+  "title": "Who pays for 2027: fees, freezes and voter rolls",
+  "body": "The holiday gap closed with a cluster of decisions on **who pays for daily life in 2027**.\n\n**Kraków** made driving dearer and short trips cheaper. Councillors refused to freeze Clean Transport Zone fees, so the monthly pass rises from 100 zł to 250 zł on Jan 1 ([Krakowski Raport](https://krakowskiraport.pl/artykul/4184-budzet-na-2027-oplaty-w-sct-partnerstwo-ze-lwowem-co-sie-dzieje-w-miescie)). The consultation that was meant to settle the question was swamped by automated forms ([LoveKraków](https://lovekrakow.pl/boty-wykryte-w-konsultacjach-sct-jan-hoffman-to-sukces-system-zadzialal)). New municipal-housing rules bring back open-ended leases and tie income limits to the regional average wage ([krakow.pl](https://krakow.pl/aktualnosci/350584,29,komunikat,nowe_zasady_najmu_mieszkan_komunalnych_od_2027_roku.html)).\n\n**Poland** chose subsidy over price signals for heating. The 2027 gas freeze holds 197.29 zł/MWh for about 7.5m households and is funded mainly by a levy on Orlen ([money.pl](https://www.money.pl/gospodarka/zamrozenie-cen-gazu-w-2027-r-jest-decyzja-prezydenta-7364396264327584a.html)). Housing communities can now vote to ban short-term lets in their buildings. A fast-track act covers rail, port, flood and nuclear projects.\n\n**In the US**, the permitting law sets two-year targets for environmental reviews, and tribes and green groups object ([Al Jazeera](https://www.aljazeera.com/news/2026/12/3/trump-signs-permitting-bill-for-development-despite-environment-concerns)). The EPA loosened truck-emission and chemical-risk rules. A judge paused HUD's rule against mixed-status families just before it took effect ([WBUR](https://www.wbur.org/news/2026/12/13/federal-judge-halts-hud-rule-that-would-have-stripped-assistance-from-mixed-status-families)).\n\n**In India**, the bigger social story is the electoral roll. After the revision, Telangana's electorate is 20% smaller and few flagged voters were restored ([Deccan Herald](https://www.deccanherald.com/india/telangana/telangana-voter-list-shrinks-by-6791-lakh-andhra-pradesh-by-3817-lakh-after-sir-4264044)). Food inflation above 9% squeezes rural budgets. Delhi's AQI touched 494 on Dec 6.",
+  "links": []
+ },
+ "readInFull": [
+  {
+   "readingId": "RL-261226-03",
+   "title": "Wetomat uruchomiony na złość rządowi? Koalicja grzmi po wetach Nawrockiego, Konfederacja się cieszy",
+   "reporter": "",
+   "outlet": "Rzeczpospolita",
+   "url": "https://rp.pl/polityka/art45673101-wetomat-uruchomiony-na-zlosc-rzadowi-koalicja-grzmi-po-wetach-nawrockiego-konfederacja-sie-cieszy",
+   "why": "Shows how each camp reads the President's December vetoes.",
+   "place": "Poland",
+   "domain": "Politics & government",
+   "language": "Polish"
+  },
+  {
+   "readingId": "RL-261226-08",
+   "title": "PR exercise, photo-op and a step forward but no India-US interim trade deal yet",
+   "reporter": "A.J. Prabal",
+   "outlet": "National Herald",
+   "url": "https://www.nationalheraldindia.com/economy/pr-exercise-photo-op-and-a-step-forward-but-no-india-us-interim-trade-deal-yet",
+   "why": "Sets out what Miami did and did not settle, from a Congress-aligned outlet. Read it against the official USTR statement.",
+   "place": "US–India",
+   "domain": "Trade & tariffs",
+   "language": "English"
+  }
+ ],
+ "comingUp": [
+  {
+   "date": "2026-12-27",
+   "text": "End of Sheikh Hasina's announced window to return to Bangladesh from India",
+   "place": "India"
+  },
+  {
+   "date": "2026-12-30",
+   "text": "Restoration of mKraków and Karta Krakowska ticket services after the Dec 24 cyber incident",
+   "place": "Kraków"
+  },
+  {
+   "date": "2026-12-31",
+   "text": "New Year's Eve: night trams 60/62/64/65/69 and extra night buses until about 5:00",
+   "place": "Kraków"
+  },
+  {
+   "date": "2027-01-01",
+   "text": "Poland: 2027 budget, gas price freeze and new electricity tariffs take effect",
+   "place": "Poland"
+  },
+  {
+   "date": "2027-01-04",
+   "text": "New 20-minute (4 zł) and 40-minute (6 zł) tickets",
+   "place": "Kraków"
+  },
+  {
+   "date": "2027-01-05",
+   "text": "Comment deadline on USTR's Section 301 excess-capacity tariffs (India up to 25%)",
+   "place": "US–India"
+  },
+  {
+   "date": "2027-01-06",
+   "text": "Supreme Court hears the challenge to the 107th Amendment and Delimitation Act",
+   "place": "India"
+  }
+ ],
+ "gaps": [
+  {
+   "place": "US",
+   "domain": "Science & space",
+   "status": "quiet"
+  },
+  {
+   "place": "US",
+   "domain": "Culture, media & sport",
+   "status": "quiet"
+  },
+  {
+   "place": "US",
+   "domain": "Technology, AI & cyber",
+   "status": "quiet"
+  },
+  {
+   "place": "Poland",
+   "domain": "Science & space",
+   "status": "quiet"
+  },
+  {
+   "place": "Poland",
+   "domain": "Trade & tariffs",
+   "status": "quiet"
+  },
+  {
+   "place": "Poland",
+   "domain": "Culture, media & sport",
+   "status": "quiet"
+  },
+  {
+   "place": "Kraków",
+   "domain": "Science & space",
+   "status": "quiet"
+  },
+  {
+   "place": "Kraków",
+   "domain": "Society: education, labor, immigration",
+   "status": "quiet"
+  },
+  {
+   "place": "India",
+   "domain": "Defense, security & crime",
+   "status": "quiet"
+  },
+  {
+   "place": "India",
+   "domain": "Health, medicine & food safety",
+   "status": "quiet"
+  },
+  {
+   "place": "India",
+   "domain": "Culture, media & sport",
+   "status": "quiet"
+  },
+  {
+   "place": "India",
+   "domain": "Society: education, labor, immigration",
+   "status": "quiet"
+  },
+  {
+   "place": "US–Poland",
+   "domain": "Economy, business & markets",
+   "status": "quiet"
+  },
+  {
+   "place": "US–Poland",
+   "domain": "Environment, energy & disasters",
+   "status": "quiet"
+  },
+  {
+   "place": "US–Poland",
+   "domain": "Technology, AI & cyber",
+   "status": "quiet"
+  },
+  {
+   "place": "US–Poland",
+   "domain": "Law, courts & regulation",
+   "status": "quiet"
+  },
+  {
+   "place": "US–Poland",
+   "domain": "Society: education, labor, immigration",
+   "status": "quiet"
+  },
+  {
+   "place": "US–Poland",
+   "domain": "Infrastructure, transport & housing",
+   "status": "quiet"
+  },
+  {
+   "place": "US–Poland",
+   "domain": "Trade & tariffs",
+   "status": "quiet"
+  },
+  {
+   "place": "US–India",
+   "domain": "Defense, security & crime",
+   "status": "quiet"
+  },
+  {
+   "place": "US–India",
+   "domain": "Technology, AI & cyber",
+   "status": "quiet"
+  },
+  {
+   "place": "US–India",
+   "domain": "Infrastructure, transport & housing",
+   "status": "quiet"
+  },
+  {
+   "place": "US–India",
+   "domain": "Environment, energy & disasters",
+   "status": "quiet"
+  },
+  {
+   "place": "US–India",
+   "domain": "Economy, business & markets",
+   "status": "quiet"
+  },
+  {
+   "place": "Poland–India",
+   "domain": "Trade & tariffs",
+   "status": "quiet"
+  },
+  {
+   "place": "Poland–India",
+   "domain": "Defense, security & crime",
+   "status": "quiet"
+  },
+  {
+   "place": "Poland–India",
+   "domain": "Economy, business & markets",
+   "status": "quiet"
+  },
+  {
+   "place": "Poland–India",
+   "domain": "Society: education, labor, immigration",
+   "status": "quiet"
+  },
+  {
+   "place": "Poland–India",
+   "domain": "Politics & government",
+   "status": "quiet"
+  },
+  {
+   "place": "US–Poland–India",
+   "domain": "Foreign relations",
+   "status": "quiet"
+  },
+  {
+   "place": "US–Poland–India",
+   "domain": "Defense, security & crime",
+   "status": "quiet"
+  },
+  {
+   "place": "US–Poland–India",
+   "domain": "Trade & tariffs",
+   "status": "quiet"
+  }
+ ],
+ "sources": [
+  {
+   "title": "WABE (NPR/AP)",
+   "url": "https://www.wabe.org/trump-signs-bill-that-keeps-the-government-open-and-averts-shutdown-the-next-deadline-is-in-march/",
+   "paywalled": false
+  },
+  {
+   "title": "WABE (NPR/AP) (second source)",
+   "url": "https://www.aljazeera.com/news/2026/12/12/trump-signs-spending-bill-averting-last-minute-government-shutdown",
+   "paywalled": false
+  },
+  {
+   "title": "OPB (NPR)",
+   "url": "https://www.opb.org/article/2026/12/17/house-votes-overwhelmingly-to-override-trump-s-veto-of-epstein-transparency-bill-senate-comes-next/",
+   "paywalled": false
+  },
+  {
+   "title": "OPB (NPR) (second source)",
+   "url": "https://rollcall.com/2026/12/17/veto-override-epstein-trump",
+   "paywalled": false
+  },
+  {
+   "title": "Federal Reserve",
+   "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+   "paywalled": false
+  },
+  {
+   "title": "Federal Reserve (second source)",
+   "url": "https://www.centralbanking.com/node/7978186",
+   "paywalled": false
+  },
+  {
+   "title": "Al Jazeera English",
+   "url": "https://aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade",
+   "paywalled": false
+  },
+  {
+   "title": "Al Jazeera English (second source)",
+   "url": "https://aljazeera.com/news/2026/12/16/iran-says-it-has-begun-to-break-the-us-naval-blockade-what-are-its-options",
+   "paywalled": false
+  },
+  {
+   "title": "TVN24",
+   "url": "https://tvn24.pl/polska/prezydent-karol-nawrocki-podpisal-ustawe-budzetowa-na-2027-rok-st9403318",
+   "paywalled": false
+  },
+  {
+   "title": "TVN24 (second source)",
+   "url": "https://rp.pl/budzet-i-podatki/art45680421-budzet-na-2027-rok-z-podpisem-prezydenta-karola-nawrockiego-tk-nie-dziala",
+   "paywalled": false
+  },
+  {
+   "title": "Notes from Poland",
+   "url": "https://notesfrompoland.com/2026/12/11/poland-bans-nighttime-alcohol-sales-in-shops-and-all-forms-of-alcohol-advertising/",
+   "paywalled": false
+  },
+  {
+   "title": "Notes from Poland (second source)",
+   "url": "https://www.eska.pl/news/polityka/decyzje-karola-nawrockiego-bedzie-nocna-prohibicja-sa-tez-dwa-weta-aa-5Qxv-DXaH-GG3d.html",
+   "paywalled": false
+  },
+  {
+   "title": "Notes from Poland",
+   "url": "https://notesfrompoland.com/2026/12/22/polish-president-vetoes-bill-on-russia-sanctions-citing-threat-to-free-speech/",
+   "paywalled": false
+  },
+  {
+   "title": "Notes from Poland (second source)",
+   "url": "https://rp.pl/polityka/art45673101-wetomat-uruchomiony-na-zlosc-rzadowi-koalicja-grzmi-po-wetach-nawrockiego-konfederacja-sie-cieszy",
+   "paywalled": false
+  },
+  {
+   "title": "Eska",
+   "url": "https://www.eska.pl/news/polityka/bogdan-swieczkowski-zawieszony-sedziowie-tk-zgodzili-sie-na-sciganie-aa-WFzJ-d31e-mHYL.html",
+   "paywalled": false
+  },
+  {
+   "title": "Eska (second source)",
+   "url": "https://www.tvp.info/97109585/zgromadzenie-ogolne-sedziow-tk-uchylilo-immunitet-bogdanowi-swieczkowskiemu",
+   "paywalled": false
+  },
+  {
+   "title": "TVP Info",
+   "url": "https://www.tvp.info/96974429/ue-szczyt-unii-w-sprawie-nowego-budzetu-przesuniety-na-druga-polowe-stycznia-powodem-sytuacja-w-hiszpanii",
+   "paywalled": false
+  },
+  {
+   "title": "TVP Info (second source)",
+   "url": "https://euobserver.com/255168/crunch-eu-budget-talks-delayed-to-january-after-spains-outgoing-pm-sanchez-says-he-cant-legally-negotiate/",
+   "paywalled": false
+  },
+  {
+   "title": "Krakowski Raport",
+   "url": "https://krakowskiraport.pl/artykul/4184-budzet-na-2027-oplaty-w-sct-partnerstwo-ze-lwowem-co-sie-dzieje-w-miescie",
+   "paywalled": false
+  },
+  {
+   "title": "Krakowski Raport (second source)",
+   "url": "https://www.se.pl/krakow/budzet-krakowa-na-2027-rok-przyjety-deficyt-ma-byc-nizszy-o-350-milionow-zlotych-aa-QBUC-yeV5-rL5Z.html",
+   "paywalled": false
+  },
+  {
+   "title": "Krakowski Raport (second source)",
+   "url": "https://krknews.pl/radni-uchwalili-budzet-nie-zamrozili-oplat-za-wjazd-do-strefy-czystego-transportu/",
+   "paywalled": false
+  },
+  {
+   "title": "Gazeta Krakowska / Kraków Nasze Miasto",
+   "url": "https://krakow.naszemiasto.pl/budzet-krakowa-na-2027-rok-uchwalony-w-srodku-nocy-zapadly-tez-decyzje-o-oplatach-w-sct-biletach-i-obecnosci-w-organizacjach-turystycznych/ar/c3p2-29619213",
+   "paywalled": false
+  },
+  {
+   "title": "LiveLaw",
+   "url": "https://www.livelaw.in/top-stories/president-gives-assent-to-constitution-107th-amendment-delimitation-acts-562316",
+   "paywalled": false
+  },
+  {
+   "title": "LiveLaw (second source)",
+   "url": "https://www.onmanorama.com/news/india/2026/12/12/president-murmu-gives-assent-to-delimitation-act-laws-paving-way-for-33-women-s-quota.html",
+   "paywalled": false
+  },
+  {
+   "title": "RBI",
+   "url": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64220",
+   "paywalled": false
+  },
+  {
+   "title": "RBI (second source)",
+   "url": "https://www.moneylife.in/article/rbi-raises-repo-rate-by-50bps-to-6-percentage-retains-calibrated-tightening-stance/82355.html",
+   "paywalled": false
+  },
+  {
+   "title": "All India Radio News",
+   "url": "https://newsonair.gov.in/india-and-european-union-sign-landmark-free-trade-agreement-in-brussels/",
+   "paywalled": false
+  },
+  {
+   "title": "All India Radio News (second source)",
+   "url": "https://www.brusselstimes.com/2455238/landmark-eu-india-trade-deal-reshapes-ties-for-a-quarter-of-global-economy",
+   "paywalled": false
+  },
+  {
+   "title": "The Hindu (via Khanlist)",
+   "url": "https://khanlist.com/story/supreme-court-defers-sir-petitions-including-rahul-gandhis-6063c375",
+   "paywalled": false
+  },
+  {
+   "title": "Defence24",
+   "url": "https://defence24.pl/polityka-obronna/naworcki-rozmawial-z-trumpem-o-stalej-bazie-usa-wazna-deklaracja",
+   "paywalled": false
+  },
+  {
+   "title": "Defence24 (second source)",
+   "url": "https://www.money.pl/polityka/pull-aside-bialy-dom-o-spotkaniu-trumpa-z-nawrockim-7363966649838048a.html",
+   "paywalled": false
+  },
+  {
+   "title": "Defence24",
+   "url": "https://defence24.pl/geopolityka/nawrocki-krytykuje-rzad-za-zwloke-w-sprawie-bazy-usa-mon-odpowiada",
+   "paywalled": false
+  },
+  {
+   "title": "NewsBytes",
+   "url": "https://www.newsbytesapp.com/news/world/pm-modi-trump-to-hold-g20-bilateral/story",
+   "paywalled": false
+  },
+  {
+   "title": "NewsBytes (second source)",
+   "url": "https://kuwaittimes.com/article/55576/world/us-india-sign-trade-deal-on-g20-sidelines-final-tariffs-unclear/",
+   "paywalled": false
+  },
+  {
+   "title": "Asia News Network",
+   "url": "https://asianews.network/india-us-interim-trade-deal-how-modi-government-has-blunted-opposition-leader-rahul-gandhis-five-questions/",
+   "paywalled": false
+  },
+  {
+   "title": "Asia News Network (second source)",
+   "url": "https://www.nationalheraldindia.com/national/while-india-slept-modi-surrendered-congress-attacks-pm-over-us-trade-deal-rahul-gandhi-raises-questions",
+   "paywalled": false
+  }
+ ]
+}
